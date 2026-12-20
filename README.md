@@ -1,6 +1,6 @@
 # Hex v3.9.1 — نسخة عربية مخصصة لمعالجات Sandy Bridge
 
-هذه نسخة من Hex v3.9.1 مبنية من المصدر، موجَّهة إلى الأجهزة المزوَّدة بمعالجات قديمة مثل Intel Core i7-2670QM (معمارية Sandy Bridge، التي تدعم AVX فحسب، من دون AVX2 أو F16C أو FMA أو BMI2 أو Vulkan)، وقد أُضيفت إليها ترجمة عربية كاملة للواجهة.
+هذه نسخة من Hex v3.9.1 مبنية من المصدر، موجَّهة إلى الأجهزة ذات العتاد القديم (معمارية Sandy Bridge، التي تدعم AVX فحسب، من دون AVX2 أو F16C أو FMA أو BMI2 أو Vulkan)، وقد أُضيفت إليها ترجمة عربية كاملة للواجهة.
 
 ## التحميل
 
@@ -38,7 +38,7 @@ Get-FileHash .\hex-console.exe -Algorithm SHA256
 
 ## English summary
 
-An unofficial Windows x64 build of Hex v3.9.1, compiled from source for older CPUs such as the Intel Core i7-2670QM (Sandy Bridge: AVX only, with no AVX2, F16C, FMA, BMI2 or Vulkan), with a complete Arabic (RTL) interface.
+An unofficial Windows x64 build of Hex v3.9.1, compiled from source for legacy-hardware systems (Sandy Bridge: AVX only, with no AVX2, F16C, FMA, BMI2 or Vulkan), with a complete Arabic (RTL) interface.
 
 Download from [v3.9.1-sandybridge-avx-ar](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar): `hex.exe`, `hex-console.exe`, `sha_hex.txt` and `sha_con.txt`. Place both executables in one folder and rename `hex-console.exe` to `hex.com` to use the `hex` command from a terminal. The first run downloads the speech model.
 
