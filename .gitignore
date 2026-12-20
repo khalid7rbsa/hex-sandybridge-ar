@@ -21,3 +21,7 @@ __pycache__/
 /.render
 /captures
 /ios/scripts/.build-german-capitals/
+
+# Release checksum files fetched for verification
+sha_hex.txt
+sha_con.txt
