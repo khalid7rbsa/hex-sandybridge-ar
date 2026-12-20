@@ -13,6 +13,8 @@
 | `sha_hex.txt` | [تنزيل](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/sha_hex.txt) | — |
 | `sha_con.txt` | [تنزيل](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/sha_con.txt) | — |
 
+> ⚠️ **الملفات غير موقّعة رقمياً (Unsigned binaries).** لم يتم توقيع `hex.exe` و`hex-console.exe`. قد يعرض Windows SmartScreen تحذيراً عند التشغيل. تحقّق من بصمات SHA-256 أعلاه قبل التشغيل.
+
 يُوضَع `hex.exe` و`hex-console.exe` في مجلد واحد، ويُعاد تسمية `hex-console.exe` إلى `hex.com` عند الرغبة في استخدام الأمر `hex` من الطرفية. ويتولى التشغيل الأول تنزيل نموذج الكلام.
 
 للتحقق من سلامة الملفين بعد التنزيل:
@@ -41,6 +43,8 @@ Get-FileHash .\hex-console.exe -Algorithm SHA256
 An unofficial Windows x64 build of Hex v3.9.1, compiled from source for legacy-hardware systems (Sandy Bridge: AVX only, with no AVX2, F16C, FMA, BMI2 or Vulkan), with a complete Arabic (RTL) interface.
 
 Download from [v3.9.1-sandybridge-avx-ar](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar): `hex.exe`, `hex-console.exe`, `sha_hex.txt` and `sha_con.txt`. Place both executables in one folder and rename `hex-console.exe` to `hex.com` to use the `hex` command from a terminal. The first run downloads the speech model.
+
+> ⚠️ **Unsigned binaries.** `hex.exe` and `hex-console.exe` are not code-signed. Windows SmartScreen may warn. Verify the SHA-256 hashes above before running.
 
 What we did: restricted the build to AVX (Sandy Bridge) while disabling AVX2, F16C, FMA and BMI2; removed the Vulkan requirement so speech runs on the CPU; added a complete Arabic localization (2207 strings, RTL); disabled the self-updater; and verified, corrected and re-uploaded the release SHA-256 files.
 
