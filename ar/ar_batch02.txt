@@ -1,0 +1,200 @@
+Keep open for ||| الإبقاء مفتوحاً لمدة
+Turn off the mic when not dictating ||| إيقاف الميكروفون عند عدم الإملاء
+The mic opens only while you dictate. The first moment can be clipped. ||| يفتح الميكروفون فقط أثناء الإملاء. قد تُقتطع اللحظة الأولى.
+The mic stays ready so dictation starts instantly. Your system shows it in use. ||| يبقى الميكروفون جاهزاً ليبدأ الإملاء فوراً. يعرضه نظامك قيد الاستخدام.
+Send feedback ||| إرسال ملاحظات
+Run setup again ||| تشغيل الإعداد مجدداً
+Play the first run again. Settings, models, and permissions stay ||| أعد تشغيل الجولة الأولى. تبقى الإعدادات والنماذج والأذونات
+Run ||| تشغيل
+Turn a feature on and it joins the sidebar. ||| شغّل ميزة فتظهر في الشريط الجانبي.
+Clear history ||| مسح السجل
+Keep for ||| الاحتفاظ لمدة
+Annotate ||| تدوين
+Tap the shortcut to start recording. Talk as you go. ||| اضغط الاختصار لبدء التسجيل. تحدّث أثناء ذلك.
+While it records, hold the shortcut and move the pointer. No click needed. ||| أثناء التسجيل، استمر بالضغط على الاختصار وحرّك المؤشر. لا حاجة للنقر.
+While it records, hold the shortcut and move the pointer. No click needed. Shift draws too. ||| أثناء التسجيل، استمر بالضغط على الاختصار وحرّك المؤشر. لا حاجة للنقر. مفتاح Shift يرسم أيضاً.
+Pen ||| قلم
+Arrow ||| سهم
+Box ||| مستطيل
+Text ||| نص
+Crop ||| قص
+Screenshot ||| لقطة شاشة
+Sending to {}… ||| جارٍ الإرسال إلى {}…
+Sending to {} once your words are in… ||| سيُرسل إلى {} بمجرد أن تُدخل كلماتك…
+Talk over it ||| تحدّث فوقه
+Finish talking ||| إنهاء الكلام
+Clear words ||| مسح الكلمات
+Hold your dictation shortcut to talk over it ||| استمر بالضغط على اختصار الإملاء لتتحدث فوقه
+Couldn't copy ||| تعذّر النسخ
+Couldn't draw your marks ||| تعذّر رسم علاماتك
+Queued ||| في الانتظار
+Sent ||| أُرسل
+Sending… ||| جارٍ الإرسال…
+Paste into the current field ||| لصق في الحقل الحالي
+Movie copied ||| نُسخ الفيديو
+Couldn't send ||| تعذّر الإرسال
+Looking for sessions… ||| جارٍ البحث عن جلسات…
+No sessions ||| لا جلسات
+Search sessions ||| البحث في الجلسات
+Or click the pen on the bar, then drag to draw. Click it again or press Esc to stop. ||| أو انقر القلم على الشريط، ثم اسحب للرسم. انقره مجدداً أو اضغط Esc للتوقف.
+Tap the shortcut again: the annotation is copied, ready to paste ||| اضغط الاختصار مجدداً: يُنسخ التدوين، جاهزاً للصق
+Draw ||| رسم
+Paste it anywhere, or click Send to… on the capsule to pick a session ||| الصقه في أي مكان، أو انقر «إرسال إلى…» على الكبسولة لاختيار جلسة
+The capture shortcut is already in use. Change it below before turning captures on. ||| اختصار الالتقاط مستخدم بالفعل. غيّره أدناه قبل تشغيل الالتقاط.
+Could not update Annotate: ||| تعذّر تحديث «تدوين»:
+Dictation model ||| نموذج الإملاء
+Uses Hex's dictation model ||| يستخدم نموذج الإملاء في Hex
+Apple's speech recognizer ||| مُعرّف الكلام من Apple
+Video for 7 days ||| الفيديو لمدة 7 أيام
+Video for 30 days ||| الفيديو لمدة 30 يوماً
+Video for {} days ||| الفيديو لمدة {} أيام
+Annotations for {} days ||| التدوينات لمدة {} أيام
+Annotations stay until you remove them ||| تبقى التدوينات حتى تزيلها
+Hex leaves the Annotate shortcut to Scrawl until you switch ||| يترك Hex اختصار «تدوين» لـ Scrawl حتى تبدّل
+Waiting for Scrawl to quit… ||| في انتظار إنهاء Scrawl…
+Scrawl is running ||| Scrawl قيد التشغيل
+Use Hex for annotations ||| استخدم Hex للتدوينات
+Tap {}, talk and draw. Tap again and it's copied. ||| اضغط {}، تحدّث وارسم. اضغط مجدداً فيُنسخ.
+Hold while recording to draw ||| استمر بالضغط أثناء التسجيل للرسم
+Hex can't see your screen yet ||| لا يستطيع Hex رؤية شاشتك بعد
+After an annotation ||| بعد التدوين
+Folder ||| المجلد
+Change… ||| تغيير…
+Show Hex in screen recordings ||| إظهار Hex في تسجيلات الشاشة
+Include the capsule, ink, and HUD ||| تضمين الكبسولة والحبر وشاشة العرض
+Screen Recording ||| تسجيل الشاشة
+Lets Annotate record your screen ||| يسمح لـ «تدوين» بتسجيل شاشتك
+Transcriber ||| المفرّغ
+Annotations folder ||| مجلد التدوينات
+Keep ||| الاحتفاظ
+Add application ||| إضافة تطبيق
+Add transformation ||| إضافة تحويل
+Close ||| إغلاق
+All files ||| كل الملفات
+Reorder ||| إعادة الترتيب
+No models match ||| لا توجد نماذج مطابقة
+Status ||| الحالة
+Connecting… ||| جارٍ الاتصال…
+Esc to cancel ||| Esc للإلغاء
+Desktop shortcuts ||| اختصارات سطح المكتب
+Change the keys your desktop gave Hex ||| غيّر المفاتيح التي منحها سطح مكتبك لـ Hex
+Granted by your desktop ||| ممنوحة من سطح المكتب
+Shortcuts ||| الاختصارات
+Your desktop granted {} ||| منح سطح مكتبك {}
+Your desktop did not grant this shortcut ||| لم يمنح سطح مكتبك هذا الاختصار
+GNOME keyboard shortcuts ||| اختصارات لوحة مفاتيح GNOME
+Add GNOME keyboard shortcuts ||| إضافة اختصارات لوحة مفاتيح GNOME
+Adds dictation, paste last and Annotate to GNOME Settings › Keyboard › Custom Shortcuts with your shortcuts. GNOME runs them on the key press, so dictation toggles. ||| يضيف الإملاء ولصق الأخير و«تدوين» إلى إعدادات GNOME › لوحة المفاتيح › اختصارات مخصصة مع اختصاراتك. ينفّذها GNOME عند ضغط المفتاح، لذا يتبدّل الإملاء.
+Added to GNOME Settings › Keyboard › Custom Shortcuts while Hex is enabled. GNOME runs them on the key press, so your dictation shortcut toggles dictation. Change the keys there. ||| أُضيفت إلى إعدادات GNOME › لوحة المفاتيح › اختصارات مخصصة ما دام Hex مفعّلاً. ينفّذها GNOME عند ضغط المفتاح، لذا يبدّل اختصار الإملاء الإملاء. غيّر المفاتيح هناك.
+GNOME uses {} itself, so it never reaches Hex. Record another shortcut, or change it in GNOME Settings › Keyboard › Keyboard Shortcuts. ||| يستخدم GNOME {} بنفسه، لذا لا يصل أبداً إلى Hex. سجّل اختصاراً آخر، أو غيّره في إعدادات GNOME › لوحة المفاتيح › اختصارات لوحة المفاتيح.
+Your desktop kept a shortcut for itself. Record another one, or free it in your desktop's keyboard settings (on niri, remove its bind from config.kdl). ||| احتفظ سطح مكتبك باختصار لنفسه. سجّل آخر، أو حرّره في إعدادات لوحة المفاتيح لسطح المكتب (في niri، أزل الربط من config.kdl).
+Not granted ||| غير ممنوح
+Your desktop did not grant every shortcut. Record another one, or free it in your desktop's keyboard settings. ||| لم يمنح سطح مكتبك كل الاختصارات. سجّل آخر، أو حرّرها في إعدادات لوحة المفاتيح لسطح المكتب.
+Your desktop has no shortcuts portal. Bind these commands in its keyboard settings. ||| لا يوجد لدى سطح مكتبك بوابة اختصارات. اربط هذه الأوامر في إعدادات لوحة المفاتيح.
+Your desktop has no shortcuts portal. Bind this command in its keyboard settings. ||| لا يوجد لدى سطح مكتبك بوابة اختصارات. اربط هذا الأمر في إعدادات لوحة المفاتيح.
+Hold to dictate ||| استمر بالضغط للإملاء
+Bind start to the key press and stop to its release ||| اربط البدء بضغطة المفتاح والتوقف بإفلاته
+Toggle dictation ||| تبديل الإملاء
+Ready anywhere · Use your desktop's shortcuts to dictate ||| جاهز في أي مكان · استخدم اختصارات سطح المكتب للإملاء
+Interface language ||| لغة الواجهة
+Language of the Hex interface ||| لغة واجهة Hex
+System ||| النظام
+{} doesn't use these terms. Rewriting and search still do. ||| {} لا يستخدم هذه المصطلحات. ما زال إعادة الصياغة والبحث يستخدمانها.
+Fastest ||| الأسرع
+Most accurate ||| الأدق
+Use ||| استخدام
+Download ||| تنزيل
+Cancel ||| إلغاء
+Active ||| نشط
+Auto ||| تلقائي
+Downloading ||| جارٍ التنزيل
+Verifying model ||| جارٍ التحقق من النموذج
+Loading model ||| جارٍ تحميل النموذج
+Model could not be installed. ||| تعذّر تثبيت النموذج.
+Recommended ||| موصى به
+Settings ||| الإعدادات
+General ||| عام
+Voice Filter ||| مرشح الصوت
+Recordings ||| التسجيلات
+Advanced ||| متقدم
+Output ||| الناتج
+GPU ||| GPU
+CPU ||| CPU
+Speech engine ||| محرك الكلام
+Auto uses the CPU because it runs speech faster than {device}. Choose GPU to use it anyway. ||| يستخدم «تلقائي» المعالج لأنه يشغّل الكلام أسرع من {device}. اختر GPU لاستخدامه على أي حال.
+Auto uses the CPU because {device} stopped responding. Choose GPU to try it again. ||| يستخدم «تلقائي» المعالج لأن {device} توقف عن الاستجابة. اختر GPU للمحاولة مجدداً.
+Hex crashed twice starting the GPU, so speech runs on the CPU. Choose Auto or GPU to try it again. ||| تعطّل Hex مرتين عند تشغيل GPU، لذا يعمل الكلام على المعالج. اختر «تلقائي» أو GPU للمحاولة مجدداً.
+Hex uses the CPU because the graphics driver's Vulkan is missing or too old. Update the GPU driver to use the GPU. ||| يستخدم Hex المعالج لأن Vulkan في تعريف الرسوميات مفقود أو قديم جداً. حدّث تعريف GPU لاستخدامه.
+Dictation HUD ||| شاشة عرض الإملاء
+Call recording ||| تسجيل المكالمات
+Check for updates ||| التحقق من التحديثات
+Checking for updates… ||| جارٍ التحقق من التحديثات…
+Start listening when Hex opens ||| بدء الاستماع عند فتح Hex
+Say a phrase to open apps and websites or press keys ||| قل عبارة لفتح التطبيقات والمواقع أو لضغط المفاتيح
+Keep the microphone ready? ||| إبقاء الميكروفون جاهزاً؟
+Commands listen all the time, so Hex stops releasing the microphone when idle ||| تستمع الأوامر طوال الوقت، لذا يتوقف Hex عن تحرير الميكروفون عند الخمول
+Modes ||| الأوضاع
+History ||| السجل
+Add mode ||| إضافة وضع
+Add correction ||| إضافة تصحيح
+Vocabulary ||| المفردات
+Names and terms ||| الأسماء والمصطلحات
+Names and words Hex should spell right. Phrases match only when said in full. ||| أسماء وكلمات ينبغي أن يكتبها Hex بشكل صحيح. تُطابق العبارات فقط عند نطقها كاملة.
+Spell as ||| اكتبها كـ
+Misheard as ||| سُمعت خطأً كـ
+optional ||| اختياري
+e.g. cappuccino ||| مثلاً cappuccino
+e.g. capuchin, cap a chino ||| مثلاً capuchin، cap a chino
+Light ||| خفيف
+Strong ||| قوي
+Add term ||| إضافة مصطلح
+Open vocabulary ||| فتح المفردات
+1 term ||| مصطلح واحد
+{} terms ||| {} مصطلحات
+Up to 16 spellings per term are saved, and 64 characters per term or spelling. ||| يُحفظ حتى 16 تهجئة لكل مصطلح، و64 حرفاً لكل مصطلح أو تهجئة.
+History off ||| السجل متوقف
+Kept forever ||| يُحفظ للأبد
+Kept {} ||| يُحفظ {}
+Keeps no new dictations ||| لا يحتفظ بأي إملاء جديد
+Keep audio too ||| الاحتفاظ بالصوت أيضاً
+Lab ||| ميزة
+Lets you transcribe a dictation again ||| يتيح إعادة تفريغ الإملاء
+Clear all history… ||| مسح كل السجل…
+Clear all history ||| مسح كل السجل
+Copy ||| نسخ
+(nothing) ||| (لا شيء)
+Replace words ||| استبدال الكلمات
+Rewrite with OpenCode ||| إعادة الصياغة باستخدام OpenCode
+Lowercase ||| أحرف صغيرة
+Lowercases everything ||| يحوّل كل شيء إلى أحرف صغيرة
+No final period ||| بلا نقطة نهائية
+Drops the final period, keeps ? and ! ||| يحذف النقطة النهائية، ويبقي ؟ و!
+SpongeBob case ||| حالة سبونج بوب
+aLtErNaTeS every letter ||| يبدّل حالة كل حرف
+Copied. Paste it into your agent and say what you want ||| نُسخ. الصقه في وكيلك وقل ما تريد
+Tell your agent how Hex should write ||| أخبر وكيلك كيف ينبغي أن يكتب Hex
+Use all lowercase in my messaging apps ||| استخدم أحرفاً صغيرة فقط في تطبيقات المراسلة
+Use all caps when I sound excited ||| استخدم أحرفاً كبيرة عندما أبدو متحمساً
+Use SpongeBob case when I’m being sarcastic ||| استخدم حالة سبونج بوب عندما أكون ساخراً
+Use Title Case for my email subjects ||| استخدم حالة العنوان لمواضيع بريدي
+Spell it “Kubernetes”, not “Cooper Netties” ||| اكتبها «Kubernetes»، لا «Cooper Netties»
+Delete every “um” and “like” ||| احذف كل «um» و«like»
+Turn “let’s circle back” into “no” ||| حوّل «let’s circle back» إلى «no»
+Talk like a pirate on Fridays ||| تحدّث كقرصان أيام الجمعة
+Write my commit messages like Shakespeare ||| اكتب رسائل الكوميت مثل شكسبير
+Make “per my last email” sound friendly ||| اجعل «per my last email» تبدو ودّية
+Open file ||| فتح ملف
+Your transformations want to use the network ||| تحويلاتك تريد استخدام الشبكة
+Your transformations want to run programs ||| تحويلاتك تريد تشغيل برامج
+Your transformations want to use the network and run programs ||| تحويلاتك تريد استخدام الشبكة وتشغيل برامج
+Hosts: {} ||| المضيفون: {}
+Programs: {} ||| البرامج: {}
+Hex asks again whenever the config changes. Until you allow it, they paste your words unchanged ||| يسأل Hex مجدداً كلما تغيّر الإعداد. حتى تسمح، تُلصق كلماتك دون تغيير
+Edit with agent ||| تعديل باستخدام وكيل
+No steps yet. Hex pastes your words as it heard them ||| لا خطوات بعد. يلصق Hex كلماتك كما سمعها
+Every dictation ||| كل إملاء
+Runs top to bottom ||| يعمل من الأعلى إلى الأسفل
+Built in ||| مدمج
+Type what you might say ||| اكتب ما قد تقوله
+What Hex pastes ||| ما يلصقه Hex
+Try ||| جرّب

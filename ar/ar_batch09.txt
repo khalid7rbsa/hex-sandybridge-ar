@@ -1,0 +1,200 @@
+Control with an agent ||| التحكم عبر وكيل
+Install CLI & skill ||| تثبيت CLI والمهارة
+Install CLI ||| تثبيت CLI
+Install skill ||| تثبيت المهارة
+Update skill ||| تحديث المهارة
+Manage… ||| إدارة…
+Ready · 1 agent ||| جاهز · وكيل واحد
+Ready · {} agents ||| جاهز · {} وكلاء
+CLI ready ||| CLI جاهز
+Teach me about Hex and help me configure it ||| علّمني عن Hex وساعدني في ضبطه
+Copies agent instructions with anoma.ly/hex/skill.md ||| ينسخ تعليمات الوكيل مع anoma.ly/hex/skill.md
+Find misheard words in my history and add them to Vocabulary ||| اعثر على الكلمات المسموعة خطأً في سجلي وأضفها إلى المفردات
+Summarize my last meeting ||| لخّص آخر اجتماع لي
+Copies a prompt for your agent ||| ينسخ مطالبة لوكيلك
+Agent setup ||| إعداد الوكيل
+Hex skill ||| مهارة Hex
+MCP for Claude Desktop & Cursor ||| MCP لـ Claude Desktop وCursor
+Read-only meetings for apps without a shell ||| اجتماعات للقراءة فقط للتطبيقات دون طرفية
+Let your coding agents control Hex ||| دع وكلاء البرمجة يتحكمون بـ Hex
+Install all ||| تثبيت الكل
+Update all ||| تحديث الكل
+Agents ||| الوكلاء
+Let coding agents read your captures with the hex-annotate skill ||| دع وكلاء البرمجة يقرؤون عمليات التقاطك بمهارة hex-annotate
+Not found ||| غير موجود
+Installed ||| مثبّت
+Update available ||| تحديث متاح
+Managed elsewhere ||| يُدار في مكان آخر
+Install with the skills CLI ||| التثبيت عبر CLI للمهارات
+For skills you manage yourself ||| للمهارات التي تديرها بنفسك
+Command-line tool ||| أداة سطر الأوامر
+Installed at {} ||| مثبّت في {}
+Owned by another program ||| يملكه برنامج آخر
+{} isn't on your PATH ||| {} ليس في PATH لديك
+Move Hex to Applications first ||| انقل Hex إلى Applications أولاً
+The skill's zoom, inspect, and frames commands need Labs › Agent tools for captures on ||| تحتاج أوامر zoom وinspect وframes في المهارة إلى Labs › أدوات الوكيل لعمليات الالتقاط مفعّلة
+Couldn't install the skill: {} ||| تعذّر تثبيت المهارة: {}
+Couldn't link the command-line tool: {} ||| تعذّر ربط أداة سطر الأوامر: {}
+Install agent skill from Annotate ||| تثبيت مهارة الوكيل من «تدوين»
+Adds an Agents section to the Annotate pane that writes the hex-annotate skill into Claude Code, Codex, OpenCode, or Pi, and on macOS links hex onto PATH ||| يضيف قسم «الوكلاء» إلى لوحة «تدوين» يكتب مهارة hex-annotate في Claude Code أو Codex أو OpenCode أو Pi، وعلى macOS يربط hex في PATH
+AirPods direct microphone ||| ميكروفون AirPods المباشر
+Use your AirPods microphone directly over Bluetooth without switching headphones into call-quality audio. ||| استخدم ميكروفون AirPods مباشرة عبر Bluetooth دون نقل السماعات إلى صوت المكالمات.
+Keep AirPods in stereo ||| إبقاء AirPods ستيريو
+Keep supported AirPods in 48 kHz stereo with faster mic startup while dictating ||| أبقِ AirPods المدعومة بستيريو 48 kHz مع بدء أسرع للميكروفون أثناء الإملاء
+Backup microphone ||| ميكروفون احتياطي
+When your microphone is connected but silent, like a wireless receiver whose transmitter is off, the backup records that dictation. The next one tries your microphone again. ||| عندما يكون ميكروفونك متصلاً لكنه صامت، مثل مستقبل لاسلكي أُوقف مرسله، يسجّل الاحتياطي ذلك الإملاء. وتحاول الإملاءة التالية ميكروفونك مجدداً.
+Backup ||| احتياطي
+{} (not connected) ||| {} (غير متصل)
+{saved} is silent. Using {backup} for this dictation. ||| {saved} صامت. سيُستخدم {backup} لهذا الإملاء.
+Keep Bluetooth microphone warm ||| إبقاء ميكروفون Bluetooth جاهزاً
+Keep a Bluetooth headset's microphone open between dictations so recording starts right away. Headset audio stays in call quality while it's open. ||| أبقِ ميكروفون سماعة Bluetooth مفتوحاً بين الإملاءات ليبدأ التسجيل فوراً. يبقى صوت السماعة بجودة المكالمات ما دام مفتوحاً.
+Ask each time ||| اسأل كل مرة
+Don't offer ||| لا تقترح
+Always record ||| سجّل دائماً
+Calls ||| المكالمات
+When a call starts ||| عند بدء مكالمة
+Apps and websites ||| التطبيقات والمواقع
+Apps and websites show up here after Hex sees a call in them. ||| تظهر التطبيقات والمواقع هنا بعد أن يرى Hex مكالمة فيها.
+A small offer appears beside the menu bar ||| يظهر عرض صغير بجانب شريط القوائم
+Recording starts with the call; you'll see it in the menu bar ||| يبدأ التسجيل مع المكالمة؛ ستراه في شريط القوائم
+Start recordings yourself from the menu bar ||| ابدأ التسجيلات بنفسك من شريط القوائم
+A small offer appears on screen ||| يظهر عرض صغير على الشاشة
+Recording starts with the call ||| يبدأ التسجيل مع المكالمة
+Start recordings yourself from Hex ||| ابدأ التسجيلات بنفسك من Hex
+{} seconds after the call app leaves the microphone ||| بعد {} ثانية من مغادرة تطبيق المكالمة للميكروفون
+{name}: {answer} ||| {name}: {answer}
+{} apps and websites answer differently ||| {} تطبيقاً وموقعاً يجيبون بشكل مختلف
+{} call ended ||| انتهت مكالمة {}
+Recording stops in {} s ||| يتوقف التسجيل خلال {} ث
+Stop now ||| أوقف الآن
+Couldn't record ||| تعذّر التسجيل
+Meeting could not be transcribed. Your audio is saved. ||| تعذّر تفريغ الاجتماع. صوتك محفوظ.
+Discard recording? ||| تجاهل التسجيل؟
+Deletes its audio and transcript ||| يحذف صوته ونصه
+Discard recording ||| تجاهل التسجيل
+Open {} in Hex ||| فتح {} في Hex
+Open in Hex ||| فتح في Hex
+Record your calls ||| سجّل مكالماتك
+Transcribe your meetings ||| فرّغ اجتماعاتك
+Records your mic and call audio locally. No bots join your calls. ||| يسجّل ميكروفونك وصوت المكالمة محلياً. لا تنضم روبوتات إلى مكالماتك.
+System audio ||| صوت النظام
+Connect ||| اتصال
+Connected ||| متصل
+Names meetings and adds attendees ||| يسمّي الاجتماعات ويضيف الحاضرين
+Transcripts stay on this Mac for {}, then move to the Trash. ||| تبقى النصوص على هذا الـ Mac لمدة {}، ثم تُنقل إلى سلة المحذوفات.
+Transcripts stay on this computer for {}, then move to the Trash. ||| تبقى النصوص على هذا الحاسوب لمدة {}، ثم تُنقل إلى سلة المحذوفات.
+Hex offers to record when a call starts. ||| يقترح Hex التسجيل عند بدء مكالمة.
+Hex starts recording when a call starts. ||| يبدأ Hex التسجيل عند بدء مكالمة.
+Local transcripts and notes for your calls. ||| نصوص وملاحظات محلية لمكالماتك.
+Turn on Meetings ||| تشغيل الاجتماعات
+Meetings stay on this Mac. ||| تبقى الاجتماعات على هذا الـ Mac.
+Meetings stay on this computer. ||| تبقى الاجتماعات على هذا الحاسوب.
+Kept in Hex on this Mac for {}, then moved to the Trash. Exported Markdown stays. ||| تُحفظ في Hex على هذا الـ Mac لمدة {}، ثم تُنقل إلى سلة المحذوفات. يبقى Markdown المصدّر.
+Record a call to get its transcript and notes here. ||| سجّل مكالمة للحصول على نصها وملاحظاتها هنا.
+Hex can't hear the other participants ||| لا يستطيع Hex سماع المشاركين الآخرين
+Only your microphone is recorded until Hex is allowed in Screen & System Audio Recording. ||| يُسجّل ميكروفونك فقط حتى يُسمح لـ Hex في «تسجيل الشاشة وصوت النظام».
+Rename… ||| إعادة تسمية…
+Meeting ||| الاجتماع
+More accurate in Chinese and 29 more, and it reads your vocabulary ||| أدق في الصينية و29 لغة أخرى، ويقرأ مفرداتك
+Chinese script ||| الكتابة الصينية
+Simplified ||| مبسّطة
+Traditional (Taiwan) ||| تقليدية (تايوان)
+Traditional (Hong Kong) ||| تقليدية (هونغ كونغ)
+Space between Chinese and English ||| مسافة بين الصينية والإنجليزية
+Adds a space between Chinese characters and English words or numbers ||| يضيف مسافة بين الحروف الصينية والكلمات الإنجليزية أو الأرقام
+Simplified or Traditional characters for Chinese dictation ||| حروف مبسّطة أو تقليدية للإملاء الصيني
+Classic indicator ||| المؤشر الكلاسيكي
+Show Hex's classic slim red recording bar instead of the dot indicator ||| اعرض شريط التسجيل الأحمر الرفيع الكلاسيكي لـ Hex بدلاً من مؤشر النقطة
+Clean up what I say ||| تنقية ما أقوله
+Clean up what I say v2 ||| تنقية ما أقوله v2
+Your model doesn't say which language it heard. Set Language to English to use it ||| نموذجك لا يذكر اللغة التي سمعها. اضبط اللغة على الإنجليزية لاستخدامه
+Only works in English. Your language is {} ||| يعمل بالإنجليزية فقط. لغتك هي {}
+Clipboard phrase ||| عبارة الحافظة
+Say "my clipboard" while dictating and Hex pastes what you copied there, in quotes ||| قل «حافظتي» أثناء الإملاء فيلصق Hex ما نسخته هناك، بين علامات اقتباس
+Cohere 2.0 in 14 languages, with auto-detect and word timing ||| Cohere 2.0 بـ 14 لغة، مع الاكتشاف التلقائي وتوقيت الكلمات
+Smaller, faster Cohere 2.0 in 14 languages ||| Cohere 2.0 أصغر وأسرع بـ 14 لغة
+Compositor shortcuts ||| اختصارات المُركّب
+On Wayland desktops that offer it, such as Hyprland, the desktop binds the exact keys you record, without a config edit ||| على أسطح Wayland التي توفر ذلك، مثل Hyprland، يربط سطح المكتب المفاتيح التي تسجلها بالضبط، دون تعديل الإعداد
+Press again to discard this dictation ||| اضغط مجدداً لتجاهل هذا الإملاء
+Press again to cancel (words stay in History) ||| اضغط مجدداً للإلغاء (تبقى الكلمات في السجل)
+Dictate from menu bar ||| الإملاء من شريط القوائم
+Add Start Dictation to the menu bar, for when the shortcut doesn't reach Hex ||| أضف «بدء الإملاء» إلى شريط القوائم، عندما لا يصل الاختصار إلى Hex
+Start dictation ||| بدء الإملاء
+Stop dictation ||| إيقاف الإملاء
+Pick the microphone from the CLI ||| اختيار الميكروفون من CLI
+hex dictation start --mic <name> records that dictation from the microphone named. Your saved microphone stays. ||| hex dictation start --mic <name> يسجّل ذلك الإملاء من الميكروفون المسمّى. يبقى ميكروفونك المحفوظ.
+macOS isn't letting Hex paste. Add Hex in System Settings > Privacy & Security > System & App Protection Override, then restart Hex. ||| لا يسمح macOS لـ Hex باللصق. أضف Hex في إعدادات النظام > الخصوصية والأمان > تجاوز حماية النظام والتطبيقات، ثم أعد تشغيل Hex.
+Windows blocked Hex's paste. Your words are on the clipboard: press Ctrl+V. Security software or an app running as administrator can cause this. ||| منع Windows لصق Hex. كلماتك في الحافظة: اضغط Ctrl+V. قد يسبب ذلك برنامج أمان أو تطبيق يعمل كمسؤول.
+Last dictation failed: {} ||| فشل آخر إملاء: {}
+Built-in mic is off with the lid closed. Open the lid or connect a mic. ||| الميكروفون المدمج متوقف والغطاء مغلق. افتح الغطاء أو وصّل ميكروفوناً.
+No microphone is available. Connect a microphone. ||| لا ميكروفون متاح. وصّل ميكروفوناً.
+Check failed; retrying later ||| فشل التحقق؛ ستُعاد المحاولة لاحقاً
+Hex switched to the CPU because {device} failed during transcription (out of memory). Restart Hex to use the GPU again. ||| انتقل Hex إلى المعالج لأن {device} فشل أثناء التفريغ (نفاد الذاكرة). أعد تشغيل Hex لاستخدام GPU مجدداً.
+Failed ||| فشل
+Hide unanswered invitations ||| إخفاء الدعوات غير المجابة
+Leave calendar invitations you haven't replied to out of upcoming meetings, reminders, and call matching. ||| استبعد دعوات التقويم التي لم ترد عليها من الاجتماعات القادمة والتذكيرات ومطابقة المكالمات.
+Sent to ||| أُرسل إلى
+Nothing here yet ||| لا شيء هنا بعد
+Dictations, annotations, and captures show here. ||| تظهر هنا الإملاءات والتدوينات وعمليات الالتقاط.
+Move to Trash… ||| نقل إلى سلة المحذوفات…
+Paste last ||| لصق الأخير
+Annotations ||| التدوينات
+Show all History ||| إظهار كل السجل
+All types ||| كل الأنواع
+Dictations ||| الإملاءات
+Screen recordings ||| تسجيلات الشاشة
+Type ||| النوع
+No matching items ||| لا عناصر مطابقة
+Clear dictation history ||| مسح سجل الإملاء
+Clear dictation history… ||| مسح سجل الإملاء…
+Words ||| الكلمات
+Words per minute ||| كلمة في الدقيقة
+Daily streak ||| السلسلة اليومية
+Dictations per day ||| الإملاءات يومياً
+Top apps ||| أكثر التطبيقات
+Changed by Output ||| غيّرها «الناتج»
+Output time ||| زمن «الناتج»
+median {median} s · slowest {slowest} s ||| الوسيط {median} ث · الأبطأ {slowest} ث
+Dictations per day: {today} today, {busiest} on the busiest day ||| الإملاءات يومياً: {today} اليوم، و{busiest} في أكثر يوم ازدحاماً
+Time saved ||| الوقت الموفّر
+Busiest hour ||| أكثر ساعة ازدحاماً
+Typing speed ||| سرعة الكتابة
+{} wpm ||| {} كلمة/دقيقة
+Past year ||| العام الماضي
+Dictations by hour: busiest at {hour} ||| الإملاءات حسب الساعة: الأكثر في {hour}
+Dictations per day over the past year: {total} in total ||| الإملاءات يومياً خلال العام الماضي: {total} إجمالاً
+OCR prompt ||| مطالبة OCR
+History actions ||| إجراءات السجل
+Compare a dictation with the transcript it started from, and copy an old dictation rewritten by one of your modes ||| قارن إملاءً بالنص الذي بدأ منه، وانسخ إملاءً قديماً أعاد أحد أوضاعك صياغته
+Compare ||| مقارنة
+Hide compare ||| إخفاء المقارنة
+Transform and copy ||| تحويل ونسخ
+The {} version is on the clipboard ||| نسخة {} في الحافظة
+Type into Omnissa Horizon ||| الكتابة في Omnissa Horizon
+Type dictations into Omnissa Horizon one key at a time instead of pasting, for sessions that block the clipboard ||| اكتب الإملاءات في Omnissa Horizon مفتاحاً تلو الآخر بدلاً من اللصق، للجلسات التي تحظر الحافظة
+HUD height ||| ارتفاع شاشة العرض
+Height ||| الارتفاع
+{} pt ||| {} نقطة
+Lower ||| خفض
+Raise ||| رفع
+Indicator follows mouse ||| المؤشر يتبع الفأرة
+Liquid Glass HUD ||| شاشة عرض زجاجية
+Lock dictation hands-free ||| قفل الإملاء دون استخدام اليدين
+Suggest the last session ||| اقتراح الجلسة الأخيرة
+Suggests the session your last capture of the same site, terminal folder, or app went to ||| يقترح الجلسة التي ذهب إليها آخر التقاط لك لنفس الموقع أو مجلد الطرفية أو التطبيق
+Repeat the last send ||| تكرار آخر إرسال
+Sends a capture to the session you picked for the same site, terminal folder, or app in the last five minutes ||| يرسل عملية التقاط إلى الجلسة التي اخترتها لنفس الموقع أو مجلد الطرفية أو التطبيق خلال الدقائق الخمس الماضية
+Arrow keys pick a session ||| مفاتيح الأسهم تختار جلسة
+Opens a finished capture's top five sessions so the arrow keys and Return send it ||| يفتح أفضل خمس جلسات لعملية التقاط منتهية لتتمكن مفاتيح الأسهم وReturn من إرسالها
+Same as last ||| مثل الأخير
+Read text from screen ||| قراءة النص من الشاشة
+Read text from the focused window screenshot with local OCR and add it as dictation context ||| اقرأ النص من لقطة النافذة المركّز عليها بـ OCR محلي وأضفه كسياق للإملاء
+Google Meet speaker names ||| أسماء المتحدثين في Google Meet
+Name remote speakers in calls you take in the installed Google Meet app, from who its window shows speaking ||| سمّ المتحدثين البعيدين في المكالمات التي تجريها في تطبيق Google Meet المثبّت، حسب من تعرض نافذته أنه يتحدث
+Choose meeting audio ||| اختيار صوت الاجتماع
+Record one app or one output device in meetings instead of all computer audio ||| سجّل تطبيقاً واحداً أو جهاز إخراج واحداً في الاجتماعات بدلاً من كل صوت الحاسوب
+All computer audio ||| كل صوت الحاسوب
+not playing now ||| لا يُشغّل الآن
+Meeting events for other apps ||| أحداث الاجتماع لتطبيقات أخرى
+Let apps on this computer see which meeting Hex is recording and when it starts, stops, or fails ||| اسمح لتطبيقات على هذا الحاسوب برؤية أي اجتماع يسجّله Hex ومتى يبدأ أو يتوقف أو يفشل
+Leave dictation out of meetings ||| استبعاد الإملاء من الاجتماعات

@@ -1,0 +1,200 @@
+In some apps ||| في بعض التطبيقات
+Used there instead ||| يُستخدم هناك بدلاً منه
+Pastes your words as Hex heard them ||| يلصق كلماتك كما سمعها Hex
+Only: {} ||| فقط: {}
+Copied ||| نُسخ
+Copy all ||| نسخ الكل
+Copy section ||| نسخ القسم
+Chapters ||| الفصول
+Delete ||| حذف
+Remove ||| إزالة
+Dictation ||| الإملاء
+Send ||| إرسال
+Printed ||| مطبوع
+Raw ||| خام
+Dictate without processing ||| الإملاء دون معالجة
+Without processing ||| دون معالجة
+Skips every step ||| يتخطى كل خطوة
+Paste your words as Hex heard them, skipping every step ||| الصق كلماتك كما سمعها Hex، متخطياً كل خطوة
+Voice Action ||| إجراء صوتي
+Application ||| التطبيق
+Global ||| عام
+Fallback for everything ||| بديل لكل شيء
+No activation rules ||| لا قواعد تفعيل
+Untitled mode ||| وضع بلا عنوان
+Used unless a more specific mode matches. ||| يُستخدم ما لم يطابق وضع أكثر تحديداً.
+Name ||| الاسم
+Applications ||| التطبيقات
+Switch when an app is frontmost ||| التبديل عندما يكون تطبيق في المقدمة
+Done ||| تم
+Corrections ||| التصحيحات
+Language and on-device speech model ||| اللغة ونموذج الكلام على الجهاز
+Microphone ||| الميكروفون
+Dictation shortcut ||| اختصار الإملاء
+Paste last dictation ||| لصق آخر إملاء
+Capture ||| الالتقاط
+Processing ||| المعالجة
+Shortcut ||| الاختصار
+OpenCode ||| OpenCode
+Default ||| افتراضي
+Automatic ||| تلقائي
+Version {} ||| الإصدار {}
+v{} ||| v{}
+Hold ||| استمرار
+Activity ||| النشاط
+Voice commands ||| الأوامر الصوتية
+While dictating ||| أثناء الإملاء
+Mute ||| كتم
+Pause media ||| إيقاف الوسائط مؤقتاً
+Lower audio ||| خفض الصوت
+Lower to ||| الخفض إلى
+Percent of the current output volume ||| نسبة من مستوى الصوت الحالي
+Volume while recording ||| مستوى الصوت أثناء التسجيل
+Also pause the browser ||| إيقاف المتصفح مؤقتاً أيضاً
+YouTube and other tabs, resumed only if Hex paused them ||| YouTube وتبويبات أخرى، تُستأنف فقط إذا أوقفها Hex
+Lets Hex hear whether a tab is playing ||| يتيح لـ Hex سماع ما إذا كان تبويب يعمل
+Do nothing ||| لا تفعل شيئاً
+Recording indicator ||| مؤشر التسجيل
+Show the dictation pill at the top or bottom of the screen ||| إظهار كبسولة الإملاء أعلى الشاشة أو أسفلها
+Checks for new Hex releases in the background ||| يتحقق من إصدارات Hex الجديدة في الخلفية
+Launch at login ||| التشغيل عند تسجيل الدخول
+Top ||| أعلى
+Bottom ||| أسفل
+Off ||| متوقف
+Disabled ||| معطّل
+System default ||| الافتراضي في النظام
+Hex Microphone is the system default, so Hex listens to {} ||| Hex Microphone هو الافتراضي في النظام، لذا يستمع Hex إلى {}
+not connected ||| غير متصل
+{built_in} is off while the lid is closed, so Hex listens to {input} ||| {built_in} متوقف ما دام الغطاء مغلقاً، لذا يستمع Hex إلى {input}
+{} is off while the lid is closed ||| {} متوقف ما دام الغطاء مغلقاً
+off while the lid is closed ||| متوقف ما دام الغطاء مغلقاً
+{} isn't connected. Using your Mac's input. ||| {} غير متصل. سيُستخدم مدخل الـ Mac.
+{} isn't connected. Using the system input. ||| {} غير متصل. سيُستخدم مدخل النظام.
+24 hours ||| 24 ساعة
+7 days ||| 7 أيام
+30 days ||| 30 يوماً
+Forever ||| للأبد
+No corrections in this mode. ||| لا تصحيحات في هذا الوضع.
+No transformations in this mode. ||| لا تحويلات في هذا الوضع.
+History is off ||| السجل متوقف
+Choose how long to keep dictations to see them here. ||| اختر مدة الاحتفاظ بالإملاءات لعرضها هنا.
+Everything you dictate is kept here. ||| كل ما تمليه محفوظ هنا.
+Everything you dictate is kept here for {}. ||| كل ما تمليه محفوظ هنا لمدة {}.
+No dictations retained yet ||| لا إملاءات محفوظة بعد
+No dictations match ||| لا إملاءات مطابقة
+Select a history entry ||| اختر عنصراً من السجل
+History could not be loaded. ||| تعذّر تحميل السجل.
+Hex could not apply this change. ||| تعذّر على Hex تطبيق هذا التغيير.
+Raw transcript ||| النص المفرّغ الخام
+Ready ||| جاهز
+Listening ||| يستمع
+Model required ||| يلزم نموذج
+Unavailable ||| غير متاح
+Recording ||| جارٍ التسجيل
+Transcribing ||| جارٍ التفريغ
+Add ||| إضافة
+Add Application ||| إضافة تطبيق
+Add a key ||| إضافة مفتاح
+Add a key Linux can register ||| إضافة مفتاح يستطيع Linux تسجيله
+Let Hex hear you ||| اسمح لـ Hex بسماعك
+Windows has the microphone turned off for desktop apps. ||| ميكروفون Windows متوقف لتطبيقات سطح المكتب.
+Turn on “Let desktop apps access your microphone” in Windows Settings. ||| شغّل «السماح لتطبيقات سطح المكتب بالوصول إلى ميكروفونك» في إعدادات Windows.
+Add a modifier ||| إضافة معدّل
+Already in use ||| مستخدم بالفعل
+Behavior ||| السلوك
+Change shortcut ||| تغيير الاختصار
+Check again ||| التحقق مجدداً
+Checking for OpenCode ||| جارٍ البحث عن OpenCode
+Checking… ||| جارٍ التحقق…
+Choose how much reasoning the model should use ||| اختر مقدار الاستدلال الذي يستخدمه النموذج
+Clear shortcut ||| مسح الاختصار
+Click to record a new shortcut ||| انقر لتسجيل اختصار جديد
+Confirm delete ||| تأكيد الحذف
+Create a config file to define reusable transformations. ||| أنشئ ملف إعداد لتعريف تحويلات قابلة لإعادة الاستخدام.
+Custom transformations ||| تحويلات مخصصة
+Custom transformations are unavailable. ||| التحويلات المخصصة غير متاحة.
+Deadline ||| المهلة
+Delete mode ||| حذف الوضع
+Describe how OpenCode should rewrite your dictation… ||| صف كيف ينبغي أن يعيد OpenCode صياغة إملائك…
+Disable ||| تعطيل
+Either ||| أيٌّ منهما
+Enable ||| تشغيل
+Enable on launch ||| التشغيل عند البدء
+Every registered transformation is already included. ||| كل تحويل مسجّل مضاف بالفعل.
+Finding applications… ||| جارٍ البحث عن التطبيقات…
+Hex could not load the OpenCode model catalog. ||| تعذّر على Hex تحميل كتالوج نماذج OpenCode.
+Input device for dictation and commands ||| جهاز الإدخال للإملاء والأوامر
+OpenCode isn't running ||| OpenCode لا يعمل
+Install or start OpenCode to transform dictated text. ||| ثبّت OpenCode أو شغّله لتحويل النص المملى.
+Instructions ||| التعليمات
+Keep Hex in the menu bar when Settings is closed ||| إبقاء Hex في شريط القوائم عند إغلاق الإعدادات
+Keeps the microphone open for instant start and pre-roll ||| يبقي الميكروفون مفتوحاً للبدء الفوري والتسجيل المسبق
+Latency ||| زمن الاستجابة
+Left ||| يسار
+Loading OpenCode… ||| جارٍ تحميل OpenCode…
+Loading custom transformations… ||| جارٍ تحميل التحويلات المخصصة…
+Meetings ||| الاجتماعات
+Mode name ||| اسم الوضع
+Mute or pause other audio during dictation ||| كتم أو إيقاف الصوت الآخر مؤقتاً أثناء الإملاء
+No applications found. ||| لم يُعثر على تطبيقات.
+Open OpenCode setup ||| فتح إعداد OpenCode
+Open settings ||| فتح الإعدادات
+Calendar ||| التقويم
+Calendars ||| التقاويم
+Calendar access is off ||| الوصول إلى التقويم متوقف
+Allow Hex under Privacy & Security › Calendars to get meeting reminders ||| اسمح لـ Hex في الخصوصية والأمان › التقاويم للحصول على تذكيرات الاجتماعات
+Names each recording after its calendar event ||| يسمّي كل تسجيل حسب حدث تقويمه
+Connect calendar ||| ربط التقويم
+Remind me before meetings ||| ذكّرني قبل الاجتماعات
+Shows a reminder with Record and Join buttons ||| يعرض تذكيراً بزرّي «تسجيل» و«انضمام»
+Keep meetings ||| الاحتفاظ بالاجتماعات
+Keep audio ||| الاحتفاظ بالصوت
+Same as meetings ||| مثل الاجتماعات
+Export ||| تصدير
+Follows Keep meetings unless you choose a shorter window ||| يتبع «الاحتفاظ بالاجتماعات» ما لم تختر مدة أقصر
+Moves audio to the Trash and keeps transcripts and notes ||| ينقل الصوت إلى سلة المحذوفات ويحتفظ بالنصوص والملاحظات
+Moves meetings in Hex to the Trash. Exported Markdown stays. ||| ينقل اجتماعات Hex إلى سلة المحذوفات. يبقى Markdown المصدّر.
+Moves new meetings in Hex to the Trash. Exported Markdown stays. ||| ينقل الاجتماعات الجديدة في Hex إلى سلة المحذوفات. يبقى Markdown المصدّر.
+Deleted after {} ||| يُحذف بعد {}
+Remind me ||| ذكّرني
+At start ||| عند البدء
+1 min ||| دقيقة واحدة
+2 min ||| دقيقتان
+5 min ||| 5 دقائق
+No meetings in the next two days ||| لا اجتماعات في اليومين القادمين
+All calendars ||| كل التقاويم
+{included} of {total} calendars ||| {included} من {total} تقويم
+Tomorrow ||| غداً
+Starts in {} min ||| يبدأ خلال {} دقيقة
+Starting now ||| يبدأ الآن
+Started {} min ago ||| بدأ قبل {} دقيقة
+{} · Hex records automatically ||| {} · يسجّل Hex تلقائياً
+Don't record ||| لا تسجّل
+Join ||| انضمام
+Join & record ||| انضمام وتسجيل
+OpenCode is unavailable ||| OpenCode غير متاح
+OpenCode model ||| نموذج OpenCode
+OpenCode transformation ||| تحويل OpenCode
+OpenCode transformation will be available after Hex connects to OpenCode. ||| سيتوفر تحويل OpenCode بعد اتصال Hex بـ OpenCode.
+Share dictation shortcut with other apps ||| مشاركة اختصار الإملاء مع تطبيقات أخرى
+Use another microphone instead of Bluetooth ||| استخدام ميكروفون آخر بدلاً من Bluetooth
+Use the Mac's microphone instead of Bluetooth ||| استخدام ميكروفون الـ Mac بدلاً من Bluetooth
+Keeps AirPods and other headsets out of call-quality audio ||| يبقي AirPods والسماعات الأخرى خارج وضع صوت المكالمات
+{bluetooth} is Bluetooth, so Hex listens to {input} ||| {bluetooth} يعمل عبر Bluetooth، لذا يستمع Hex إلى {input}
+Other apps see your dictation key too, so it can also be push-to-talk in apps like Discord ||| ترى التطبيقات الأخرى مفتاح الإملاء أيضاً، فيمكن أن يكون ضغطاً للتحدث في تطبيقات مثل Discord
+Paste with Ctrl+Shift+V so terminals accept it ||| اللصق بـ Ctrl+Shift+V حتى تقبله الطرفيات
+Permissions needed ||| إذونات مطلوبة
+Preparing voice commands ||| جارٍ تجهيز الأوامر الصوتية
+Press a shortcut ||| اضغط اختصاراً
+Press shortcut ||| اضغط الاختصار
+Press to start dictating, press again to transcribe ||| اضغط لبدء الإملاء، واضغط مجدداً للتفريغ
+Re-paste the most recent dictation ||| إعادة لصق أحدث إملاء
+Start and stop an annotation ||| بدء التدوين وإيقافه
+Refresh ||| تحديث
+Replacement (e.g. OpenCode) ||| الاستبدال (مثلاً OpenCode)
+Switch to {channel} {version} ||| التبديل إلى {channel} {version}
+Restart to update ||| إعادة التشغيل للتحديث
+Restart after meeting ||| إعادة التشغيل بعد الاجتماع
+Hex is recording a meeting. You can restart once it ends. ||| Hex يسجّل اجتماعاً. يمكنك إعادة التشغيل بعد انتهائه.
+Hex is finishing the recording. You can restart when it’s done. ||| Hex يُنهي التسجيل. يمكنك إعادة التشغيل عند اكتماله.
+Retry ||| إعادة المحاولة

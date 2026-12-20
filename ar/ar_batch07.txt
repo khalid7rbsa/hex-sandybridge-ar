@@ -1,0 +1,200 @@
+Control ||| Control
+Up ||| أعلى
+Down ||| أسفل
+Return ||| Return
+Escape ||| Escape
+Tab ||| Tab
+Backspace ||| Backspace
+Caps Lock ||| Caps Lock
+Esc ||| Esc
+Extra shortcut 1 ||| اختصار إضافي 1
+Extra shortcut 2 ||| اختصار إضافي 2
+Extra shortcut 3 ||| اختصار إضافي 3
+Extra shortcut 4 ||| اختصار إضافي 4
+Recording a shortcut ||| جارٍ تسجيل اختصار
+Meeting capsule ||| كبسولة الاجتماع
+Jump to a list item by typing ||| الانتقال إلى عنصر قائمة بالكتابة
+Jump to the first or last search result ||| الانتقال إلى أول نتيجة بحث أو آخرها
+Cancel recording a shortcut ||| إلغاء تسجيل اختصار
+Clear an optional shortcut ||| مسح اختصار اختياري
+Move focus to the meeting capsule controls ||| نقل التركيز إلى عناصر تحكم كبسولة الاجتماع
+Activate the focused meeting capsule control ||| تفعيل عنصر تحكم كبسولة الاجتماع المركّز عليه
+Cancel a meeting capsule drag ||| إلغاء سحب كبسولة الاجتماع
+Paste when the capsule shows Paste ||| اللصق عندما تعرض الكبسولة «لصق»
+Choose directly from suggestions ||| الاختيار مباشرة من الاقتراحات
+Press again ||| اضغط مجدداً
+Ctrl ||| Ctrl
+Enter ||| Enter
+Space ||| Space
+Home ||| Home
+End ||| End
+Type text ||| كتابة نص
+Live text ||| النص المباشر
+Faster live text ||| نص مباشر أسرع
+Stop phrase ||| عبارة الإيقاف
+Hold through other keys ||| الاستمرار عبر مفاتيح أخرى
+Live typing ||| الكتابة المباشرة
+Live chapters ||| الفصول المباشرة
+Delete transcript lines ||| حذف أسطر النص المفرّغ
+Select lines in a saved meeting transcript and delete them. Summaries, copies, and the Markdown file use what's left ||| حدّد أسطراً في نص اجتماع محفوظ واحذفها. تستخدم الملخصات والنسخ وملف Markdown ما تبقى
+Names in the window you're dictating into help Hex spell them. Never saved ||| تساعد الأسماء في النافذة التي تملي فيها Hex على كتابتها. لا تُحفظ أبداً
+When you fix a name in text Hex just pasted, Hex adds the corrected spelling to Vocabulary ||| عندما تصحح اسماً في نص لصقه Hex للتو، يضيف Hex التهجئة المصححة إلى المفردات
+Screenshots ||| لقطات الشاشة
+Press ⌘⇧4 to capture an area, or press Space for a window. The shot goes on the clipboard and into a folder ||| اضغط ⌘⇧4 لالتقاط منطقة، أو Space لنافذة. تُنسخ اللقطة إلى الحافظة وإلى مجلد
+Saves to ||| يُحفظ في
+macOS takes this shortcut first. Turn off its screenshot shortcuts in Keyboard Shortcuts › Screenshots, or choose another ||| يستحوذ macOS على هذا الاختصار أولاً. أوقف اختصارات لقطات الشاشة في اختصارات لوحة المفاتيح › لقطات الشاشة، أو اختر آخر
+Open Keyboard Settings ||| فتح إعدادات لوحة المفاتيح
+Full screen · Click to capture ||| الشاشة الكاملة · انقر للالتقاط
+Record screen ||| تسجيل الشاشة
+Needs Annotate ||| يحتاج «تدوين»
+Full screen · Click to record ||| الشاشة الكاملة · انقر للتسجيل
+Screen recording ||| تسجيل الشاشة
+Nothing was said ||| لم يُقل شيء
+Trim ||| اقتطاع
+Open in Editor ||| فتح في المحرر
+Show in Finder ||| إظهار في Finder
+Move to Trash ||| نقل إلى سلة المحذوفات
+Captures ||| عمليات الالتقاط
+No captures yet. ||| لا عمليات التقاط بعد.
+Shots, recordings, and annotations from the last 30 days show here. ||| تظهر هنا اللقطات والتسجيلات والتدوينات من آخر 30 يوماً.
+Annotation ||| التدوين
+Video expired ||| انتهى الفيديو
+No captures match. ||| لا عمليات التقاط مطابقة.
+Search captures ||| البحث في عمليات الالتقاط
+Annotate on GNOME ||| التدوين على GNOME
+Transform typed text ||| تحويل النص المكتوب
+Typed text ||| النص المكتوب
+Runs Output on what you typed ||| يشغّل «الناتج» على ما كتبته
+Replaces what you typed where it is ||| يستبدل ما كتبته في موضعه
+Recording light ||| ضوء التسجيل
+Steady ||| ثابت
+Slow blink ||| وميض بطيء
+Terminal paste shortcut ||| اختصار لصق الطرفية
+Another dictation shortcut that always pastes with Ctrl+Shift+V ||| اختصار إملاء آخر يلصق دائماً بـ Ctrl+Shift+V
+Release notes link ||| رابط ملاحظات الإصدار
+Release notes ||| ملاحظات الإصدار
+OpenCode in WSL ||| OpenCode في WSL
+Process API transcripts ||| معالجة نصوص API
+Timestamps in API transcripts ||| الطوابع الزمنية في نصوص API
+Appearance ||| المظهر
+Use light or dark for the main window instead of the system's ||| استخدام الفاتح أو الداكن للنافذة الرئيسية بدلاً من النظام
+Theme ||| السمة
+Light mode ||| الوضع الفاتح
+Dark mode ||| الوضع الداكن
+Return to app ||| العودة إلى التطبيق
+If another app comes to the front while you dictate, Hex switches back to the app you started in before pasting. If it can't, nothing is pasted and Paste last dictation has the text. ||| إذا ظهر تطبيق آخر في المقدمة أثناء الإملاء، يعود Hex إلى التطبيق الذي بدأت فيه قبل اللصق. إن لم يستطع، لا يُلصق شيء ويحتفظ «لصق آخر إملاء» بالنص.
+Only on speakers ||| السماعات فقط
+Apply "While dictating" only when sound plays through speakers. Headphones are left alone. ||| طبّق «أثناء الإملاء» فقط عندما يُشغّل الصوت عبر السماعات. تُترك السماعات الرأسية كما هي.
+Could not play: {} ||| تعذّر التشغيل: {}
+No audio output is available. ||| لا مخرج صوت متاح.
+Playback stopped. ||| توقف التشغيل.
+Extra dictation shortcut ||| اختصار إملاء إضافي
+More dictation shortcuts ||| مزيد من اختصارات الإملاء
+Up to four more shortcuts that each dictate like the main one, each with its own mode ||| حتى أربعة اختصارات إضافية يملي كل منها مثل الرئيسي، ولكل منها وضعه
+Extra shortcut {} ||| الاختصار الإضافي {}
+Add shortcut ||| إضافة اختصار
+Switch model with keyboard language ||| تبديل النموذج مع لغة لوحة المفاتيح
+When you switch keyboard language, Hex switches to the speech model you picked for it ||| عند تبديل لغة لوحة المفاتيح، ينتقل Hex إلى نموذج الكلام الذي اخترته لها
+Switch model with app ||| تبديل النموذج مع التطبيق
+Each mode can pick a speech model; Hex switches to it when you change apps ||| يمكن لكل وضع اختيار نموذج كلام؛ ينتقل Hex إليه عند تغيير التطبيقات
+Pause from menu bar ||| الإيقاف المؤقت من شريط القوائم
+Add Pause Hex to the menu bar. While paused, Hex ignores its shortcuts so other apps get the keys ||| أضف «إيقاف Hex مؤقتاً» إلى شريط القوائم. أثناء الإيقاف، يتجاهل Hex اختصاراته فتحصل التطبيقات الأخرى على المفاتيح
+Select multiple dictations ||| اختيار عدة إملاءات
+Shift-click, Cmd-click (Ctrl on Windows and Linux) or drag to select several dictations, then copy or delete them together ||| انقر مع Shift، أو انقر مع Cmd (Ctrl في Windows وLinux)، أو اسحب لاختيار عدة إملاءات، ثم انسخها أو احذفها معاً
+{} dictations selected ||| {} إملاءات محددة
+Copy puts the selected dictations on the clipboard, oldest first, with a blank line between each ||| يضع «نسخ» الإملاءات المحددة في الحافظة، الأقدم أولاً، مع سطر فارغ بين كل منها
+Delete {} dictations ||| حذف {} إملاءات
+Phrase ||| العبارة
+Use at least two words ||| استخدم كلمتين على الأقل
+Use at least six letters ||| استخدم ستة أحرف على الأقل
+The voice prompt asked for nothing ||| لم تطلب المطالبة الصوتية شيئاً
+This desktop doesn't offer the input method Live typing needs (GNOME doesn't), so dictations paste normally ||| لا يوفر سطح المكتب هذا طريقة الإدخال التي تحتاجها الكتابة المباشرة (GNOME لا يوفرها)، لذا تُلصق الإملاءات عادةً
+Live words need the GPU, and Speech engine is set to CPU ||| تحتاج الكلمات المباشرة إلى GPU، ومحرك الكلام مضبوط على CPU
+This speech model doesn't show live words. Pick {first} or {second}. ||| هذا النموذج لا يعرض كلمات مباشرة. اختر {first} أو {second}.
+This speech model doesn't show live words. Pick {}. ||| هذا النموذج لا يعرض كلمات مباشرة. اختر {}.
+The selected speech model doesn't show live words ||| النموذج المحدد لا يعرض كلمات مباشرة
+Browser access to the local API ||| وصول المتصفح إلى API المحلي
+Origins ||| الأصول
+Smaller model files ||| ملفات نماذج أصغر
+Turn on Labs › Smaller model files to use it. ||| شغّل Labs › ملفات نماذج أصغر لاستخدامه.
+{model} needs Labs › Smaller model files, so Hex uses {fallback} until you turn it on or choose another model ||| يحتاج {model} إلى Labs › ملفات نماذج أصغر، لذا يستخدم Hex {fallback} حتى تشغّله أو تختار نموذجاً آخر
+These files run only on the CPU. Set General › Speech engine to CPU to use them. ||| هذه الملفات تعمل على CPU فقط. اضبط «عام › محرك الكلام» على CPU لاستخدامها.
+Set General › Speech engine to CPU to use it. ||| اضبط «عام › محرك الكلام» على CPU لاستخدامه.
+{model} runs only on the CPU, so Hex uses {fallback} until you set General › Speech engine to CPU or choose another model ||| يعمل {model} على CPU فقط، لذا يستخدم Hex {fallback} حتى تضبط «عام › محرك الكلام» على CPU أو تختار نموذجاً آخر
+YOLO mode ||| وضع YOLO
+Only in ||| فقط في
+Every app ||| كل تطبيق
+Rewrite reads nearby text ||| إعادة الصياغة تقرأ النص المجاور
+Rewrite uses the text around the cursor to spell names and terms right and fit where it pastes. ||| تستخدم إعادة الصياغة النص حول المؤشر لكتابة الأسماء والمصطلحات بشكل صحيح وتناسب موضع اللصق.
+That text goes to the mode's OpenCode model, which may be a cloud provider. Password fields are never read. ||| يذهب ذلك النص إلى نموذج OpenCode الخاص بالوضع، وقد يكون مزوّداً سحابياً. لا تُقرأ حقول كلمات المرور أبداً.
+Clean up with Apple Intelligence ||| التنقية باستخدام Apple Intelligence
+Removes ums, repeats, and self-corrections in English, and writes spoken numbers, emails, and links as text ||| يزيل um والتكرارات والتصحيحات الذاتية في الإنجليزية، ويكتب الأرقام والبريد والروابط المنطوقة كنص
+Remove ums, repeats, and things you correct out loud from English dictations, with a small model on this Mac that never adds a word ||| أزل um والتكرارات وما تصححه بصوت عالٍ من الإملاءات الإنجليزية، بنموذج صغير على هذا الـ Mac لا يضيف كلمة أبداً
+Test the next cleanup model on English dictations, which also writes spoken numbers, emails, and links as text, from a model folder on this computer ||| اختبر نموذج التنقية التالي على الإملاءات الإنجليزية، والذي يكتب أيضاً الأرقام والبريد والروابط المنطوقة كنص، من مجلد نماذج على هذا الحاسوب
+Neutral voice ||| صوت محايد
+Rewrites on this Mac instead of any other rewrite. ||| يعيد الصياغة على هذا الـ Mac بدلاً من أي إعادة صياغة أخرى.
+Rewrite dictations in chosen modes into plain, neutral wording on this Mac, so your writing style doesn't show ||| أعد صياغة الإملاءات في أوضاع مختارة إلى لغة بسيطة محايدة على هذا الـ Mac، حتى لا يظهر أسلوب كتابتك
+Paste short dictations fast ||| لصق الإملاءات القصيرة بسرعة
+Short dictations paste without the OpenCode rewrite, under a word count you set per mode ||| تُلصق الإملاءات القصيرة دون إعادة صياغة OpenCode، تحت عدد كلمات تحدده لكل وضع
+Skip for short dictations ||| تخطّي الإملاءات القصيرة
+Words. Shorter dictations paste right away, without the rewrite. ||| كلمات. تُلصق الإملاءات الأقصر فوراً، دون إعادة الصياغة.
+Rewrite as a prompt ||| إعادة الصياغة كمطالبة
+Turns what you say into a short prompt on this Mac, instead of any other rewrite. ||| يحوّل ما تقوله إلى مطالبة قصيرة على هذا الـ Mac، بدلاً من أي إعادة صياغة أخرى.
+Turn dictations in chosen modes into a short prompt for coding agents on this Mac: the goal first, then constraints, done when, and open questions as lists ||| حوّل الإملاءات في أوضاع مختارة إلى مطالبة قصيرة لوكلاء البرمجة على هذا الـ Mac: الهدف أولاً، ثم القيود، وشرط الإنجاز، والأسئلة المفتوحة كقوائم
+Screenshots folder ||| مجلد لقطات الشاشة
+Couldn't save to {folder}: {error} ||| تعذّر الحفظ في {folder}: {error}
+Upcoming meetings in menu bar ||| الاجتماعات القادمة في شريط القوائم
+Show your next calendar meetings in the menu bar menu. Choosing one with a call link opens it. That click doesn't start a recording. ||| اعرض اجتماعات تقويمك القادمة في قائمة شريط القوائم. اختيار اجتماع له رابط مكالمة يفتحه. تلك النقرة لا تبدأ تسجيلاً.
+Vocabulary help ||| مساعدة المفردات
+Words on screen ||| الكلمات على الشاشة
+Learn from corrections ||| التعلّم من التصحيحات
+Free memory when idle ||| تحرير الذاكرة عند الخمول
+Left and right keys ||| مفاتيح اليسار واليمين
+Model test details ||| تفاصيل اختبار النموذج
+Call recording controls on GNOME ||| عناصر تحكم تسجيل المكالمات في GNOME
+Annotate last 15 seconds ||| تدوين آخر 15 ثانية
+Dictation for a command ||| الإملاء لأمر
+Rewrite by voice ||| إعادة الصياغة بالصوت
+Copy a capture as one file ||| نسخ عملية التقاط كملف واحد
+Tab completion for hex ||| إكمال Tab لـ hex
+A Hex Microphone other apps can pick, with live voice filters ||| Hex Microphone يمكن للتطبيقات الأخرى اختياره، مع مرشحات صوت مباشرة
+Split a meeting's text into chapters while it records ||| تقسيم نص الاجتماع إلى فصول أثناء تسجيله
+Help Parakeet-based speech models hear your Vocabulary words. Rewriting and search use them anyway ||| ساعد نماذج الكلام المبنية على Parakeet على سماع كلمات مفرداتك. إعادة الصياغة والبحث يستخدمانها على أي حال
+Tell left and right Option, Command, Shift, and Control apart, so Right Command + Right Option doesn't trigger from the left keys ||| ميّز بين Option وCommand وShift وControl اليمنى واليسرى، حتى لا يُفعّل Right Command + Right Option من المفاتيح اليسرى
+Show each speech model's error rate, language, and how it was tested, in the model list ||| اعرض معدل خطأ كل نموذج كلام ولغته وكيف اختُبر، في قائمة النماذج
+Offer Parakeet Ultra, a tuned Parakeet v3 from Moondream, in the speech model list ||| اعرض Parakeet Ultra، وهو Parakeet v3 مضبوط من Moondream، في قائمة نماذج الكلام
+Use Menu, Pause, or Scroll Lock as a shortcut by itself, such as Caps Lock remapped to Menu ||| استخدم Menu أو Pause أو Scroll Lock كاختصار وحده، مثل إعادة تعيين Caps Lock إلى Menu
+Use Insert, Home, End, Page Up, or Page Down as a shortcut by itself ||| استخدم Insert أو Home أو End أو Page Up أو Page Down كاختصار وحده
+Shorten long pauses before the recording is turned into text, so slow computers paste sooner ||| اختصر الفترات الطويلة قبل تحويل التسجيل إلى نص، لتلصق أجهزة الحاسوب البطيئة أسرع
+Add your own speech model files saved in smaller formats (Q6_K, Q5_K, or Q4_K). They take less space, but Hex hasn't checked them, so accuracy may vary. ||| أضف ملفات نماذج كلام الخاصة بك بصيغ أصغر (Q6_K أو Q5_K أو Q4_K). تشغل مساحة أقل، لكن Hex لم يتحقق منها، لذا قد تتفاوت الدقة.
+Show only downloaded speech models in the list, with the space they take ||| اعرض النماذج المنزّلة فقط في القائمة، مع المساحة التي تشغلها
+Keep the audio of your dictations in History, so you can turn them into text again with another speech model ||| احفظ صوت إملاءاتك في السجل، لتحوّلها إلى نص مجدداً بنموذج كلام آخر
+Show a link to what changed in this version at the bottom of the sidebar ||| اعرض رابط ما تغيّر في هذا الإصدار أسفل الشريط الجانبي
+Add a shortcut that runs your Output steps on text you typed and replaces it. ||| أضف اختصاراً يشغّل خطوات «الناتج» على نص كتبته ويستبدله.
+On GNOME, float the recording offer and the small recording indicator over your call. Works only while XWayland is already running ||| في GNOME، أظهر عرض التسجيل ومؤشر التسجيل الصغير فوق مكالمتك. يعمل فقط عندما يكون XWayland قيد التشغيل مسبقاً
+On GNOME, show Annotate's recording controls and drawing over your screen. Works only while XWayland is already running. Esc can't stop drawing there, so use the pen button or let go of the Annotate key. ||| في GNOME، اعرض عناصر تحكم تسجيل «تدوين» والرسم فوق شاشتك. يعمل فقط عندما يكون XWayland قيد التشغيل مسبقاً. لا يستطيع Esc إيقاف الرسم هناك، لذا استخدم زر القلم أو أفلت مفتاح «تدوين».
+Add an audio file to Meetings and turn it into text on this Mac ||| أضف ملف صوت إلى الاجتماعات وحوّله إلى نص على هذا الـ Mac
+Press Caps Lock to start dictating and again to finish. Hex keeps Caps Lock off and uses its light while it records and writes the text ||| اضغط Caps Lock لبدء الإملاء ومجدداً للإنهاء. يُبقي Hex مفتاح Caps Lock متوقفاً ويستخدم ضوءه أثناء التسجيل وكتابة النص
+Use OpenCode running in your default WSL distribution for rewriting in Modes and the Modes model list. Looking for it can start WSL ||| استخدم OpenCode العاملة في توزيعة WSL الافتراضية لإعادة الصياغة في الأوضاع وقائمة نماذج الأوضاع. البحث عنها قد يشغّل WSL
+Apps that use Hex's local API can ask when each word or phrase starts and ends ||| يمكن للتطبيقات التي تستخدم API المحلي لـ Hex أن تسأل متى تبدأ كل كلمة أو عبارة وتنتهي
+Let web pages from the addresses you list use Hex's local API. They still need the API token ||| اسمح لصفحات الويب من العناوين التي تسردها باستخدام API المحلي لـ Hex. ما زالت تحتاج رمز API
+Say "rewrite this" and then what you want. Hex redoes the text with the mode's AI model. ||| قل «أعد صياغة هذا» ثم ما تريد. يعيد Hex كتابة النص بنموذج الذكاء الاصطناعي للوضع.
+Print a script for bash, zsh, fish, elvish, or PowerShell that completes hex commands, with hex completions <shell> ||| اطبع سكربتاً لـ bash أو zsh أو fish أو elvish أو PowerShell يكمل أوامر hex، عبر hex completions <shell>
+Press Return after a dictation is pasted, so the message sends itself ||| اضغط Return بعد لصق الإملاء، لتُرسل الرسالة نفسها
+Copy a kept dictation's audio as a file from History, the menu bar, or the tray. Needs Keep recordings. ||| انسخ صوت إملاء محفوظ كملف من السجل أو شريط القوائم أو علبة النظام. يتطلب «الاحتفاظ بالتسجيلات».
+Say a phrase to finish a hands-free dictation. The phrase isn't added to the text. ||| قل عبارة لإنهاء إملاء دون استخدام اليدين. لا تُضاف العبارة إلى النص.
+Transcription uses these only with Labs › Vocabulary help on; rewriting and search always do ||| يستخدم التفريغ هذه فقط عند تشغيل Labs › مساعدة المفردات؛ أما إعادة الصياغة والبحث فيستخدمانها دائماً
+Fix clearly misheard words and things you correct out loud in each dictation, using Apple Intelligence on this Mac ||| صحّح الكلمات المسموعة خطأً بوضوح وما تصححه بصوت عالٍ في كل إملاء، باستخدام Apple Intelligence على هذا الـ Mac
+Sort the speech model list by size or name and show only models for your language ||| رتّب قائمة نماذج الكلام حسب الحجم أو الاسم واعرض نماذج لغتك فقط
+The speech model list shows the model you're using first ||| تعرض قائمة نماذج الكلام النموذج الذي تستخدمه أولاً
+Show your words next to the small recording indicator (Dictation HUD) as you speak, before the text is pasted ||| اعرض كلماتك بجانب مؤشر التسجيل الصغير (شاشة عرض الإملاء) أثناء تحدثك، قبل لصق النص
+Show live words sooner, and paste text from the same shorter lookahead, at a little more GPU work ||| اعرض الكلمات المباشرة أسرع، والصق النص من نفس التطلع الأقصر، بعمل إضافي بسيط على GPU
+On Wayland, show your words in the text box as you speak, then Hex types the text there ||| في Wayland، اعرض كلماتك في مربع النص أثناء تحدثك، ثم يكتب Hex النص هناك
+§ key alone ||| مفتاح § وحده
+Double-tap Option, Command, or Globe ||| نقر مزدوج على Option أو Command أو Globe
+In Double-tap mode, tap a shortcut made only of Option, Command, Shift, Control, or Globe, with no letter or number key, twice to dictate ||| في وضع النقر المزدوج، انقر مرتين على اختصار مكوّن فقط من Option أو Command أو Shift أو Control أو Globe، دون مفتاح حرف أو رقم، للإملاء
+If a shortcut is made only of Option, Command, Shift, Control, or Globe, with no letter or number key, pressing another key or clicking after the first second no longer ends the dictation. Let go to finish. ||| إذا كان الاختصار مكوّناً فقط من Option أو Command أو Shift أو Control أو Globe، دون مفتاح حرف أو رقم، فإن الضغط على مفتاح آخر أو النقر بعد الثانية الأولى لم يعد ينهي الإملاء. أفلت للإنهاء.
+Apps that use Hex's local API can ask for text with Global mode's replacements, corrections, rewriting, and transformations applied ||| يمكن للتطبيقات التي تستخدم API المحلي لـ Hex أن تطلب النص مع تطبيق استبدالات الوضع العام وتصحيحاته وإعادة صياغته وتحويلاته
+A command such as hex dictation start --print gets the text back when a dictation ends, without pasting or copying it ||| أمر مثل hex dictation start --print يعيد النص عند انتهاء الإملاء، دون لصقه أو نسخه
+A finished Annotate capture copies as one zip file, without the video or audio ||| تُنسخ عملية التقاط «تدوين» منتهية كملف zip واحد، دون الفيديو أو الصوت
+Add a Stats button to History that summarizes the dictations you kept, with time saved against your typing speed, the hour you dictate most, a year-long heatmap, and all-time totals kept beyond History's retention (counts only, no text). The hex history stats command prints it too ||| أضف زر «إحصاءات» إلى السجل يلخص الإملاءات التي حفظتها، مع الوقت الموفّر مقابل سرعة كتابتك، والساعة التي تملي فيها أكثر، وخريطة حرارية لسنة كاملة، وإجماليات كل الأوقات محفوظة بعد مدة احتفاظ السجل (أعداد فقط، بلا نص). أمر hex history stats يطبعها أيضاً

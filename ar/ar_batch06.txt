@@ -1,0 +1,200 @@
+Setting up Hex ||| جارٍ إعداد Hex
+Sign by saying your name ||| وقّع بقول اسمك
+Signed ||| موقّع
+speech model ||| نموذج الكلام
+Switch on Hex in System Settings ||| شغّل Hex في إعدادات النظام
+Talk instead of typing ||| تحدّث بدلاً من الكتابة
+That didn't work. Try again. ||| لم ينجح ذلك. أعد المحاولة.
+That's Hex ||| هذا Hex
+The download stopped. ||| توقف التنزيل.
+too long ||| طويل جداً
+Try again ||| إعادة المحاولة
+Two panic typos later. ||| بعد خطأين مطبعيين مذعورين.
+Typed with two typos. Spoken without any. ||| كُتب بخطأين مطبعيين. ونُطق بلا أخطاء.
+Typing ||| الكتابة
+Typing what you said… ||| جارٍ كتابة ما قلته…
+With Hex ||| مع Hex
+Without Hex ||| بدون Hex
+Your shortcut ||| اختصارك
+Your turn ||| دورك
+Lives quietly in your menu bar ||| يعيش بهدوء في شريط القوائم
+Lives quietly in your system tray ||| يعيش بهدوء في علبة النظام
+Open it again from your app launcher ||| افتحه مجدداً من مشغّل التطبيقات
+Discover ||| اكتشف
+Turned on · {} ||| مفعّل · {}
+Search {} labs ||| ابحث في {} ميزة
+All ||| الكل
+Models ||| النماذج
+New in Labs ||| جديد في Labs
+New ||| جديد
+Unfinished features. They may change or break. ||| ميزات غير مكتملة. قد تتغير أو تتعطل.
+No labs match ||| لا ميزات مطابقة
+Settings search ||| البحث في الإعدادات
+Find any setting in General with a search field ||| اعثر على أي إعداد في «عام» عبر حقل بحث
+Search settings ||| البحث في الإعدادات
+No settings match ||| لا إعدادات مطابقة
+Try another search ||| جرّب بحثاً آخر
+Nothing turned on yet ||| لم يُفعّل شيء بعد
+Record your screen, draw on it, and talk over it with a shortcut ||| سجّل شاشتك، ارسم عليها، وتحدّث فوقها باختصار
+Discard ||| تجاهل
+Next ||| التالي
+Search ||| بحث
+Search {} ||| البحث في {}
+Paste ||| لصق
+Inspect ||| فحص
+Annotation copied ||| نُسخ التدوين
+Open the annotation ||| فتح التدوين
+Send to… ||| إرسال إلى…
+Send to ||| إرسال إلى
+⇧-click to always send {site} here ||| انقر مع ⇧ لإرسال {site} هنا دائماً
+Always send {site} to {name} ||| أرسل {site} دائماً إلى {name}
+Always send {site} to… ||| أرسل {site} دائماً إلى…
+Remember ||| تذكّر
+New annotation ||| تدوين جديد
+Always send ||| أرسل دائماً
+to ||| إلى
+to… ||| إلى…
+Area ||| منطقة
+Window ||| نافذة
+Screen ||| الشاشة
+no speech ||| لا كلام
+Couldn't start ||| تعذّر البدء
+Couldn't save ||| تعذّر الحفظ
+Taken back ||| أُعيد
+Kept ||| محفوظ
+to hear you ||| ليسمعك
+to follow your clicks ||| لتتبع نقراتك
+turn Hex on in System Settings ||| شغّل Hex في إعدادات النظام
+restart Hex to start annotating ||| أعد تشغيل Hex لبدء التدوين
+All sessions ||| كل الجلسات
+always ||| دائماً
+taken back ||| أُعيد
+Couldn't reach OpenCode ||| تعذّر الوصول إلى OpenCode
+Couldn't send to {} ||| تعذّر الإرسال إلى {}
+Hex needs {} ||| يحتاج Hex إلى {}
+{} allowed ||| {} مسموح
+{} is on ||| {} مفعّل
+Sending to {} ||| جارٍ الإرسال إلى {}
+Send to {} ||| إرسال إلى {}
+Sent to {} ||| أُرسل إلى {}
+Processing… ||| جارٍ المعالجة…
+Undo ||| تراجع
+Redo ||| إعادة
+already sent ||| أُرسل بالفعل
+no suggestions ||| لا اقتراحات
+No sessions match ||| لا جلسات مطابقة
+session ||| جلسة
+Already sent to {} ||| أُرسل بالفعل إلى {}
+OpenCode didn't answer ||| لم يستجب OpenCode
+Caps Lock dictation ||| الإملاء بمفتاح Caps Lock
+Suggested ||| مقترح
+Recent ||| الأخير
+Search sessions… ||| البحث في الجلسات…
+New settings window ||| نافذة إعدادات جديدة
+Flat groups, plainer names and one-click controls in every settings view ||| مجموعات مسطحة، وأسماء أوضح، وعناصر تحكم بنقرة واحدة في كل شاشة إعدادات
+Names and terms Hex should spell your way ||| أسماء ومصطلحات ينبغي أن يكتبها Hex بطريقتك
+Dictation language ||| لغة الإملاء
+Open Hex at login ||| فتح Hex عند تسجيل الدخول
+Prefer the Mac's mic over AirPods ||| تفضيل ميكروفون الـ Mac على AirPods
+Prefer another mic over Bluetooth ||| تفضيل ميكروفون آخر على Bluetooth
+Bluetooth headsets sound worse while their mic is on ||| تبدو سماعات Bluetooth أسوأ أثناء تشغيل ميكروفونها
+Use names on screen ||| استخدام الأسماء على الشاشة
+Spells names from the window you're dictating into. Never saved ||| يكتب الأسماء الواردة في النافذة التي تملي فيها. لا تُحفظ أبداً
+Learn from your fixes ||| التعلّم من تصحيحاتك
+When you correct a pasted word, Hex adds it to Vocabulary ||| عندما تصحح كلمة ملصوقة، يضيفها Hex إلى المفردات
+Other audio while dictating ||| الصوت الآخر أثناء الإملاء
+Show in Dock ||| إظهار في Dock
+Hex always stays in the menu bar ||| يبقى Hex دائماً في شريط القوائم
+Dictation sounds ||| نغمات الإملاء
+Play when dictation starts and stops ||| التشغيل عند بدء الإملاء وإيقافه
+App language ||| لغة التطبيق
+Keep history for ||| الاحتفاظ بالسجل لمدة
+Saves the audio so you can transcribe a dictation again ||| يحفظ الصوت لتتمكن من إعادة تفريغ الإملاء
+Delete all history ||| حذف كل السجل
+Spelling ||| التهجئة
+Dictation starts instantly. Your system shows the mic in use ||| يبدأ الإملاء فوراً. يعرض نظامك الميكروفون قيد الاستخدام
+Keep the mic ready ||| إبقاء الميكروفون جاهزاً
+Which Control key ||| أي مفتاح Control
+Which Option key ||| أي مفتاح Option
+Which Shift key ||| أي مفتاح Shift
+Which Command key ||| أي مفتاح Command
+Which side ||| أي جانب
+The pill that shows Hex is listening ||| الكبسولة التي تُظهر أن Hex يستمع
+Get Dev builds ||| الحصول على إصدارات Dev
+New builds every day. They may break ||| إصدارات جديدة كل يوم. قد تتعطل
+Transcription ||| التفريغ الصوتي
+Set up… ||| إعداد…
+Teach me about Hex and help me set it up ||| علّمني عن Hex وساعدني في إعداده
+Find misheard words and add them to Vocabulary ||| اعثر على الكلمات المسموعة خطأً وأضفها إلى المفردات
+Icons ||| الأيقونات
+Shortcut behavior ||| سلوك الاختصار
+Which {} key ||| أي مفتاح {}
+Turn off shortcut ||| إيقاف الاختصار
+Limited ||| محدود
+Use Hex from your coding agent ||| استخدام Hex من وكيل البرمجة
+hex command and skill installed ||| أمر ومهارة hex مثبّتان
+Install the hex command and skill ||| تثبيت أمر ومهارة hex
+Lets your agent read history, meetings and settings ||| يتيح لوكيلك قراءة السجل والاجتماعات والإعدادات
+Open one of your agents ||| افتح أحد وكلائك
+Ask it something ||| اسأله شيئاً
+Paste this into your agent ||| الصق هذا في وكيلك
+A first prompt to paste, after the install ||| أول مطالبة للصق، بعد التثبيت
+Ready in {} ||| جاهز خلال {}
+Runs ||| التشغيلات
+Things to ask ||| أشياء تسألها
+Here's what Hex can do. Want me to turn on Learn from your fixes? ||| هذا ما يستطيع Hex فعله. أتريد أن أفعّل «التعلّم من تصحيحاتك»؟
+Selected ||| محدد
+Teach me about Hex ||| علّمني عن Hex
+Fix misheard words ||| تصحيح الكلمات المسموعة خطأً
+Keyboard shortcuts ||| اختصارات لوحة المفاتيح
+List available shortcuts. Requires New settings window. ||| سرد الاختصارات المتاحة. يتطلب «نافذة إعدادات جديدة».
+Search shortcuts ||| البحث في الاختصارات
+Search shortcuts by action or key ||| ابحث في الاختصارات حسب الإجراء أو المفتاح
+No shortcuts found ||| لم تُعثر على اختصارات
+Clear search ||| مسح البحث
+Not assigned ||| غير مسند
+Paste and recover text ||| لصق النص واستعادته
+Paste Last picker ||| منتقي «لصق الأخير»
+Sending an annotation ||| إرسال تدوين
+In Hex ||| في Hex
+Lists and dialogs ||| القوائم والحوارات
+Dictate ||| أملِ
+Dictate hands-free ||| أملِ دون استخدام اليدين
+Start or stop dictation ||| بدء الإملاء أو إيقافه
+Cancel dictation ||| إلغاء الإملاء
+Switch speech models ||| تبديل نماذج الكلام
+Browse recent dictations ||| تصفح الإملاءات الأخيرة
+Start or finish an annotation ||| بدء تدوين أو إنهاؤه
+Draw while recording ||| الرسم أثناء التسجيل
+Draw while moving the pointer ||| الرسم أثناء تحريك المؤشر
+Leave drawing mode ||| الخروج من وضع الرسم
+Start or stop a meeting recording ||| بدء تسجيل اجتماع أو إيقافه
+Save a meeting name or tag ||| حفظ اسم اجتماع أو وسمه
+Cancel editing ||| إلغاء التحرير
+Select a dictation ||| اختيار إملاء
+Paste selection ||| لصق التحديد
+Paste by position with search empty ||| اللصق حسب الموضع عندما يكون البحث فارغاً
+Switch search scope ||| تبديل نطاق البحث
+Remove a character ||| حذف حرف
+Switch between processed and raw text ||| التبديل بين النص المعالج والخام
+Copy and close ||| نسخ وإغلاق
+Clear search, then close ||| مسح البحث ثم الإغلاق
+Search sessions from suggestions ||| البحث في الجلسات من الاقتراحات
+Select a destination ||| اختيار وجهة
+Send and remember this site ||| الإرسال وتذكّر هذا الموقع
+Return to suggestions or close ||| العودة إلى الاقتراحات أو الإغلاق
+Find a setting ||| العثور على إعداد
+Focus search ||| التركيز على البحث
+Open a pane by position ||| فتح لوحة حسب الموضع
+Close the window ||| إغلاق النافذة
+Minimize ||| تصغير
+Hide Hex ||| إخفاء Hex
+Move selection ||| تحريك التحديد
+Activate selection ||| تفعيل التحديد
+Move focus forward ||| نقل التركيز للأمام
+Move focus back ||| نقل التركيز للخلف
+Dismiss a dialog or menu ||| إغلاق حوار أو قائمة
+Tap again ||| انقر مجدداً
+Command ||| Command
+Option ||| Option
+Shift ||| Shift

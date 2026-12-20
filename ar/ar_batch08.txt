@@ -1,0 +1,200 @@
+Stats on History ||| الإحصاءات في السجل
+Show your dictation totals in a compact strip at the top of History. Needs Dictation stats. ||| اعرض إجماليات إملائك في شريط مدمج أعلى السجل. يتطلب «إحصاءات الإملاء».
+If a shortcut is made only of Ctrl, Alt, Shift, or the Windows key, with no letter or number key, pressing another key or clicking after the first second no longer ends the dictation. Let go to finish. ||| إذا كان الاختصار مكوّناً فقط من Ctrl أو Alt أو Shift أو مفتاح Windows، دون مفتاح حرف أو رقم، فإن الضغط على مفتاح آخر أو النقر بعد الثانية الأولى لم يعد ينهي الإملاء. أفلت للإنهاء.
+Tech terms ||| المصطلحات التقنية
+Write common tech terms the standard way in English dictations: spoken letters such as a p i become API, and github becomes GitHub ||| اكتب المصطلحات التقنية الشائعة بالطريقة القياسية في الإملاءات الإنجليزية: الحروف المنطوقة مثل a p i تصبح API، وgithub تصبح GitHub
+Keep cancelled words ||| الاحتفاظ بالكلمات الملغاة
+A cancelled dictation keeps what you said in History, labeled Cancelled ||| يحتفظ الإملاء الملغى بما قلته في السجل، موسوماً «ملغى»
+Modes editor ||| محرر الأوضاع
+Edit each mode's apps, corrections and OpenCode rewrite in a Modes pane ||| حرّر تطبيقات كل وضع وتصحيحاته وإعادة صياغته بـ OpenCode في لوحة الأوضاع
+Transcribe dropped audio ||| تفريغ الصوت المُسقَط
+Transcribe a file ||| تفريغ ملف
+Transcribe a file… ||| تفريغ ملف…
+Drop to save a transcript ||| أفلت لحفظ النص المفرّغ
+WAV, MP3, AAC, M4A, MP4, MOV, AIFF, CAF, FLAC, OGG, Opus, WebM, or MKV ||| WAV أو MP3 أو AAC أو M4A أو MP4 أو MOV أو AIFF أو CAF أو FLAC أو OGG أو Opus أو WebM أو MKV
+Drop a {} file on the Hex window to save its transcript as a text file next to it ||| أفلت ملف {} على نافذة Hex لحفظ نصه المفرّغ كملف نصي بجانبه
+Drop a WAV, MP3, AAC, M4A, MP4, MOV, AIFF, CAF, FLAC, OGG, Opus, WebM, or MKV file on the Hex window to save its transcript as a text file next to it ||| أفلت ملف WAV أو MP3 أو AAC أو M4A أو MP4 أو MOV أو AIFF أو CAF أو FLAC أو OGG أو Opus أو WebM أو MKV على نافذة Hex لحفظ نصه المفرّغ كملف نصي بجانبه
+Hex can transcribe {} files ||| يستطيع Hex تفريغ ملفات {}
+Transcribing… {}% ||| جارٍ التفريغ… {}٪
+Cancelling… ||| جارٍ الإلغاء…
+{} more queued ||| {} أخرى في الانتظار
+Saved {} ||| حُفظ {}
+Show in folder ||| إظهار في المجلد
+Could not transcribe {} ||| تعذّر تفريغ {}
+A file could not be chosen. ||| تعذّر اختيار ملف.
+Record the screen under the pointer ||| تسجيل الشاشة تحت المؤشر
+On Wayland, a capture records the monitor you point at, and each monitor remembers its own screen ||| في Wayland، يسجّل الالتقاط الشاشة التي تشير إليها، وكل شاشة تتذكر شاشتها
+Vocabulary files ||| ملفات المفردات
+Vocabulary menu ||| قائمة المفردات
+Add terms to Vocabulary from the menu bar, or open the Vocabulary sheet ||| أضف مصطلحات إلى المفردات من شريط القوائم، أو افتح لوحة المفردات
+Import terms from a CSV file in the Vocabulary sheet, or save the whole list as one ||| استورد مصطلحات من ملف CSV في لوحة المفردات، أو احفظ القائمة كاملة كملف واحد
+Import… ||| استيراد…
+Export… ||| تصدير…
+Import vocabulary ||| استيراد المفردات
+Export vocabulary ||| تصدير المفردات
+CSV files ||| ملفات CSV
+Text files ||| ملفات نصية
+Couldn't import that file: {} ||| تعذّر استيراد ذلك الملف: {}
+Couldn't export the vocabulary: {} ||| تعذّر تصدير المفردات: {}
+the file is larger than 1 MB ||| الملف أكبر من 1 ميغابايت
+the file isn't UTF-8 text ||| الملف ليس نصاً بترميز UTF-8
+a quote is never closed ||| علامة اقتباس لم تُغلق
+it isn't a regular file ||| ليس ملفاً عادياً
+Couldn't save the vocabulary: {} ||| تعذّر حفظ المفردات: {}
+No terms found in that file ||| لم تُعثر على مصطلحات في ذلك الملف
+No new terms in that file ||| لا مصطلحات جديدة في ذلك الملف
+No terms added, skipped {} ||| لم تُضف مصطلحات، وتُخطي {}
+Added 1 term ||| أُضيف مصطلح واحد
+Added {} terms ||| أُضيفت {} مصطلحات
+Added 1 term, skipped {} ||| أُضيف مصطلح واحد، وتُخطي {}
+Added {added} terms, skipped {skipped} ||| أُضيفت {added} مصطلحات، وتُخطي {skipped}
+Exported 1 term ||| صُدّر مصطلح واحد
+Exported {} terms ||| صُدّرت {} مصطلحات
+Updated 1 term ||| حُدّث مصطلح واحد
+Updated {} terms ||| حُدّثت {} مصطلحات
+Updated 1 term, skipped {} ||| حُدّث مصطلح واحد، وتُخطي {}
+Updated {updated} terms, skipped {skipped} ||| حُدّثت {updated} مصطلحات، وتُخطي {skipped}
+Added 1 term, updated {updated} ||| أُضيف مصطلح واحد، وحُدّث {updated}
+Added {added} terms, updated {updated} ||| أُضيفت {added} مصطلحات، وحُدّث {updated}
+Added 1 term, updated {updated}, skipped {skipped} ||| أُضيف مصطلح واحد، وحُدّث {updated}، وتُخطي {skipped}
+Added {added} terms, updated {updated}, skipped {skipped} ||| أُضيفت {added} مصطلحات، وحُدّث {updated}، وتُخطي {skipped}
+Agent tools for captures ||| أدوات الوكيل لعمليات الالتقاط
+Adds hex annotate zoom, inspect, frames, and skill so coding agents can read a capture closely ||| يضيف hex annotate zoom وinspect وframes وskill ليتمكن وكلاء البرمجة من قراءة عملية التقاط عن كثب
+Choose how high the dictation HUD sits above the Dock when it's at the bottom ||| اختر ارتفاع شاشة عرض الإملاء فوق Dock عندما تكون في الأسفل
+Show the dictation indicator next to your mouse pointer instead of at the top or bottom of the screen ||| اعرض مؤشر الإملاء بجانب مؤشر الفأرة بدلاً من أعلى الشاشة أو أسفلها
+Give the dictation HUD and Hex's floating panels a smoked Liquid Glass shell, and a hover button to lock or finish dictation ||| امنح شاشة عرض الإملاء ولوحات Hex العائمة غلافاً زجاجياً مدخّناً، وزراً يظهر عند التحويم لقفل الإملاء أو إنهائه
+Finish and transcribe dictation ||| إنهاء الإملاء وتفريغه
+Voice isolation ||| عزل الصوت
+Record dictation through Apple's voice processing so Mic Mode can turn on Voice Isolation and cut background noise. ||| سجّل الإملاء عبر معالجة الصوت من Apple ليتمكن «وضع الميكروفون» من تشغيل عزل الصوت وقطع ضجيج الخلفية.
+Stop every call recording when the call ends ||| أوقف كل تسجيل مكالمة عند انتهاء المكالمة
+Also stop an offered, calendar, or by-hand call recording 30 s after its call app leaves the microphone, even with Stop when the call ends off ||| أوقف أيضاً تسجيل مكالمة معروضاً أو من التقويم أو يدوياً بعد 30 ثانية من مغادرة تطبيق مكالمته للميكروفون، حتى مع إيقاف «التوقف عند انتهاء المكالمة»
+Also stop an offered or by-hand call recording 30 s after its call app leaves the microphone, even with Stop when the call ends off ||| أوقف أيضاً تسجيل مكالمة معروضاً أو يدوياً بعد 30 ثانية من مغادرة تطبيق مكالمته للميكروفون، حتى مع إيقاف «التوقف عند انتهاء المكالمة»
+Meeting status in the API ||| حالة الاجتماع في API
+Apps that use Hex's local API can read a recording meeting's microphone and system audio levels, and how far its transcript has got ||| يمكن للتطبيقات التي تستخدم API المحلي لـ Hex أن تقرأ مستويات ميكروفون الاجتماع المسجَّل وصوت النظام، ومدى تقدم نصه المفرّغ
+Hex starts listening once the speech model has downloaded. ||| يبدأ Hex الاستماع بمجرد تنزيل نموذج الكلام.
+Device Control and Data Access ||| التحكم في الأجهزة والوصول إلى البيانات
+System & App Protection Override ||| تجاوز حماية النظام والتطبيقات
+Click the Privacy & Security notification, or add Hex with + ||| انقر إشعار «الخصوصية والأمان»، أو أضف Hex بزر +
+Allowed ||| مسموح
+Back ||| رجوع
+Continue ||| متابعة
+Almost ready ||| جاهز تقريباً
+Let Hex paste for you ||| دع Hex يلصق عنك
+Hex listens only while you hold your shortcut. ||| لا يستمع Hex إلا أثناء استمرارك بالضغط على اختصارك.
+Make it work everywhere ||| اجعله يعمل في كل مكان
+Let Hex notice your shortcut and type your words in any app. ||| دع Hex يتعرف على اختصارك ويكتب كلماتك في أي تطبيق.
+Hex needs this to type your words into your apps. Your desktop asks once, and may call it remote desktop. ||| يحتاج Hex هذا لكتابة كلماتك في تطبيقاتك. يسألك سطح المكتب مرة واحدة، وقد يسميه سطح المكتب البعيد.
+Paste into apps ||| اللصق في التطبيقات
+Hex only sends the paste keystroke. It never sees your screen. ||| يرسل Hex ضغطة اللصق فقط. لا يرى شاشتك أبداً.
+Without it, Hex copies your words and you press Ctrl+V. ||| بدونه، ينسخ Hex كلماتك وتضغط أنت Ctrl+V.
+Ready the moment you press the shortcut. macOS shows the mic in use while Hex runs; you can change that in Settings ||| جاهز لحظة ضغط الاختصار. يعرض macOS الميكروفون قيد الاستخدام أثناء تشغيل Hex؛ يمكنك تغيير ذلك من الإعدادات
+Ready the moment you press the shortcut ||| جاهز لحظة ضغط الاختصار
+Opens only while you dictate ||| يُفتح فقط أثناء الإملاء
+macOS shows the mic as on because Hex keeps it warm, so dictation starts instantly. ||| يعرض macOS الميكروفون مفعّلاً لأن Hex يبقيه جاهزاً، ليبدأ الإملاء فوراً.
+It only records while you hold {}. ||| لا يسجّل إلا أثناء استمرارك بالضغط على {}.
+It only records after you tap {}. ||| لا يسجّل إلا بعد ضغطك على {}.
+Let Hex hear you and type for you ||| دع Hex يسمعك ويكتب عنك
+Notices the shortcut and pastes your words ||| يتعرف على الاختصار ويلصق كلماتك
+Quit and reopen Hex to finish setup. macOS applies some permissions only after a restart. ||| أنهِ Hex وأعد فتحه لإكمال الإعداد. يطبّق macOS بعض الأذونات فقط بعد إعادة التشغيل.
+Reopen Hex ||| إعادة فتح Hex
+Restart Hex ||| إعادة تشغيل Hex
+Turns on when Hex restarts ||| يُفعّل عند إعادة تشغيل Hex
+Skip ||| تخطّي
+Hex can't dictate until a speech model is installed ||| لا يستطيع Hex الإملاء حتى يُثبّت نموذج كلام
+Continue without a model ||| المتابعة دون نموذج
+Dictation won't work until you add a model with Add model file… in Settings. ||| لن يعمل الإملاء حتى تضيف نموذجاً عبر «إضافة ملف نموذج…» في الإعدادات.
+No speech model installed. Download one or add a model file. ||| لا نموذج كلام مثبّت. نزّل واحداً أو أضف ملف نموذج.
+No speech model installed: {} ||| لا نموذج كلام مثبّت: {}
+Hex hears you on this computer. Your voice never leaves it. ||| يسمعك Hex على هذا الحاسوب. لا يغادر صوتك أبداً.
+{done} of {total} MB ||| {done} من {total} ميغابايت
+Hold {keys} anywhere, then talk. ||| استمر بالضغط على {keys} في أي مكان، ثم تحدّث.
+Tap {keys} anywhere, then talk. ||| اضغط {keys} في أي مكان، ثم تحدّث.
+Hold {keys} and say anything. ||| استمر بالضغط على {keys} وقل أي شيء.
+Tap {keys} and say anything. ||| اضغط {keys} وقل أي شيء.
+Hold {keys} and answer the one that's lit. ||| استمر بالضغط على {keys} وأجب عن المضيء.
+Tap {keys} and answer the one that's lit. ||| اضغط {keys} وأجب عن المضيء.
+Hold {keys} to answer ||| استمر بالضغط على {keys} للإجابة
+Tap {keys} to start ||| اضغط {keys} للبدء
+Not recording ||| لا يسجّل
+Use tap to start ||| استخدم النقر للبدء
+Rather not hold it? Tap to start, tap again to stop. ||| لا تريد الاستمرار بالضغط؟ انقر للبدء، وانقر مجدداً للتوقف.
+Keep holding the shortcut while you talk, then let go. ||| استمر بالضغط على الاختصار أثناء تحدثك، ثم أفلت.
+Voice-first mode ||| وضع الصوت أولاً
+Keyboard mode ||| وضع لوحة المفاتيح
+Open Hex when your Mac starts? ||| فتح Hex عند بدء الـ Mac؟
+It's tiny. It naps in your menu bar until you tap the key. ||| إنه صغير. ينام في شريط القوائم حتى تنقر المفتاح.
+It's tiny. It naps in your menu bar until you hold the key. ||| إنه صغير. ينام في شريط القوائم حتى تستمر بالضغط على المفتاح.
+Hex opens when your Mac starts. ||| يفتح Hex عند بدء الـ Mac.
+Launches at login ||| يعمل عند تسجيل الدخول
+It'll be there before your coffee is. ||| سيكون جاهزاً قبل قهوتك.
+Allow in Login Items ||| السماح في عناصر تسجيل الدخول
+macOS wants your OK first. It's very protective. ||| يريد macOS موافقتك أولاً. إنه شديد الحماية.
+Windows wants your OK in Startup Apps first. ||| يريد Windows موافقتك في تطبيقات بدء التشغيل أولاً.
+Open Hex when your computer starts? ||| فتح Hex عند بدء الحاسوب؟
+Hex opens when your computer starts. ||| يفتح Hex عند بدء الحاسوب.
+It's tiny. It naps in your system tray until you tap the key. ||| إنه صغير. ينام في علبة النظام حتى تنقر المفتاح.
+It's tiny. It naps in your system tray until you hold the key. ||| إنه صغير. ينام في علبة النظام حتى تستمر بالضغط على المفتاح.
+It's tiny. It naps in the background until you tap the key. ||| إنه صغير. ينام في الخلفية حتى تنقر المفتاح.
+It's tiny. It naps in the background until you hold the key. ||| إنه صغير. ينام في الخلفية حتى تستمر بالضغط على المفتاح.
+1 rule ||| قاعدة واحدة
+{} rules ||| {} قواعد
+No rules ||| لا قواعد
+Auto-send rules ||| قواعد الإرسال التلقائي
+Auto-send with Jev ||| الإرسال التلقائي مع Jev
+When no rule matches, send if Jev is sure. Every send waits 1.5 seconds with Undo. ||| عندما لا تطابق قاعدة، أرسل إذا كان Jev واثقاً. كل إرسال ينتظر 1.5 ثانية مع إمكانية التراجع.
+Each send waits 1.5 seconds first, so you can Undo it. ||| كل إرسال ينتظر 1.5 ثانية أولاً، لتتمكن من التراجع عنه.
+Saved rules and Jev ||| القواعد المحفوظة وJev
+Send matching annotations automatically ||| إرسال التدوينات المطابقة تلقائياً
+Rules ||| القواعد
+Rule ||| القاعدة
+Jev ||| Jev
+Smart ||| ذكي
+Add rule ||| إضافة قاعدة
+New rule ||| قاعدة جديدة
+Save rule ||| حفظ القاعدة
+Remove rule ||| إزالة القاعدة
+Rule saved ||| حُفظت القاعدة
+All rules… ||| كل القواعد…
+Always… ||| دائماً…
+Choose Always… after a send, or add a rule above. ||| اختر «دائماً…» بعد إرسال، أو أضف قاعدة أعلاه.
+Subpath ||| مسار فرعي
+Website ||| موقع ويب
+Terminal folder ||| مجلد الطرفية
+App ||| التطبيق
+Kind ||| النوع
+Match ||| المطابقة
+Destination ||| الوجهة
+Address ||| العنوان
+This page and pages under it, or a whole website ||| هذه الصفحة والصفحات تحتها، أو موقع كامل
+A terminal working in this folder or below it ||| طرفية تعمل في هذا المجلد أو تحته
+Any window of this app ||| أي نافذة لهذا التطبيق
+Choose an app ||| اختر تطبيقاً
+Choose a session ||| اختر جلسة
+Choose a project ||| اختر مشروعاً
+Search destinations ||| البحث في الوجهات
+No destinations match ||| لا وجهات مطابقة
+Search projects ||| البحث في المشاريع
+No projects match ||| لا مشاريع مطابقة
+No applications match ||| لا تطبيقات مطابقة
+Choose another session ||| اختر جلسة أخرى
+Specific session ||| جلسة محددة
+Project folder ||| مجلد المشروع
+Other folder… ||| مجلد آخر…
+Session ||| الجلسة
+Project ||| المشروع
+Even after newer sessions start ||| حتى بعد بدء جلسات أحدث
+Its newest session ||| أحدث جلسة لها
+When I annotate ||| عندما أدوّن
+This page and pages under it ||| هذه الصفحة والصفحات تحتها
+The whole site ||| الموقع كامل
+Terminal folder, and folders in it ||| مجلد الطرفية، والمجلدات داخله
+This session, always ||| هذه الجلسة، دائماً
+The project's newest session ||| أحدث جلسة للمشروع
+Queued for {} ||| في الانتظار إلى {}
+Cancel send ||| إلغاء الإرسال
+queued ||| في الانتظار
+No annotations yet. ||| لا تدوينات بعد.
+Annotations from the last 30 days show here. ||| تظهر هنا التدوينات من آخر 30 يوماً.
+No annotations match. ||| لا تدوينات مطابقة.
+Search annotations ||| البحث في التدوينات
+Stop annotating ||| إيقاف التدوين

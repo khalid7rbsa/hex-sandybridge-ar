@@ -1,0 +1,200 @@
+Retry setup ||| إعادة محاولة الإعداد
+Right ||| يمين
+Saved ||| محفوظ
+Saving… ||| جارٍ الحفظ…
+Search applications ||| البحث في التطبيقات
+Search available models ||| البحث في النماذج المتاحة
+Search history ||| البحث في السجل
+Seconds ||| ثوانٍ
+Set up ||| إعداد
+Shortcut mode ||| وضع الاختصار
+Show Dock icon ||| إظهار أيقونة Dock
+Update channel ||| قناة التحديث
+Stable ||| مستقر
+Dev ||| تطويري
+Sound volume ||| مستوى صوت النغمات
+Sounds ||| النغمات
+Classic keys ||| مفاتيح كلاسيكية
+Kalimba ||| كاليمبا
+Click ||| نقرة
+Soft tone ||| نغمة ناعمة
+Wood ||| خشب
+Thock ||| طقطقة
+Warm synth ||| مركّب دافئ
+A kalimba motif that rises and comes home ||| لحن كاليمبا يصعد ثم يعود
+Two clicks to start, a swish to stop ||| نقرتان للبدء، وهمسة للتوقف
+Mechanical key clicks ||| نقرات مفاتيح ميكانيكية
+Warm, rounded blips ||| نغمات دافئة مستديرة
+Soft marimba and hollow wood blocks ||| ماريمبا ناعمة وقطع خشبية مجوفة
+A deep, creamy keyboard key ||| مفتاح لوحة مفاتيح عميق وناعم
+A mellow analogue synth ||| مركّب تناظري هادئ
+Start ||| بدء
+Error ||| خطأ
+Play ||| تشغيل
+Sound volume is off ||| صوت النغمات متوقف
+Spoken phrase (e.g. open code) ||| العبارة المنطوقة (مثلاً open code)
+Start Hex when you log in ||| تشغيل Hex عند تسجيل الدخول
+System instructions for rewriting dictation in this mode ||| تعليمات النظام لإعادة صياغة الإملاء في هذا الوضع
+Terminal paste ||| لصق الطرفية
+The config could not be created. ||| تعذّر إنشاء الإعداد.
+Thinking ||| جارٍ التفكير
+Hold or double-tap ||| استمرار أو نقر مزدوج
+Tap ||| نقرة
+Double-tap ||| نقر مزدوج
+Hold to talk, or double-tap to talk hands-free ||| استمر بالضغط للتحدث، أو انقر مرتين للتحدث دون استخدام اليدين
+Hold to talk, let go to paste ||| استمر بالضغط للتحدث، وأفلت للصق
+Tap to talk hands-free, tap again to paste ||| انقر للتحدث دون استخدام اليدين، وانقر مجدداً للصق
+Double-tap to talk hands-free, tap again to paste ||| انقر مرتين للتحدث دون استخدام اليدين، وانقر مجدداً للصق
+Needs a shortcut with a key, like {} ||| يحتاج اختصاراً فيه مفتاح، مثل {}
+How it works ||| كيف يعمل
+Transformations ||| التحويلات
+Turn Hex on in every app whenever it opens ||| تشغيل Hex في كل تطبيق كلما فُتح
+Update ||| تحديث
+Use OpenCode default ||| استخدام الافتراضي في OpenCode
+Configure mouse shortcuts in your Wayland desktop using the hex commands ||| اضبط اختصارات الفأرة في سطح مكتب Wayland باستخدام أوامر hex
+Wayland doesn't report the frontmost app. These apply under X11. ||| لا يبلّغ Wayland عن التطبيق الأمامي. تُطبّق هذه تحت X11.
+Accessibility ||| إمكانية الوصول
+Allow ||| سماح
+Hex cannot recognize the dictation shortcut or paste into other apps. ||| لا يستطيع Hex التعرف على اختصار الإملاء أو اللصق في تطبيقات أخرى.
+Hex cannot record dictation until microphone access is restored. ||| لا يستطيع Hex تسجيل الإملاء حتى يُستعاد الوصول إلى الميكروفون.
+The command model could not load. Retry or turn off commands; hotkey dictation is unaffected. ||| تعذّر تحميل نموذج الأوامر. أعد المحاولة أو أوقف الأوامر؛ الإملاء بالمفاتيح غير متأثر.
+The command model is loading. Hotkey dictation does not require it. ||| نموذج الأوامر قيد التحميل. الإملاء بالمفاتيح لا يحتاجه.
+Voice commands are unavailable ||| الأوامر الصوتية غير متاحة
+Turn off commands ||| إيقاف الأوامر
+Keep microphone ready & enable commands ||| إبقاء الميكروفون جاهزاً وتشغيل الأوامر
+Commands ||| الأوامر
+Copy agent prompt ||| نسخ تعليمات الوكيل
+Create config ||| إنشاء إعداد
+Creating config… ||| جارٍ إنشاء الإعداد…
+Edit config ||| تعديل الإعداد
+Personal commands are not loading. ||| الأوامر الشخصية لا تُحمّل.
+No commands yet. ||| لا أوامر بعد.
+No matching commands. ||| لا أوامر مطابقة.
+Search commands ||| البحث في الأوامر
+Aliases ||| الأسماء البديلة
+Context ||| السياق
+Current context ||| السياق الحالي
+None ||| لا شيء
+Don't switch ||| لا تبدّل
+Keyboard ||| لوحة المفاتيح
+Browser navigation ||| التنقل في المتصفح
+Application navigation ||| التنقل في التطبيقات
+Open applications ||| فتح التطبيقات
+Open websites ||| فتح المواقع
+Voice control ||| التحكم الصوتي
+Offer to record calls and save local transcripts ||| اقترح تسجيل المكالمات وحفظ النصوص محلياً
+Screen & System Audio Recording ||| تسجيل الشاشة وصوت النظام
+Captures the other participants' audio ||| يلتقط صوت المشاركين الآخرين
+Slack huddles ||| محادثات Slack الجماعية
+Recording automatically ||| التسجيل تلقائياً
+Required to hear the other participants ||| مطلوب لسماع المشاركين الآخرين
+Transcript folder ||| مجلد النصوص
+Finished meetings are saved here as Markdown ||| تُحفظ الاجتماعات المنتهية هنا بصيغة Markdown
+Reveal ||| إظهار
+Use Folder ||| استخدام المجلد
+Record meeting ||| تسجيل الاجتماع
+Copy last meeting transcript ||| نسخ نص آخر اجتماع
+Show recording indicator ||| إظهار مؤشر التسجيل
+Floating pill while a meeting records ||| كبسولة عائمة أثناء تسجيل الاجتماع
+Start recording ||| بدء التسجيل
+Starting… ||| جارٍ البدء…
+Stop & transcribe ||| إيقاف وتفريغ
+Change anytime in Settings ||| يمكن تغييره في أي وقت من الإعدادات
+Not now ||| ليس الآن
+Record ||| تسجيل
+Hex is still recording. ||| Hex ما زال يسجّل.
+Keep recording ||| الاستمرار في التسجيل
+Markdown not saved: {} ||| لم يُحفظ Markdown: {}
+Open ||| فتح
+Finalizing… ||| جارٍ الإنهاء…
+Stopping… ||| جارٍ الإيقاف…
+Interrupted ||| مُقاطَع
+Search meetings ||| البحث في الاجتماعات
+No meetings match ||| لا اجتماعات مطابقة
+No meetings yet ||| لا اجتماعات بعد
+Meetings could not be loaded. ||| تعذّر تحميل الاجتماعات.
+Import audio… ||| استيراد صوت…
+Import audio ||| استيراد صوت
+Audio files ||| ملفات الصوت
+Audio could not be imported. ||| تعذّر استيراد الصوت.
+Speaker ||| المتحدث
+Meeting could not be recorded. ||| تعذّر تسجيل الاجتماع.
+Meeting could not be updated. ||| تعذّر تحديث الاجتماع.
+Markdown not saved. ||| لم يُحفظ Markdown.
+Notes could not be written. ||| تعذّرت كتابة الملاحظات.
+Live transcript unavailable. ||| النص المباشر غير متاح.
+Select a meeting ||| اختر اجتماعاً
+Record a call to see its notes and transcript here. ||| سجّل مكالمة لعرض ملاحظاتها ونصها هنا.
+Copy summary ||| نسخ الملخص
+Copy transcript ||| نسخ النص
+Rename ||| إعادة تسمية
+Save ||| حفظ
+Reveal Markdown ||| إظهار Markdown
+Reveal files ||| إظهار الملفات
+Delete… ||| حذف…
+Trash recording ||| نقل التسجيل إلى سلة المحذوفات
+Trash recording & Markdown ||| نقل التسجيل وMarkdown إلى سلة المحذوفات
+Regenerate summary ||| إعادة إنشاء الملخص
+Summarize ||| تلخيص
+Summarizing… ||| جارٍ التلخيص…
+Summary ||| الملخص
+Nothing to summarize ||| لا شيء لتلخيصه
+Writing a title and summary with Apple Intelligence… ||| جارٍ كتابة عنوان وملخص باستخدام Apple Intelligence…
+Building the final transcript… ||| جارٍ بناء النص النهائي…
+Listening for speech… ||| جارٍ الاستماع للكلام…
+Preparing local audio capture… ||| جارٍ تجهيز التقاط الصوت محلياً…
+Live transcription is unavailable. Audio is still recording safely. ||| التفريغ المباشر غير متاح. ما زال الصوت يُسجَّل بأمان.
+No recoverable transcript is available. ||| لا نص قابل للاستعادة متاح.
+No speech was transcribed. ||| لم يُفرّغ أي كلام.
+Draft transcript ||| نص مسودة
+Live transcript ||| النص المباشر
+Recovered draft ||| مسودة مستعادة
+Transcript ||| النص المفرّغ
+Transcript unavailable. ||| النص غير متاح.
+Listening… ||| جارٍ الاستماع…
+< 1 min ||| أقل من دقيقة
+{} min ||| {} دقيقة
+{hours} h {minutes} min ||| {hours} س {minutes} د
+{} pause ||| {} إيقاف مؤقت
+Model could not be deleted. ||| تعذّر حذف النموذج.
+Delete {}? ||| حذف {}؟
+100 languages ||| 100 لغة
+14 languages ||| 14 لغة
+27 languages ||| 27 لغة
+25 languages ||| 25 لغة
+30 languages ||| 30 لغة
+5 languages ||| 5 لغات
+English ||| الإنجليزية
+Hebrew ||| العبرية
+Egyptian Arabic, with English terms ||| العربية المصرية، مع مصطلحات إنجليزية
+English, without filler words ||| الإنجليزية، دون كلمات حشو
+System locales ||| لغات النظام
+Apple managed ||| يديرها Apple
+English benchmark ||| قياس أداء الإنجليزية
+Author's Egyptian Arabic test ||| اختبار المؤلف للعربية المصرية
+Mandarin benchmark ||| قياس أداء الماندرين
+Hebrew benchmark ||| قياس أداء العبرية
+On device ||| على الجهاز
+No timestamps ||| بلا طوابع زمنية
+Segment timestamps ||| طوابع زمنية للمقاطع
+Token timestamps ||| طوابع زمنية للرموز
+Show Hex ||| إظهار Hex
+Enable / Disable Hex ||| تشغيل / إيقاف Hex
+Updated by your package manager ||| يُحدَّث بواسطة مدير الحزم
+{} · Local build ||| {} · بناء محلي
+Test ||| اختبار
+Local build · updates off ||| بناء محلي · التحديثات متوقفة
+Updated from your source checkout ||| يُحدَّث من نسخة المصدر لديك
+Quit Hex ||| إنهاء Hex
+Built with OpenCode ||| مبني باستخدام OpenCode
+Hex Dictation ||| إملاء Hex
+Hex Dictation: recording ||| إملاء Hex: جارٍ التسجيل
+Hex Dictation: transcribing ||| إملاء Hex: جارٍ التفريغ
+Hex Dictation: update available ||| إملاء Hex: تحديث متاح
+Download update ||| تنزيل التحديث
+This copy of Hex can't update itself because the Hex installer didn't install it. Install Hex from anoma.ly/hex to get updates in the app. ||| لا تستطيع هذه النسخة من Hex تحديث نفسها لأن مثبّت Hex لم يثبّتها. ثبّت Hex من anoma.ly/hex للحصول على التحديثات داخل التطبيق.
+This copy of Hex can't update itself because it's installed outside your user folder. Reinstall Hex from anoma.ly/hex to get updates in the app. ||| لا تستطيع هذه النسخة من Hex تحديث نفسها لأنها مثبتة خارج مجلد المستخدم. أعد تثبيت Hex من anoma.ly/hex للحصول على التحديثات داخل التطبيق.
+This copy of Hex can't update itself because its install record is from another installer. Reinstall Hex from anoma.ly/hex to get updates in the app. ||| لا تستطيع هذه النسخة من Hex تحديث نفسها لأن سجل تثبيتها من مثبّت آخر. أعد تثبيت Hex من anoma.ly/hex للحصول على التحديثات داخل التطبيق.
+What's new ||| ما الجديد
+Downloading update ||| جارٍ تنزيل التحديث
+Managed by your organization ||| يديرها مؤسستك

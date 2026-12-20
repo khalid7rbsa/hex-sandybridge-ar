@@ -1,0 +1,220 @@
+Center ||| الوسط
+Bottom left ||| أسفل يسار
+Bottom right ||| أسفل يمين
+Top left ||| أعلى يسار
+Top right ||| أعلى يمين
+Markup ||| التحرير
+Pin ||| تثبيت
+Couldn't capture the selection. Try again. ||| تعذّر التقاط التحديد. أعد المحاولة.
+Couldn't read text. Try again. ||| تعذّرت قراءة النص. أعد المحاولة.
+Reading text took too long. Try again. ||| استغرقت قراءة النص وقتاً طويلاً. أعد المحاولة.
+Clipboard changed. Copy text again to copy the recognized text. ||| تغيّرت الحافظة. انسخ النص مجدداً لنسخ النص المتعرّف عليه.
+Couldn't copy text. Try again. ||| تعذّر نسخ النص. أعد المحاولة.
+Text recognition is busy. Try again. ||| التعرّف على النص مشغول. أعد المحاولة.
+Text copy cancelled. ||| أُلغي نسخ النص.
+restart Hex to start recording ||| أعد تشغيل Hex لبدء التسجيل
+Record an area, a window or an entire screen with optional audio ||| سجّل منطقة أو نافذة أو الشاشة كاملة مع صوت اختياري
+If audio can’t be added to the video, Hex saves it as a separate WAV file ||| إذا تعذّرت إضافة الصوت إلى الفيديو، يحفظه Hex كملف WAV منفصل
+Redact ||| الحجب
+Scale Retina to 1x ||| تحجيم Retina إلى 1x
+Max resolution ||| أقصى دقة
+Frame rate ||| معدل الإطارات
+Quality ||| الجودة
+30 fps ||| 30 إطاراً/ث
+60 fps ||| 60 إطاراً/ث
+High ||| عالية
+Medium ||| متوسطة
+Low ||| منخفضة
+1440p ||| 1440p
+1080p ||| 1080p
+720p ||| 720p
+Full screen ||| الشاشة الكاملة
+No microphone ||| بلا ميكروفون
+Computer audio ||| صوت الحاسوب
+Options ||| الخيارات
+Same as dictation ||| مثل الإملاء
+Record computer audio ||| تسجيل صوت الحاسوب
+Display {} ||| الشاشة {}
+Export size ||| حجم التصدير
+Pause ||| إيقاف مؤقت
+Open folder ||| فتح المجلد
+Open in Preview ||| فتح في Preview
+Open in default viewer ||| فتح في العارض الافتراضي
+Delete image ||| حذف الصورة
+Couldn't open ||| تعذّر الفتح
+No image on clipboard ||| لا صورة في الحافظة
+Couldn't paste image ||| تعذّر لصق الصورة
+Auto-close screenshot cards ||| الإغلاق التلقائي لبطاقات لقطات الشاشة
+Close each screenshot card in the corner by itself after five seconds, unless your pointer is on it ||| أغلق كل بطاقة لقطة شاشة في الزاوية تلقائياً بعد خمس ثوانٍ، ما لم يكن مؤشرك عليها
+Audio ||| الصوت
+Pasting ||| اللصق
+Preview ||| معاينة
+The preview only applies word replacements and built-in steps ||| تطبّق المعاينة استبدالات الكلمات والخطوات المدمجة فقط
+Shortening this period immediately removes older dictations ||| تقصير هذه المدة يحذف الإملاءات الأقدم فوراً
+Audio moves to the Trash with its meeting after {} ||| ينتقل الصوت إلى سلة المحذوفات مع اجتماعه بعد {}
+The mic stays open for {} after each dictation ||| يبقى الميكروفون مفتوحاً لمدة {} بعد كل إملاء
+This shortcut is already in use. Choose another to turn on Annotate. ||| هذا الاختصار مستخدم بالفعل. اختر آخر لتشغيل «تدوين».
+Meetings is off ||| الاجتماعات متوقفة
+Annotate is off ||| «تدوين» متوقف
+Hex is still saving what you typed. Try again in a moment. ||| Hex ما زال يحفظ ما كتبته. أعد المحاولة بعد لحظة.
+1 result ||| نتيجة واحدة
+{} results ||| {} نتائج
+Show all {} labs ||| إظهار كل {} ميزة
+Shortcut pastes a capture ||| الاختصار يلصق عملية التقاط
+Press the Annotate shortcut again to paste a finished capture when its capsule shows Paste ||| اضغط اختصار «تدوين» مجدداً للصق عملية التقاط منتهية عندما تعرض كبسولتها «لصق»
+Each shortcut picks a mode ||| كل اختصار يختار وضعاً
+Give each extra dictation shortcut its own mode, so its dictations use that mode's vocabulary, replacements, and rewrite instead of the ones matching the app in front ||| امنح كل اختصار إملاء إضافي وضعه، لتستخدم إملاءاته مفردات ذلك الوضع واستبدالاته وإعادة صياغته بدلاً من تلك المطابقة للتطبيق الأمامي
+Dictation mode ||| وضع الإملاء
+The app's mode ||| وضع التطبيق
+Start Annotate from unified capture ||| بدء «تدوين» من الالتقاط الموحّد
+Screenshot picker and recording toolbar ||| منتقي لقطات الشاشة وشريط أدوات التسجيل
+Screenshot thumbnails, history and pinned images ||| صور مصغرة للقطات الشاشة، والسجل، والصور المثبتة
+Screenshot editor ||| محرر لقطات الشاشة
+Switch area and window ||| التبديل بين المنطقة والنافذة
+Switch screenshot and recording ||| التبديل بين لقطة الشاشة والتسجيل
+Capture the full display ||| التقاط الشاشة كاملة
+Annotate the target ||| تدوين الهدف
+Start recording the displayed target ||| بدء تسجيل الهدف المعروض
+Close options, cancel picker or countdown, or close toolbar ||| إغلاق الخيارات، أو إلغاء المنتقي أو العد التنازلي، أو إغلاق شريط الأدوات
+Close recording toolbar ||| إغلاق شريط أدوات التسجيل
+Copy a thumbnail ||| نسخ صورة مصغرة
+Edit a thumbnail ||| تحرير صورة مصغرة
+Reveal a thumbnail in Finder ||| إظهار صورة مصغرة في Finder
+Close a thumbnail ||| إغلاق صورة مصغرة
+Keep and close a hovered thumbnail ||| الاحتفاظ بصورة مصغرة والتحويم عليها وإغلاقها
+Select the previous screenshot in history ||| اختيار لقطة الشاشة السابقة في السجل
+Select the next screenshot in history ||| اختيار لقطة الشاشة التالية في السجل
+Edit the selected screenshot from history ||| تحرير لقطة الشاشة المحددة من السجل
+Copy the selected screenshot from history ||| نسخ لقطة الشاشة المحددة من السجل
+Save the selected screenshot as… ||| حفظ لقطة الشاشة المحددة باسم…
+Close screenshot history ||| إغلاق سجل لقطات الشاشة
+Zoom in on a pinned image ||| تكبير صورة مثبتة
+Zoom out of a pinned image ||| تصغير صورة مثبتة
+Move a pinned image ||| تحريك صورة مثبتة
+Move a pinned image farther ||| تحريك صورة مثبتة أبعد
+Close a pinned image ||| إغلاق صورة مثبتة
+Pick the pen tool ||| اختيار أداة القلم
+Pick the arrow tool ||| اختيار أداة السهم
+Pick the box tool ||| اختيار أداة المستطيل
+Pick the text tool ||| اختيار أداة النص
+Pick the redaction tool ||| اختيار أداة الحجب
+Pick the crop tool ||| اختيار أداة القص
+Copy the result ||| نسخ النتيجة
+Export or save the result ||| تصدير النتيجة أو حفظها
+Paste an image layer ||| لصق طبقة صورة
+Remove the selected layer ||| إزالة الطبقة المحددة
+Finish a text mark ||| إنهاء علامة نصية
+Type to search send destinations ||| اكتب للبحث في وجهات الإرسال
+Select a send destination ||| اختيار وجهة إرسال
+Send to the selected destination ||| الإرسال إلى الوجهة المحددة
+Close the send destination list ||| إغلاق قائمة وجهات الإرسال
+Play or pause a recording ||| تشغيل تسجيل أو إيقافه مؤقتاً
+Cancel narration, deselect a layer, or close the editor ||| إلغاء التعليق الصوتي، أو إلغاء تحديد طبقة، أو إغلاق المحرر
+Signature ||| التوقيع
+Use one line ||| استخدم سطراً واحداً
+Use 200 characters or fewer ||| استخدم 200 حرف أو أقل
+Put it on the same line ||| ضعه في السطر نفسه
+Add a line to the end of each dictation, such as "Sent from Hex" ||| أضف سطراً في نهاية كل إملاء، مثل «أُرسل من Hex»
+Sound-alike vocabulary ||| مفردات متشابهة النطق
+Spell names and split words from your Vocabulary your way when a transcript writes them another way that sounds the same ||| اكتب الأسماء والكلمات المقطّعة من مفرداتك بطريقتك عندما يكتبها النص بطريقة أخرى متشابهة النطق
+Speaker diarization ||| تمييز المتحدثين
+Tell remote speakers apart by voice in meeting transcripts as Speaker 1, Speaker 2, and so on, matched on this device ||| ميّز المتحدثين البعيدين بالصوت في نصوص الاجتماعات كـ «متحدث 1» و«متحدث 2» وهكذا، مع المطابقة على هذا الجهاز
+Speaker {} ||| المتحدث {}
+Speaker names ||| أسماء المتحدثين
+Read who is speaking from Slack huddles to name remote speakers in meeting transcripts ||| اقرأ من يتحدث من محادثات Slack الجماعية لتسمية المتحدثين البعيدين في نصوص الاجتماعات
+Start in the menu bar ||| البدء في شريط القوائم
+Hex starts with its window closed and opens it only from the menu bar icon, even with the Dock icon shown ||| يبدأ Hex ونافذته مغلقة ويفتحها فقط من أيقونة شريط القوائم، حتى مع إظهار أيقونة Dock
+Reading text… ||| جارٍ قراءة النص…
+Copy text ||| نسخ النص
+Select an area to copy its text ||| حدّد منطقة لنسخ نصها
+Open Screenshots settings ||| فتح إعدادات لقطات الشاشة
+After capture ||| بعد الالتقاط
+Copy only ||| نسخ فقط
+No file, History, or card ||| لا ملف ولا سجل ولا بطاقة
+No text found ||| لم يُعثر على نص
+Image ||| الصورة
+Window screenshots ||| لقطات النوافذ
+Format ||| التنسيق
+Timer ||| المؤقت
+Timer delay ||| تأخير المؤقت
+Freeze screen ||| تجميد الشاشة
+Optional in the capture picker; Off hides the button ||| اختياري في منتقي الالتقاط؛ «متوقف» يخفي الزر
+JPEG files fill transparent areas with white ||| ملفات JPEG تملأ المناطق الشفافة بالأبيض
+Background ||| الخلفية
+What shows behind the window ||| ما يظهر خلف النافذة
+Wallpaper ||| خلفية الشاشة
+Transparent ||| شفاف
+Padding ||| الحشوة
+Space around the window ||| المسافة حول النافذة
+Window shadow ||| ظل النافذة
+Dictation style ||| نمط الإملاء
+Polished ||| مصقول
+Casual ||| عادي
+Notes ||| ملاحظات
+Verbatim ||| حرفي
+Full sentences, fillers trimmed ||| جمل كاملة، مع تقليم الحشو
+Texting: lowercase start, no final period ||| المراسلة: بداية بأحرف صغيرة، بلا نقطة نهائية
+Short lines, a list for several items ||| أسطر قصيرة، وقائمة للعناصر المتعددة
+Exact words from the model ||| كلمات النموذج بالضبط
+Style ||| النمط
+After the rewrite ||| بعد إعادة الصياغة
+Format every dictation as Polished, Casual, Notes, or Verbatim, like the iPhone app, without an AI model ||| نسّق كل إملاء كـ «مصقول» أو «عادي» أو «ملاحظات» أو «حرفي»، مثل تطبيق iPhone، دون نموذج ذكاء اصطناعي
+Stop immediately in Toggle mode ||| التوقف فوراً في وضع التبديل
+Stop listening when you press the shortcut again. Text can appear sooner, but pressing too early can cut off your last word. ||| أوقف الاستماع عند ضغطك على الاختصار مجدداً. قد يظهر النص أسرع، لكن الضغط مبكراً جداً قد يقطع آخر كلمة.
+Translate ||| ترجمة
+Translate your speech into another language. ||| ترجم كلامك إلى لغة أخرى.
+Translate to ||| الترجمة إلى
+Speak translation ||| نطق الترجمة
+Translating… ||| جارٍ الترجمة…
+Download both languages in System Settings → General → Language & Region → Translation Languages. ||| نزّل اللغتين من إعدادات النظام → عام → اللغة والمنطقة → لغات الترجمة.
+This language pair isn’t supported. ||| هذا الزوج اللغوي غير مدعوم.
+Couldn’t identify the spoken language. ||| تعذّر تحديد اللغة المنطوقة.
+Already in the target language. ||| بالفعل باللغة الهدف.
+Translation failed. Try again. ||| فشلت الترجمة. أعد المحاولة.
+No voice available for this language. ||| لا صوت متاح لهذه اللغة.
+Spoken language ||| اللغة المنطوقة
+Japanese ||| اليابانية
+Spanish ||| الإسبانية
+French ||| الفرنسية
+German ||| الألمانية
+Italian ||| الإيطالية
+Portuguese ||| البرتغالية
+Polish ||| البولندية
+Korean ||| الكورية
+Simplified Chinese ||| الصينية المبسّطة
+Use unified capture to take screenshots, record your screen or copy text ||| استخدم الالتقاط الموحّد لأخذ لقطات شاشة أو تسجيل شاشتك أو نسخ نص
+Unified capture ||| الالتقاط الموحّد
+One capture bar for screenshots and recordings, a finer crosshair, Shift to annotate, and a Trash target for cards ||| شريط التقاط واحد للقطات الشاشة والتسجيلات، ومؤشر أدق، وShift للتدوين، وهدف سلة محذوفات للبطاقات
+Hold Shift to annotate ||| استمر بالضغط على Shift للتدوين
+Capture bar ||| شريط الالتقاط
+Resolution ||| الدقة
+Retina 2× ||| Retina 2×
+1× (half size) ||| 1× (نصف الحجم)
+Codec ||| الترميز
+Most compatible ||| الأكثر توافقاً
+Smaller, up to 5K ||| أصغر، حتى 5K
+Misheard as for every model ||| «سُمعت خطأً كـ» لكل نموذج
+Models that take no vocabulary, like Cohere Transcribe 2, GigaAM and Apple Speech, write your terms in place of their Misheard as spellings ||| النماذج التي لا تأخذ مفردات، مثل Cohere Transcribe 2 وGigaAM وApple Speech، تكتب مصطلحاتك بدلاً من تهجئات «سُمعت خطأً كـ»
+Voice remote ||| جهاز التحكم الصوتي
+Scroll windows and switch OpenCode sessions silently by voice, with a brief HUD echo and no spoken reply ||| مرّر النوافذ وبدّل جلسات OpenCode بصمت بالصوت، مع صدى قصير في شاشة العرض ودون رد منطوق
+↑ Scroll ||| ↑ تمرير
+↓ Scroll ||| ↓ تمرير
+⇈ Top ||| ⇈ أعلى
+⇊ Bottom ||| ⇊ أسفل
+↳ {} ||| ↳ {}
+↶ {} ||| ↶ {}
+No previous session ||| لا جلسة سابقة
+Multiple matching sessions ||| عدة جلسات مطابقة
+Change ||| تغيير
+Try another type ||| جرّب نوعاً آخر
+Its text and details show here ||| يظهر نصه وتفاصيله هنا
+Custom ||| مخصص
+Cleanup ||| التنقية
+Removes ums and repeats, and writes numbers, emails, and links as text ||| يزيل um والتكرارات، ويكتب الأرقام والبريد والروابط كنص
+Search labs ||| البحث في الميزات
+Annotate your screen ||| دوّن شاشتك
+Turn on Annotate ||| تشغيل «تدوين»
+Retention ||| مدة الاحتفاظ
+Clear… ||| مسح…
+Sign in to proxies with Windows ||| تسجيل الدخول إلى الوكلاء بحساب Windows
+When your network's proxy asks for a sign-in, Hex signs in with your Windows account so model downloads get through. ||| عندما يطلب وكيل شبكتك تسجيل دخول، يسجّل Hex الدخول بحساب Windows الخاص بك لتنجح تنزيلات النماذج.

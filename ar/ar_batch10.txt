@@ -1,0 +1,187 @@
+While a meeting records, Hex leaves your microphone out of it while you dictate. The call's audio keeps recording. ||| أثناء تسجيل اجتماع، يستبعد Hex ميكروفونك منه أثناء إملائك. يظل صوت المكالمة يُسجَّل.
+Import audio from the command line ||| استيراد الصوت من سطر الأوامر
+Adds hex meetings import, so scripts and Shortcuts can turn an audio file into a meeting, as Import audio… does. ||| يضيف hex meetings import، ليتمكن السكربتات وShortcuts من تحويل ملف صوت إلى اجتماع، كما يفعل «استيراد صوت…».
+Hide meeting timer in menu bar ||| إخفاء مؤقت الاجتماع في شريط القوائم
+Show only Hex's recording icon in the menu bar while a meeting records, without the elapsed time beside it ||| اعرض أيقونة التسجيل لـ Hex فقط في شريط القوائم أثناء تسجيل اجتماع، دون الوقت المنقضي بجانبها
+Mute the microphone while recording ||| كتم الميكروفون أثناء التسجيل
+Adds a mute button to meeting recordings. Hex keeps recording the call's audio but leaves out your microphone until you unmute. ||| يضيف زر كتم إلى تسجيلات الاجتماعات. يواصل Hex تسجيل صوت المكالمة لكنه يستبعد ميكروفونك حتى تلغي الكتم.
+Mute microphone ||| كتم الميكروفون
+Unmute microphone ||| إلغاء كتم الميكروفون
+Microphone muted ||| الميكروفون مكتوم
+Pause meeting recordings ||| إيقاف تسجيلات الاجتماعات مؤقتاً
+Adds Pause to the recording capsule. While paused, Hex leaves out your microphone and the call's audio, and Resume carries on in the same meeting. ||| يضيف «إيقاف مؤقت» إلى كبسولة التسجيل. أثناء الإيقاف، يستبعد Hex ميكروفونك وصوت المكالمة، ويواصل «استئناف» في الاجتماع نفسه.
+Pause recording ||| إيقاف التسجيل مؤقتاً
+Resume recording ||| استئناف التسجيل
+Recording paused ||| التسجيل متوقف مؤقتاً
+Meeting radar ||| رادار الاجتماع
+Mute call audio to your ears while Hex keeps transcribing, and tap your shoulder when someone mentions your watched names or topics ||| اكتم صوت المكالمة عن أذنيك بينما يواصل Hex التفريغ، ونبّهك عند ذكر أحد أسماء أو مواضيع تتابعها
+Watch terms ||| مصطلحات المتابعة
+Comma-separated names or topics to alert on in remote speech ||| أسماء أو مواضيع مفصولة بفواصل للتنبيه عليها في كلام المتحدثين البعيدين
+Alex, Phoenix ||| Alex، Phoenix
+Mute call audio ||| كتم صوت المكالمة
+Unmute call audio ||| إلغاء كتم صوت المكالمة
+Call audio muted ||| صوت المكالمة مكتوم
+{speaker} mentioned "{term}" ||| ذكر {speaker} «{term}»
+Someone mentioned "{}" ||| ذكر أحدهم «{}»
+Unmute ||| إلغاء الكتم
+Dismiss ||| إغلاق
+Transcribe meetings again ||| إعادة تفريغ الاجتماعات
+Run a finished meeting's saved audio again in another language, keeping the old transcript to restore ||| أعد تشغيل صوت اجتماع منتهٍ محفوظ بلغة أخرى، مع الاحتفاظ بالنص القديم لاستعادته
+Transcribe again… ||| إعادة التفريغ…
+Restore previous transcript ||| استعادة النص السابق
+Replaces the transcript, summary, and chapters. The current transcript is kept as Previous. ||| يستبدل النص والملخص والفصول. يُحفظ النص الحالي كـ «السابق».
+Writes this meeting's first transcript from its saved audio. Its chapters are kept. ||| يكتب أول نص لهذا الاجتماع من صوته المحفوظ. تُحفظ فصوله.
+Transcribing again… {}% ||| جارٍ إعادة التفريغ… {}٪
+Meeting could not be transcribed again. ||| تعذّرت إعادة تفريغ الاجتماع.
+Meeting shortcut ||| اختصار الاجتماع
+Start or stop recording a meeting with a keyboard shortcut ||| ابدأ تسجيل اجتماع أو أوقفه باختصار لوحة مفاتيح
+Start or stop recording a meeting ||| بدء تسجيل اجتماع أو إيقافه
+Meeting tags ||| وسوم الاجتماعات
+Tag recordings with your own labels, filter the list by tag, and keep tags in the exported Markdown ||| وسم التسجيلات بتسمياتك، وتصفية القائمة حسب الوسم، والاحتفاظ بالوسوم في Markdown المصدّر
+Tags ||| الوسوم
+Add tag ||| إضافة وسم
+Edit tags ||| تعديل الوسوم
+Remove {} ||| إزالة {}
+Add “{}” ||| إضافة «{}»
+Show recordings with this tag ||| إظهار التسجيلات بهذا الوسم
+All recordings ||| كل التسجيلات
+Filter by tag ||| التصفية حسب الوسم
+Today ||| اليوم
+Select all ||| تحديد الكل
+Deselect all ||| إلغاء تحديد الكل
+Yesterday ||| أمس
+More ||| المزيد
+Them ||| هم
+Meeting titles and short summaries, written on this Mac ||| عناوين الاجتماعات وملخصاتها القصيرة، تُكتب على هذا الـ Mac
+This Mac does not support Apple Intelligence ||| هذا الـ Mac لا يدعم Apple Intelligence
+Turn on Apple Intelligence in System Settings to use this ||| شغّل Apple Intelligence في إعدادات النظام لاستخدام هذا
+The Apple Intelligence model is still downloading ||| نموذج Apple Intelligence ما زال يُنزَّل
+Requires macOS 26 or later ||| يتطلب macOS 26 أو أحدث
+Apple Intelligence is unavailable ||| Apple Intelligence غير متاح
+Still grey? Fix it ||| ما زال رمادياً؟ أصلحه
+An older Hex entry can keep this off ||| قد يُبقي إدخال Hex قديم هذا متوقفاً
+Descriptive meeting file names ||| أسماء ملفات وصفية للاجتماعات
+Rename exported Markdown to the meeting's title ||| أعد تسمية Markdown المصدّر إلى عنوان الاجتماع
+Separate notes file ||| ملف ملاحظات منفصل
+Save notes in a separate file beside the transcript ||| احفظ الملاحظات في ملف منفصل بجانب النص
+Recording failed. ||| فشل التسجيل.
+Microphone is silent ||| الميكروفون صامت
+Started automatically ||| بدأ تلقائياً
+Your microphone was silent for part of this call. Another app may have been using it with voice processing, so your side may be missing. ||| كان ميكروفونك صامتاً في جزء من هذه المكالمة. ربما كان تطبيق آخر يستخدمه مع معالجة الصوت، لذا قد يكون جانبك مفقوداً.
+Select lines ||| تحديد الأسطر
+{} lines selected ||| {} أسطر محددة
+1 line selected ||| سطر واحد محدد
+Delete lines… ||| حذف الأسطر…
+Delete {} lines ||| حذف {} أسطر
+Delete 1 line ||| حذف سطر واحد
+Select the lines to delete. ||| حدّد الأسطر المراد حذفها.
+Its summary and chapters will be removed. Summarize again for a fresh one. ||| سيُحذف ملخصه وفصوله. لخّص مجدداً للحصول على ملخص جديد.
+Lines could not be deleted. ||| تعذّر حذف الأسطر.
+Pause Hex ||| إيقاف Hex مؤقتاً
+Resume Hex ||| استئناف Hex
+Restore last capture ||| استعادة آخر التقاط
+Quit {} ||| إنهاء {}
+No downloaded models ||| لا نماذج منزّلة
+Preparing {}… ||| جارٍ تجهيز {}…
+Cancel model switch ||| إلغاء تبديل النموذج
+Model switch failed — open Settings… ||| فشل تبديل النموذج — افتح الإعدادات…
+Manage models ||| إدارة النماذج
+Starting meeting recording… ||| جارٍ بدء تسجيل الاجتماع…
+Transcribing meeting… ||| جارٍ تفريغ الاجتماع…
+Updates managed by your organization ||| التحديثات يديرها مؤسستك
+Upcoming ||| القادم
+No upcoming meetings ||| لا اجتماعات قادمة
+Now · {} ||| الآن · {}
+Sun ||| الأحد
+Mon ||| الاثنين
+Tue ||| الثلاثاء
+Wed ||| الأربعاء
+Thu ||| الخميس
+Fri ||| الجمعة
+Sat ||| السبت
+Middle mouse dictation ||| الإملاء بزر الفأرة الأوسط
+Hold the middle mouse button for half a second to start dictating hands-free, and again to finish. Escape cancels ||| استمر بالضغط على زر الفأرة الأوسط لنصف ثانية لبدء الإملاء دون استخدام اليدين، ومجدداً للإنهاء. Escape يلغي
+Model switch shortcut ||| اختصار تبديل النموذج
+Swaps dictation to the other model, and back ||| يبدّل الإملاء إلى النموذج الآخر، ثم يعود
+Other model ||| النموذج الآخر
+The model and language the shortcut switches to ||| النموذج واللغة اللذان ينتقل إليهما الاختصار
+One shortcut swaps dictation to another model and language, and pressing it again swaps back ||| اختصار واحد يبدّل الإملاء إلى نموذج ولغة آخرين، والضغط عليه مجدداً يعيد
+Couldn't switch the speech model: {} ||| تعذّر تبديل نموذج الكلام: {}
+Couldn't switch the speech model: {} isn't installed ||| تعذّر تبديل نموذج الكلام: {} غير مثبّت
+Only my languages ||| لغاتي فقط
+On Auto, transcribe only in the languages you choose, so a short clip never comes out in a language you don't speak ||| في «تلقائي»، لا تفرّغ إلا باللغات التي تختارها، حتى لا يظهر مقطع قصير بلغة لا تتحدثها
+Your languages ||| لغاتك
+Auto only picks from these ||| «تلقائي» يختار منها فقط
+Blocks alphabets these languages don't use ||| يحظر الأبجديات التي لا تستخدمها هذه اللغات
+Any language ||| أي لغة
+Paste dictation audio ||| لصق صوت الإملاء
+When you dictate into the OpenCode desktop app, Hex pastes the recording along with the words. OpenCode uses the audio when its model can listen, and the words otherwise. Nothing is saved. ||| عندما تملي في تطبيق OpenCode لسطح المكتب، يلصق Hex التسجيل مع الكلمات. يستخدم OpenCode الصوت عندما يستطيع نموذجه الاستماع، والكلمات خلاف ذلك. لا يُحفظ شيء.
+Type to filter ||| اكتب للتصفية
+{shown} of {total} ||| {shown} من {total}
+1 item ||| عنصر واحد
+{} items ||| {} عناصر
+Filter ||| تصفية
+Clear ||| مسح
+No matches ||| لا نتائج مطابقة
+Earlier ||| أقدم
+Cleaned ||| منقّح
+1 word ||| كلمة واحدة
+{} words ||| {} كلمات
+{} audio ||| {} صوت
+Cancelled, so never pasted. Hex kept the words. ||| أُلغي، لذا لم يُلصق. احتفظ Hex بالكلمات.
+Rise and fall sounds ||| نغمات الصعود والهبوط
+Add Rise and fall to Sounds: a rising start and a lower, falling stop ||| أضف «صعود وهبوط» إلى النغمات: بداية صاعدة وتوقف هابط أخفض
+Rise and fall ||| صعود وهبوط
+A rising start and a lower, falling stop ||| بداية صاعدة وتوقف هابط أخفض
+Screenshot history ||| سجل لقطات الشاشة
+Screenshot history is off ||| سجل لقطات الشاشة متوقف
+Screenshot history cleared ||| مُسح سجل لقطات الشاشة
+Clearing screenshot history… ||| جارٍ مسح سجل لقطات الشاشة…
+Clear screenshot history… ||| مسح سجل لقطات الشاشة…
+Couldn’t clear screenshot history ||| تعذّر مسح سجل لقطات الشاشة
+Saved files stay in their folder ||| الملفات المحفوظة تبقى في مجلدها
+Remove all private screenshots from history? ||| إزالة كل لقطات الشاشة الخاصة من السجل؟
+Remove screenshots older than {} days from history? ||| إزالة لقطات الشاشة الأقدم من {} أيام من السجل؟
+Remove screenshots older than 1 day from history? ||| إزالة لقطات الشاشة الأقدم من يوم واحد من السجل؟
+Keep screenshot history ||| الاحتفاظ بسجل لقطات الشاشة
+Keep up to 500 private copies (512 MiB) on this Mac. Saved files stay separate. ||| احتفظ حتى 500 نسخة خاصة (512 ميبيبايت) على هذا الـ Mac. تبقى الملفات المحفوظة منفصلة.
+1 day ||| يوم واحد
+3 days ||| 3 أيام
+Show screenshot history ||| إظهار سجل لقطات الشاشة
+Loading screenshots… ||| جارٍ تحميل لقطات الشاشة…
+Couldn't load screenshots ||| تعذّر تحميل لقطات الشاشة
+No screenshots yet ||| لا لقطات شاشة بعد
+Remove from history… ||| إزالة من السجل…
+Remove from history? ||| إزالة من السجل؟
+Couldn't remove screenshot ||| تعذّرت إزالة لقطة الشاشة
+Save as… ||| حفظ باسم…
+Quick access ||| الوصول السريع
+Quick access corner ||| زاوية الوصول السريع
+Show quick access ||| إظهار الوصول السريع
+Confirm before deleting ||| التأكيد قبل الحذف
+Keep at least one action enabled ||| أبقِ إجراءً واحداً مفعّلاً على الأقل
+Toolbar position ||| موضع شريط الأدوات
+Show cursor coordinates and selection size ||| إظهار إحداثيات المؤشر وحجم التحديد
+Hide desktop icons ||| إخفاء أيقونات سطح المكتب
+After recording ||| بعد التسجيل
+Save file ||| حفظ الملف
+Copy file ||| نسخ الملف
+Open automatically ||| الفتح تلقائياً
+Open video editor ||| فتح محرر الفيديو
+Open capture toolbar ||| فتح شريط أدوات الالتقاط
+Capture area ||| التقاط منطقة
+Restore… ||| استعادة…
+Use macOS screenshot shortcuts ||| استخدام اختصارات لقطات شاشة macOS
+Hex will use ⇧⌘3 for full screen, ⇧⌘4 for area selection and ⇧⌘5 for the toolbar. This turns off these macOS shortcuts system-wide, even after you quit Hex. You can restore both sets of shortcuts here anytime. ||| سيستخدم Hex ⇧⌘3 للشاشة الكاملة، و⇧⌘4 لاختيار المنطقة، و⇧⌘5 لشريط الأدوات. هذا يوقف اختصارات macOS هذه على مستوى النظام، حتى بعد إنهاء Hex. يمكنك استعادة مجموعتي الاختصارات هنا في أي وقت.
+Restore the previous Hex and macOS screenshot shortcuts, including shortcuts that were off? ||| استعادة اختصارات لقطات الشاشة السابقة لـ Hex وmacOS، بما في ذلك الاختصارات التي كانت متوقفة؟
+Restore ||| استعادة
+Couldn’t finish changing shortcuts. Check for conflicts in Hex and in System Settings → Keyboard → Keyboard Shortcuts → Screenshots, then try again. ||| تعذّر إكمال تغيير الاختصارات. تحقق من التعارضات في Hex وفي إعدادات النظام → لوحة المفاتيح → اختصارات لوحة المفاتيح → لقطات الشاشة، ثم أعد المحاولة.
+Capture window ||| التقاط نافذة
+Capture full screen ||| التقاط الشاشة الكاملة
+Use unified capture to take screenshots or copy text ||| استخدم الالتقاط الموحّد لأخذ لقطات شاشة أو نسخ نص
+Pin to screen ||| تثبيت على الشاشة
+Resize ||| تغيير الحجم
+Narrate ||| تعليق صوتي
+Move this file to Trash? ||| نقل هذا الملف إلى سلة المحذوفات؟
+Any private history copy will be kept. ||| ستُحفظ أي نسخة خاصة في السجل.
+Couldn’t move to Trash ||| تعذّر النقل إلى سلة المحذوفات

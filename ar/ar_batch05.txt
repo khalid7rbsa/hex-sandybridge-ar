@@ -1,0 +1,200 @@
+Enabled ||| مفعّل
+Sleeping ||| خامل
+Enabling… ||| جارٍ التفعيل…
+Disabling… ||| جارٍ التعطيل…
+Couldn't enable ||| تعذّر التفعيل
+Stopped ||| متوقف
+Waiting for setup ||| في انتظار الإعداد
+Saving settings ||| جارٍ حفظ الإعدادات
+Service disconnected ||| انقطع اتصال الخدمة
+Linux can't bind both sides. Use one with a key, like Space ||| لا يستطيع Linux ربط الجانبين. استخدم واحداً مع مفتاح، مثل Space
+Linux needs a key too. Hold these and press one, like Space ||| يحتاج Linux مفتاحاً أيضاً. استمر بالضغط على هذه واضغط واحداً، مثل Space
+Unsupported key ||| مفتاح غير مدعوم
+Choose a file… ||| اختر ملفاً…
+Downloading {}% ||| جارٍ التنزيل {}٪
+Loading model · {}s ||| جارٍ تحميل النموذج · {}ث
+Enable Hex to dictate into any app with {} ||| فعّل Hex للإملاء في أي تطبيق باستخدام {}
+Ready anywhere · Hold {} to dictate ||| جاهز في أي مكان · استمر بالضغط على {} للإملاء
+Ready anywhere · Press {} to start and stop dictating ||| جاهز في أي مكان · اضغط {} لبدء الإملاء وإيقافه
+No applications match "{}". ||| لا تطبيقات تطابق «{}».
+OpenCode models unavailable: {} ||| نماذج OpenCode غير متاحة: {}
+{} available models ||| {} نموذج متاح
+Mode {} ||| الوضع {}
+{name} already activates {conflict}. Remove it there before reassigning it. ||| {name} يفعّل {conflict} بالفعل. أزله هناك قبل إعادة إسناده.
+Could not restart Hex: {} ||| تعذّرت إعادة تشغيل Hex: {}
+Could not start listener: {} ||| تعذّر بدء المستمع: {}
+{audio} ms audio · {inference} ms inference ||| {audio} مللي ثانية صوت · {inference} مللي ثانية استدلال
+{} ms total ||| {} مللي ثانية الإجمالي
+fell back: {} ||| تراجعت: {}
+Other ||| أخرى
+Speech model ||| نموذج الكلام
+Language ||| اللغة
+{model} doesn't support {previous}, so the language changed to {language} ||| {model} لا يدعم {previous}، لذا تغيّرت اللغة إلى {language}
+All speech models ||| كل نماذج الكلام
+Speech model for {language} ||| نموذج الكلام لـ {language}
+Speech model that detects the language ||| نموذج الكلام الذي يكتشف اللغة
+Wait when you stop ||| الانتظار عند التوقف
+Wrong words ||| كلمات خاطئة
+Wrong characters ||| حروف خاطئة
+Languages ||| اللغات
+Reads your vocabulary ||| يقرأ مفرداتك
+Not measured ||| غير مقاس
+Yes ||| نعم
+No wait ||| بلا انتظار
+Under 1s ||| أقل من ثانية
+{} s ||| {} ث
+{}s ||| {}ث
+1 in {} ||| 1 من {}
+Managed by macOS ||| يديره macOS
+Downloaded ||| منزّل
+Download {} ||| تنزيل {}
+of {} ||| من {}
+In use ||| قيد الاستخدام
+Most languages ||| معظم اللغات
+1 more model ||| نموذج آخر
+{} more models ||| {} نماذج أخرى
+Detect the language ||| اكتشاف اللغة
+Your model files ||| ملفات نماذجك
+{} more that can't detect the language ||| {} أخرى لا تستطيع اكتشاف اللغة
+{count} more that don't speak {language} ||| {count} أخرى لا تتحدث {language}
+Choosing it switches the language to {language} ||| اختياره يبدّل اللغة إلى {language}
+It hears the language from the audio, not from your setting ||| يسمع اللغة من الصوت، لا من إعدادك
+Writes while you talk, so the text is ready when you let go ||| يكتب أثناء تحدثك، فيكون النص جاهزاً عند الإفلات
+The 14-language Cohere model before Cohere 2.0. A big download ||| نموذج Cohere ذو الـ 14 لغة قبل Cohere 2.0. تنزيل كبير
+Almost any language, and it reads your vocabulary ||| أي لغة تقريباً، ويقرأ مفرداتك
+The English model before Parakeet Unified ||| نموذج الإنجليزية قبل Parakeet Unified
+25 European languages, and it hears which one you speak ||| 25 لغة أوروبية، ويسمع أيها تتحدث
+A Parakeet v3 fine-tune, a bit more accurate in 20 of its 25 languages ||| ضبط دقيق لـ Parakeet v3، أدق قليلاً في 20 من لغاته الـ 25
+A Parakeet v3 retrain with fewer wrong words in its 25 languages ||| إعادة تدريب Parakeet v3 بكلمات خاطئة أقل في لغاته الـ 25
+Parakeet v3, retrained for fewer wrong words ||| Parakeet v3، أعيد تدريبه لكلمات خاطئة أقل
+Chinese and 29 more, and it reads your vocabulary ||| الصينية و29 غيرها، ويقرأ مفرداتك
+Egyptian Arabic, mixed with English ||| العربية المصرية، ممزوجة بالإنجليزية
+Whisper, tuned for Hebrew ||| Whisper، مضبوط للعبرية
+IBM's model for seven languages, with punctuation ||| نموذج IBM لسبع لغات، مع علامات الترقيم
+Whisper, tuned for Norwegian by its National Library ||| Whisper، مضبوط للنرويجية بواسطة مكتبتها الوطنية
+Whisper, tuned for Swedish by its National Library ||| Whisper، مضبوط للسويدية بواسطة مكتبتها الوطنية
+Parakeet, tuned for fewer wrong words in English ||| Parakeet، مضبوط لكلمات خاطئة أقل في الإنجليزية
+English, with the ums and uhs taken out ||| الإنجليزية، بعد إزالة um وuh
+Writes while you talk, in 27 languages ||| يكتب أثناء تحدثك، بـ 27 لغة
+Russian, with punctuation. A small download ||| الروسية، مع علامات الترقيم. تنزيل صغير
+Apple's speech recognition, kept up to date by macOS ||| التعرف على الكلام من Apple، يبقيه macOS محدثاً
+Start using Hex ||| ابدأ استخدام Hex
+Transcribing… ||| جارٍ التفريغ…
+Available ||| متاح
+Virtual microphone ||| ميكروفون افتراضي
+Could not start Hex Microphone: {} ||| تعذّر بدء Hex Microphone: {}
+Starting Hex Microphone… ||| جارٍ بدء Hex Microphone…
+Call hears ||| ما تسمعه المكالمة
+Carrier ||| حامل
+Chipmunk ||| سنجاب
+Choose Hex Microphone as your input in Slack, Zoom, or Discord ||| اختر Hex Microphone كمدخل في Slack أو Zoom أو Discord
+Comfort noise ||| ضجيج مريح
+Compare your raw microphone with what the call hears during dictation ||| قارن ميكروفونك الخام بما تسمعه المكالمة أثناء الإملاء
+Crunch ||| طحن
+Depth ||| العمق
+Driver not installed ||| البرنامج غير مثبّت
+What callers hear ||| ما يسمعه المتصلون
+Select an effect for dictation. Play previews it without changing your call. Your voice sounds normal between dictations. ||| اختر تأثيراً للإملاء. يجرّبه «تشغيل» دون تغيير مكالمتك. يبدو صوتك طبيعياً بين الإملاءات.
+Adjust effect ||| ضبط التأثير
+Play original ||| تشغيل الأصلي
+Original ||| الأصلي
+Select Hex Microphone as the input in your call app ||| اختر Hex Microphone كمدخل في تطبيق المكالمات
+Hex Microphone is installed but unavailable ||| Hex Microphone مثبّت لكنه غير متاح
+Installation briefly restarts system audio ||| التثبيت يعيد تشغيل صوت النظام لفترة وجيزة
+Install Hex Microphone ||| تثبيت Hex Microphone
+Effect strength ||| قوة التأثير
+Example ||| مثال
+Experimental: Hex microphone ||| تجريبي: ميكروفون Hex
+Far ||| بعيد
+Hex Microphone ||| Hex Microphone
+In use by {} ||| قيد الاستخدام بواسطة {}
+Install ||| تثبيت
+Install the CoreAudio driver to choose Hex Microphone in Slack, Zoom, or Discord ||| ثبّت برنامج CoreAudio لاختيار Hex Microphone في Slack أو Zoom أو Discord
+Installation cancelled ||| أُلغي التثبيت
+Installed v{} ||| v{} مثبّت
+Installing driver and restarting Core Audio… ||| جارٍ تثبيت البرنامج وإعادة تشغيل Core Audio…
+Installing… ||| جارٍ التثبيت…
+Cancelled ||| أُلغي
+Could not install driver: {} ||| تعذّر تثبيت البرنامج: {}
+Could not update driver: {} ||| تعذّر تحديث البرنامج: {}
+Driver removed ||| أُزيل البرنامج
+Removed ||| أُزيل
+Removing driver and restarting Core Audio… ||| جارٍ إزالة البرنامج وإعادة تشغيل Core Audio…
+Uninstall ||| إلغاء التثبيت
+Uninstall cancelled ||| أُلغي إلغاء التثبيت
+Uninstalling… ||| جارٍ إلغاء التثبيت…
+Update cancelled ||| أُلغي التحديث
+Update driver to v{} ||| حدّث البرنامج إلى v{}
+Update v{} ||| تحديث v{}
+v{} installed ||| v{} مثبّت
+Keeps a quiet room tone while muted so callers know the line is live ||| يحافظ على نغمة غرفة هادئة أثناء الكتم ليعرف المتصلون أن الخط يعمل
+Level ||| المستوى
+Mode while dictating ||| الوضع أثناء الإملاء
+Muffled ||| مكتوم
+Muted ||| مكتّم
+Normal ||| عادي
+Open Fun ||| فتح «المرح»
+Passes your voice through unchanged while you dictate ||| يمرّر صوتك دون تغيير أثناء الإملاء
+Pitch ||| النغمة
+Play what call hears ||| تشغيل ما تسمعه المكالمة
+Play your voice ||| تشغيل صوتك
+Quiet ||| هادئ
+Record 5s ||| تسجيل 5 ثوانٍ
+Reset ||| إعادة ضبط
+Reset to {} ||| إعادة الضبط إلى {}
+Robot ||| روبوت
+Room ||| غرفة
+Room tone ||| نغمة الغرفة
+Silences your voice with soft room tone while you dictate ||| يكتم صوتك بنغمة غرفة ناعمة أثناء الإملاء
+Sounds like a hand over the microphone while you dictate ||| يبدو كيد على الميكروفون أثناء الإملاء
+Sounds like a handheld radio while you dictate ||| يبدو كلاسلكي محمول أثناء الإملاء
+Sounds like you are across the room while you dictate ||| يبدو كأنك في الطرف الآخر من الغرفة أثناء الإملاء
+Sounds pitched up while you dictate ||| يبدو برفع النغمة أثناء الإملاء
+Sounds robotic while you dictate ||| يبدو آلياً أثناء الإملاء
+Sounds submerged while you dictate ||| يبدو مغموراً بالماء أثناء الإملاء
+Stays in memory ||| يبقى في الذاكرة
+Stop ||| إيقاف
+Stop recording ||| إيقاف التسجيل
+Streaming 48 kHz audio to {} ||| بث صوت 48 kHz إلى {}
+Try Hex Microphone and preview how callers hear you while you dictate ||| جرّب Hex Microphone واستمع كيف يسمعك المتصلون أثناء الإملاء
+Try it ||| جرّبه
+Turns your voice down to a whisper while you dictate ||| يخفض صوتك إلى همسة أثناء الإملاء
+Underwater ||| تحت الماء
+Virtual microphone driver ||| برنامج الميكروفون الافتراضي
+Voice Filter isn't in this version of Hex. Uninstall its driver to remove Hex Microphone from your inputs. ||| «مرشح الصوت» ليس في هذا الإصدار من Hex. أزل البرنامج لإزالة Hex Microphone من مدخلاتك.
+Walkie ||| لاسلكي
+Wall ||| حائط
+You ||| أنت
+Your 5s sample ||| عيّنتك البالغة 5 ثوانٍ
+Your voice ||| صوتك
+and say it. ||| وقله.
+Answering under pressure, the usual way. ||| يجيب تحت الضغط، بالطريقة المعتادة.
+by voice, no typing ||| بالصوت، دون كتابة
+Certificate of completion ||| شهادة إتمام
+Clear your messages ||| مسح رسائلك
+destroyed ||| مدمّر
+fast ||| سريع
+Finishing the download… ||| جارٍ إنهاء التنزيل…
+Finishing the speech model so Hex can hear you. ||| جارٍ إنهاء نموذج الكلام ليسمعك Hex.
+Five times faster ||| أسرع خمس مرات
+Four times faster ||| أسرع أربع مرات
+Three times faster ||| أسرع ثلاث مرات
+Twice as fast ||| أسرع مرتين
+Hex didn't hear any words. Try again a little louder. ||| لم يسمع Hex أي كلمات. أعد المحاولة بصوت أعلى قليلاً.
+Hex found speech models already on this computer. ||| وجد Hex نماذج كلام موجودة بالفعل على هذا الحاسوب.
+Hex is ready ||| Hex جاهز
+Getting Hex ready to listen… ||| جارٍ تجهيز Hex للاستماع…
+Hex's shortcut didn't start. ||| لم يبدأ اختصار Hex.
+Hold a key and talk. Hex types it wherever your cursor is. ||| استمر بالضغط على مفتاح وتحدّث. يكتبه Hex حيث يكون مؤشرك.
+Hold {} and say a sentence… ||| استمر بالضغط على {} وقل جملة…
+Hold the shortcut a little longer while you speak. ||| استمر بالضغط على الاختصار أطول قليلاً أثناء تحدثك.
+I hereby certify that I have completed Hex onboarding. ||| أشهد بموجب هذا أنني أكملت إعداد Hex التعريفي.
+It types wherever your cursor is, in any app. ||| يكتب حيث يكون مؤشرك، في أي تطبيق.
+Keep playing ||| الاستمرار في التشغيل
+macOS asks once. You can change these any time in System Settings. ||| يسأل macOS مرة واحدة. يمكنك تغييرها في أي وقت من إعدادات النظام.
+messages destroyed ||| رسائل مدمّرة
+Needs a restart ||| يحتاج إعادة تشغيل
+Onboarding complete ||| اكتمل الإعداد التعريفي
+Open Settings ||| فتح الإعدادات
+Open System Settings ||| فتح إعدادات النظام
+Say anything… ||| قل أي شيء…
