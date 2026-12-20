@@ -1,264 +1,255 @@
-# Hex
+# Hex v3.9.1 — بناء مخصص لـ Sandy Bridge مع التعريب الكامل
 
-<a href="https://opencode.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://opencode.ai/brand/badges/opencode-built-with-g-dark-20.svg"><img alt="Built with OpenCode" src="https://opencode.ai/brand/badges/opencode-built-with-g-light-20.svg" height="20" /></picture></a>
+بناء غير رسمي لـ [Hex](https://github.com/anomalyco/hex) الإصدار **v3.9.1** من المصدر الرسمي، معدّ ليعمل على معالج **Intel Core i7-2670QM (Sandy Bridge)** الذي يدعم **AVX فقط** بلا AVX2 أو F16C أو FMA، وبلا **Vulkan**، مع **واجهة عربية كاملة** باتجاه من اليمين إلى اليسار.
 
-Hex is local voice dictation for Mac, Windows and Linux. Hold a key, speak, and
-it pastes.
+> **هذا البناء غير رسمي.** ليس تابعاً لشركة Anomaly Innovations ولا مدعوماً منها. Hex مرخّص بموجب MIT وحقوق المشروع الأصلي تبقى لأصحابها.
 
-## How it works
+## التنزيل
 
-- hold the shortcut, speak, then let go
-- Hex transcribes on your device and pastes into whatever app you're in
-- the first run downloads a speech model; after that nothing leaves your machine
-- experimental features live in Labs, at the bottom of the sidebar
+كل الملفات من صفحة الإصدارات في هذا المستودع:
 
-## What it does
+**https://github.com/khalid7rbsa/hex-sandybridge-ar/releases**
 
-- hold the shortcut to dictate, or set Shortcut mode to Tap to start and stop
-  with a press
-- the text lands at the cursor in whatever app you're in
-- Option-Shift-V pastes the last dictation again (Ctrl-Alt-V on Windows and Linux)
-- History keeps your dictations, searchable, for 7 days by default
-- Output runs every dictation through steps you choose (word replacements,
-  built-in cleanups, your own scripts, an optional OpenCode rewrite), with
-  different steps per app or website
-- Vocabulary is one list of names Hex should know; Whisper and Qwen3-ASR read
-  it while transcribing, Parakeet models read it with Labs › Vocabulary help
-  on, and the OpenCode rewrite uses it
-- Annotate records the screen while you draw and talk, on macOS, Linux and
-  Windows (GNOME Wayland needs Labs › Annotate on GNOME)
-- Turn on Labs › Screenshots on macOS to save and copy a still image.
-  In stable builds, press ⌘⇧4 and drag to select an area, or press Space
-  and click a window. If macOS uses that shortcut, choose another in the Lab.
-  In macOS dev builds, **Open capture toolbar** defaults to ⌃⌥⌘1.
-  To skip the toolbar, press ⌃⌥⌘2 and drag to **Capture area**, ⌃⌥⌘4
-  and click to **Capture window**, or ⌃⌥⌘5 to **Capture full screen**
-  on the display under the pointer. **Copy text** (⌃⌥⌘3) also skips the
-  toolbar and shows only **OCR** beside the pointer. Press Escape to cancel
-  a selection. Hex keeps your saved shortcuts.
+الإصدار الحالي: `v3.9.1-sandybridge-avx-ar`
 
-  To use Apple's keys instead, go to **Capture → Screenshots → Shortcuts**
-  and choose **Set up…** beside **Use macOS screenshot shortcuts**.
-  Confirm to use ⇧⌘3 for full screen, ⇧⌘4 for area and ⇧⌘5 for the toolbar.
-  The matching macOS shortcuts stay off when Hex quits. Choose **Restore…**
-  in the same row to bring back your previous macOS and Hex bindings.
-  Hex keeps any shortcuts you changed after setup.
+| الملف | الوصف |
+|---|---|
+| `hex.exe` | التطبيق (واجهة رسومية) |
+| `hex-console.exe` | نقطة الدخول الطرفية، وتُثبّت باسم `hex.com` |
+| `sha_hex.txt` | بصمة SHA-256 لـ `hex.exe` |
+| `sha_con.txt` | بصمة SHA-256 لـ `hex-console.exe` |
 
-  Click the thumbnail to edit. To hide
-  details, select **Redact** and drag over them, then use **Copy**,
-  **Send to…**, or **Save as…** (⌘S or the canvas context menu; stills no
-  longer show a **Save** button in the toolbar). Still tools also have
-  single-key shortcuts: **P** Pen, **A** Arrow, **B** Box, **T** Text,
-  **R** Redact, and **C** Crop. **Annotate** on a card or history entry
-  opens markup and never starts recording; choose **Narrate** in the editor
-  when you want a live narrated Annotate capture of the canvas. The
-  original file and the initial clipboard copy still contain the details
-  you redact.
-  In macOS dev builds, the Lab brings screenshots and Annotate together
-  under **Capture** in the sidebar. **History** lists both. Use the
-  **Screenshots** and **Annotate** tabs to configure each separately.
-  Under **Screenshots → After capture**, choose **Save file**, **Copy
-  file**, **Show quick access**, and **Open automatically** (**None**,
-  **Markup**, or **Pin**); at least one action must stay on. Saving,
-  copying and showing quick access are on by default, and **Open
-  automatically** is off. **Copy file** puts the image (and its saved file)
-  on the clipboard; with **Save file** off, Hex keeps a private temporary
-  file alive while the clipboard references it. **Copy only** skips the
-  saved file, quick-access card and history, copying just the image bytes.
-  Choose lossless PNG or set the quality for JPEG. Both default to native
-  pixels. **Scale Retina to 1x** under Image saves one pixel per point
-  without changing recording resolution. For window shots, choose a
-  wallpaper or transparent background, padding and shadow. Use PNG to keep
-  transparency.
-  Area and full-display shots freeze the screens before the picker opens,
-  so you can select a tooltip or an open menu. Window shots capture just
-  the selected window when you click. In dev builds, turn off **Freeze
-  screen** to capture the live display at selection time instead.
-  Shots are instant unless you click the timer in the picker. It counts
-  down after selection, then captures the live screen. Press Escape to
-  cancel. Under **Capture → Screenshots**, set **Timer delay** to 2s
-  (default), 3s, 5s, or 10s. **Off** hides the timer button.
-  In dev builds, **Toolbar position** puts the capture toolbar at **Top**
-  (default), **Bottom**, **Center**, or **None** (**None** hides it while
-  dragging an area or picking a window still works). **Show cursor
-  coordinates and selection size** adds display-local coordinates in
-  points and drag dimensions to the picker, and **Hide desktop icons**
-  leaves Finder desktop icons out of still area and display captures
-  (window captures and recordings are unchanged; your live desktop is
-  untouched). Both are off by default. On stable, Unified capture and
-  Auto-close screenshot cards remain separate Labs.
-- In macOS dev builds, quick-access cards stack from **Quick access
-  corner** (**Bottom left** by default, or another corner) and show
-  **Copy**, **Delete…**, **Dismiss**, **Annotate** (or **Open video
-  editor** for movies), and **Pin to screen** for stills when hovered or
-  focused. **Dismiss** hides the card and preserves saved exports and history.
-  A temporary file can expire once the clipboard and other views release it.
-  **Delete…** asks before moving the card's file to the Trash, keeping any
-  private history copy; **Pin to screen** opens a movable, resizable,
-  always-on-top still (movies cannot be pinned).
-- In macOS dev builds, **Keep screenshot history** is off by default. When
-  on, Hex keeps private local copies and previews of still screenshots, for
-  **7 days** by default (**Keep for** 1, 3, 7, or 30 days). Hex removes
-  the oldest items first when history exceeds 500 screenshots or 512 MiB. Saved exports
-  are separate and are never deleted when history expires or is cleared.
-  History covers stills only, not text recognition, recordings, or narrated
-  Annotate captures. **Show screenshot history** (⌃⌥⌘6 by default)
-  opens a floating panel with the newest screenshot selected:
-  arrow keys navigate, Return opens markup, Esc or ⌘W closes, and **Copy**,
-  **Annotate**, and the **More** menu offer **Pin to screen**, **Save
-  as…**, and **Remove from history…**. Shortening retention asks before
-  removing older items; turning history off stops collecting and offers to
-  clear private history without touching saved files.
-- On macOS, Labs › Screen recording (off by default) records the screen with
-  its own **Record screen** shortcut (⌃⌥⌘7 in dev builds, ⇧⌘5 in stable)
-  and settings, independent of
-  Screenshots and Annotate. Upgrades where recording was already available
-  under Screenshots keep it on with the saved shortcut and preferences;
-  otherwise it starts off. In dev builds, **After recording** offers **Save
-  file** and **Show quick access** by default, plus **Copy file** (copies the
-  movie file) and **Open video editor**; at least one must stay on.
-  Choose a microphone and whether to record computer audio in the Lab,
-  even with the toolbar hidden. Recording settings also cover **Scale Retina
-  to 1x**, **Max resolution**, **Frame rate** (30 or 60 fps), **Codec**,
-  and **Quality**. In dev builds the **Quick access corner** is shared
-  with screenshots. **Send to…** reuses a matching saved movie or exports
-  one to the configured folder so the link works after the editor closes.
-  If saving or combining audio and video fails, Hex keeps the private
-  recording bundle for recovery. It checks for bundles older than 24 hours
-  at startup and hourly while any remain.
-- On Windows and Linux, turn on Labs › Screen recording (off by default) to
-  record independently of Annotate and Screenshots. Use **Start recording**
-  and **Stop recording** on the Lab card, or assign a shortcut in the Lab;
-  the shortcut starts unbound. On Windows, and on Linux under X11, Hex
-  records the display under the pointer; on Wayland it goes through the
-  desktop's ScreenCast portal to choose a screen. Hex saves the recording as
-  an MP4 in **Saves to** (default `<Pictures>/Hex`). **Microphone** offers
-  **None** or **Same as dictation**; with a microphone, Hex adds the audio
-  to the MP4 as AAC when it can and otherwise saves a matching `.wav`
-  file beside the MP4. In dev builds, **Copy file** copies the saved MP4 to
-  the clipboard after saving; saving is required. Windows and Linux have no
-  quick-access cards, video editor, encoding settings, or computer audio.
-  If saving or adding audio fails, Hex keeps the private recording bundle
-  for recovery; bundles older than 24 hours are removed at startup and
-  hourly while any remain.
-- To copy text in a macOS dev build, press ⌃⌥⌘3 or choose **Text** in
-  the picker, then drag across the text. Apple Vision recognizes it on
-  your Mac without a separate installation. Hex copies the text without
-  saving an image or adding it to History. An empty or failed recognition
-  leaves the clipboard unchanged; if you copy something else while Hex is
-  reading, it preserves the newer clipboard and keeps the recognized text
-  for 30 seconds. Press the Copy Text shortcut again during that time to
-  copy the recognized text.
-- an authenticated local API and the [TypeScript SDK](sdk/typescript/README.md)
-  transcribe with the same model, for your own tools
-- Meetings records a call and writes the transcript on macOS, Windows and Linux (off by default)
+## العتاد المستهدف
 
-Output and History:
+| | |
+|---|---|
+| المعالج | Intel Core i7-2670QM — Sandy Bridge، 4 نوى / 8 خيوط، 2.2 GHz |
+| دعم التعليمات | SSE4.2 و AVX فقط — **بلا** AVX2 / F16C / FMA / BMI2 |
+| الرسوميات | Intel HD Graphics 3000 و NVIDIA GeForce GT 630M |
+| Vulkan | غير متاح (GT 630M يوفّر Vulkan 1.0 وHex يحتاج 1.2) |
+| النظام | Windows 10/11 — x64 |
 
-<img src="docs/images/output.png" width="600" alt="Hex output: the steps every dictation runs, a Try box, and different steps per app">
+## ما الذي تغيّر؟
 
-<img src="docs/images/history.png" width="600" alt="Hex history: past dictations, a search field, and one entry's raw transcript, app, processing and model">
+### 1) توافق المعالج: AVX فقط
 
-## Speech models
+أضفنا أساس بناء `sandybridge`:
 
-Hex downloads one model the first time it runs and transcribes with it on your
-machine from then on. On an English system that's Parakeet Unified English: it
-writes while you talk, so the text is ready when you let go. Other languages
-start with the model recommended for them. That model also serves meetings and
-`hex transcribe`.
-
-Settings' picker offers more, among others:
-
-- Parakeet v3: 25 European languages, and it hears which one you speak
-- Cohere Transcribe 2: the fewest wrong words, in 14 languages, with auto-detect and word timing
-- Whisper large-v3-turbo: almost any language, and it reads your vocabulary
-- Qwen3-ASR 0.6B: Chinese and 29 more, and it reads your vocabulary
-- Nemotron 3.5 ASR: writes while you talk, in 27 languages
-- Granite Speech 5.0: IBM's model, seven languages, with punctuation
-- one-language models: ivrit.ai Whisper for Hebrew, GigaAM v3 for Russian,
-  NB-Whisper for Norwegian, KB-Whisper for Swedish, QwenCleo-ASR for Egyptian
-  Arabic
-- more English models: Parakeet v2 and Underdog Bark 3.0
-
-Add a GGUF model of your own with "Add model file…" in the picker.
-
-## Downloads
-
-Stable is the current release. Dev is the newest build of `dev` and updates
-itself from the dev channel. The [changelog](https://anoma.ly/hex/changelog)
-says what each release changed.
-
-| Platform | Stable | Dev |
-| --- | --- | --- |
-| macOS (Apple silicon) | [DMG](https://anoma.ly/hex/download/macos-arm64-dmg) | [DMG](https://anoma.ly/hex/download/dev/macos-arm64-dmg) |
-| Windows x64 | [Installer](https://anoma.ly/hex/download/windows-x64-setup) | [Installer](https://anoma.ly/hex/download/dev/windows-x64-setup) |
-| Windows ARM64 | [Installer](https://anoma.ly/hex/download/windows-arm64-setup) | [Installer](https://anoma.ly/hex/download/dev/windows-arm64-setup) |
-| Linux x86_64 | [Executable](https://anoma.ly/hex/download/linux-x64) | [Executable](https://anoma.ly/hex/download/dev/linux-x64) |
-| Linux x86_64 (Debian, Ubuntu) | [.deb](https://anoma.ly/hex/download/linux-x64-deb) | [.deb](https://anoma.ly/hex/download/dev/linux-x64-deb) |
-| Linux x86_64 (Fedora, openSUSE) | [.rpm](https://anoma.ly/hex/download/linux-x64-rpm) | [.rpm](https://anoma.ly/hex/download/dev/linux-x64-rpm) |
-| Linux ARM64 | [Executable](https://anoma.ly/hex/download/linux-arm64) | [Executable](https://anoma.ly/hex/download/dev/linux-arm64) |
-| Linux ARM64 (Debian, Ubuntu) | [.deb](https://anoma.ly/hex/download/linux-arm64-deb) | [.deb](https://anoma.ly/hex/download/dev/linux-arm64-deb) |
-| Linux ARM64 (Fedora, openSUSE) | [.rpm](https://anoma.ly/hex/download/linux-arm64-rpm) | [.rpm](https://anoma.ly/hex/download/dev/linux-arm64-rpm) |
-
-Or install with:
-
-- Homebrew: `brew install --cask anomalyco/tap/hex`
-- AUR: `yay -S hex-bin`
-- install script (Linux): `curl -fsSL https://anoma.ly/hex/install-linux.sh | sh`
-- Nix (Linux): `nix profile add github:anomalyco/hex`
-
-## Command line
-
-`hex transcribe meeting.m4a` prints a recording's transcript, whether or not
-the app is running. It reads WAV, AIFF, CAF, FLAC, MP3, AAC, Ogg, WebM, MKV, and
-MP4/M4A/MOV, including a video's soundtrack. The same `hex` controls the
-running app (`hex status`, `hex dictation`, `hex settings`); see
-[`docs/cli.md`](docs/cli.md).
-
-On macOS the CLI is inside the app. Homebrew links it for you; otherwise link
-it somewhere on your `PATH` that you own:
-
-```sh
-ln -s /Applications/Hex.app/Contents/MacOS/hex ~/.local/bin/hex
+```
+HEX_X86_BASELINE=sandybridge
+TRANSCRIBE_CMAKE_ARGS=-DGGML_NATIVE=OFF -DGGML_SSE42=ON -DGGML_AVX=ON
+  -DGGML_F16C=OFF -DGGML_AVX2=OFF -DGGML_BMI2=OFF -DGGML_FMA=OFF -DGGML_VULKAN=OFF
 ```
 
-Linux and Windows installs put `hex` on your `PATH`.
+- `build.rs`: أساس `sandybridge` مع التحقق من كل الأعلام.
+- `src/transcription/cpu_floor.rs`: حد CPU عند الإقلاع يتطلب SSE4.2 + AVX فقط بدل SSE4.2 + AVX + F16C.
 
-## MCP server
+الإعدادات الفعلية في `CMakeCache.txt` للبناء:
 
-Hex includes a built-in local Model Context Protocol (MCP) server. `hex mcp`
-speaks MCP over stdio and serves the meetings Hex recorded on this machine,
-read-only. It runs against Hex's local data without launching the app, needs no
-API key, and sends no audio or text anywhere. Its tools are:
-
-- `list_meetings`: recorded meetings, newest first
-- `search_transcripts`: stemmed, fuzzy, BM25-ranked search over transcripts and notes
-- `get_transcript`: a meeting as You/Them turns, optionally one time range or speaker
-- `get_meeting_notes`: the stored title and summary, when there is one
-- `get_chapters`: the topics a meeting moved through, when it has chapters
-
-Each meeting is also a `hex-meeting://<meeting_id>` resource holding its
-metadata, notes, and transcript as Markdown. Point an MCP client at it:
-
-```json
-{
-  "mcpServers": {
-    "hex": { "command": "hex", "args": ["mcp"] }
-  }
-}
+```
+GGML_AVX=ON   GGML_AVX2=OFF   GGML_F16C=OFF   GGML_FMA=OFF
+GGML_BMI2=OFF GGML_SSE42=ON   GGML_NATIVE=OFF GGML_VULKAN=OFF
 ```
 
-The tools share their queries with `hex meetings`; see
-[`docs/transcript-cli.md`](docs/transcript-cli.md) and
-[anoma.ly/hex/mcp](https://anoma.ly/hex/mcp).
+### 2) تخطّي Vulkan
 
-More docs are in [`docs/`](docs/README.md).
+- أُزيلت ميزة `vulkan` من اعتماد `transcribe-cpp` الخاص بـ Windows x64.
+- أُضيف `-DGGML_VULKAN=OFF`.
+- `hex.exe` **لا يستورد** `vulkan-1.dll` (تم التحقق من جدول الاستيراد)، فلا حاجة إلى Vulkan SDK أو تعريف رسوميات حديث. التفريغ الصوتي يعمل على المعالج.
 
-## Contributing
+### 3) تعطيل التحديث التلقائي
 
-We don't take pull requests. [Open an issue](https://github.com/anomalyco/hex/issues/new/choose)
-describing the bug or idea, and our agents usually turn it around fast.
-Diagnoses, redacted logs, or diff snippets are welcome in the issue; if your
-analysis shapes the fix, we credit you in the pull request that lands it.
+البناء بأساس قديم يُعامل كـ `SourceBuild`، فلا يتحقق من التحديثات ولا ينزّلها ولا يستبدل نفسه بنسخة رسمية لا تعمل على هذا المعالج.
 
-MIT licensed.
+### 4) التعريب الكامل
+
+- **2207 سلسلة عربية** تغطي الإعدادات والأوضاع والسجل والاجتماعات والاختصارات والتدوين ولقطات الشاشة والإعداد الأولي والأوامر الصوتية والرسائل.
+- الملفان: `src/desktop/i18n/arabic.rs` و`src/desktop/i18n/arabic_more.rs`.
+- دعم RTL كامل، والمصطلحات موحّدة: الإملاء، الاختصار، الإعدادات، المفردات، الاجتماعات، التدوين.
+- تبقى أسماء المنتجات (Hex، OpenCode، Qwen3-ASR، Whisper، Cohere) وأسماء اللغات باللاتينية.
+
+## الأداء
+
+أرقام حقيقية من `process.log` على نفس الجهاز:
+
+| القياس | Whisper large-v3-turbo | Qwen3-ASR 0.6B |
+|---|---|---|
+| تحميل النموذج أول مرة | 243,636 مللي ثانية | 2,024–4,845 مللي ثانية |
+| تفريغ 2–3 ثوانٍ صوت | 203,000–360,000 مللي ثانية | 2,264–3,440 مللي ثانية |
+
+زمن التفريغ الآن يقارب **1.0–1.5 ضعف مدة الكلام** بدل عشرات الأضعاف، أي تحسّن يقارب **70–100 مرة**. السبب الأساسي هو النموذج الأصغر، مع مساهمة تفعيل AVX.
+
+## التثبيت
+
+1. نزّل `hex.exe` و`hex-console.exe` من صفحة الإصدارات.
+2. ضعهما في مجلد واحد، وأعد تسمية `hex-console.exe` إلى `hex.com`.
+3. شغّل `hex.exe app`.
+
+أو استخدم مثبّت Inno Setup إن كان مرفوعاً (`HexSetup-arabic-sandybridge.exe`): تثبيت للمستخدم الحالي بلا صلاحيات مسؤول في `%APPDATA%\hex\versions\3.9.1`، مع اختصار في قائمة ابدأ وإضافة `hex` إلى PATH.
+
+أول تشغيل ينزّل نموذج الكلام (نحو 850 ميغابايت). الإعدادات والسجل والنماذج تبقى في `%APPDATA%\hex` و`%LOCALAPPDATA%\hex`.
+
+## التحقق من البصمات
+
+```
+9DC7CBA01391BE7482C65C9E3E72D6F5F2B66253337C4C6A5BC64D128D0A4C88  hex.exe
+9C62DDF6310686FEA2705F442C8F7491EFAB7291BAE9818C0AC4DD80BCBAA99A  hex-console.exe
+```
+
+تحقق في PowerShell:
+
+```powershell
+Get-FileHash .\hex.exe -Algorithm SHA256
+Get-FileHash .\hex-console.exe -Algorithm SHA256
+```
+
+## البناء من المصدر
+
+```powershell
+# المتطلبات: Visual Studio Build Tools (C++)، Rust MSVC، CMake
+$env:HEX_X86_BASELINE = "sandybridge"
+$env:TRANSCRIBE_CMAKE_ARGS = "-DGGML_NATIVE=OFF -DGGML_SSE42=ON -DGGML_AVX=ON -DGGML_F16C=OFF -DGGML_AVX2=OFF -DGGML_BMI2=OFF -DGGML_FMA=OFF -DGGML_VULKAN=OFF"
+cargo build --release --locked
+cargo build --release --locked -p hex-console
+```
+
+## ملاحظات معروفة
+
+- الملفات غير موقّعة رقميًا؛ قد يظهر تحذير SmartScreen.
+- لا يمكن استخدام GPU للتفريغ على هذا العتاد.
+- التحديث التلقائي متوقف عمداً.
+- أسماء اللغات في القوائم تظهر بالإنجليزية.
+- تحذيرات الميكروفون المتكررة مصدرها الجهاز/التعريف، وقد تفقد أجزاء من الصوت.
+
+## الترخيص
+
+MIT. راجع [LICENSE](LICENSE) و[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). لا يوجد أي ضمان.
+
+---
+
+# Hex v3.9.1 — Sandy Bridge build with full Arabic localization
+
+An unofficial build of [Hex](https://github.com/anomalyco/hex) **v3.9.1** from the official source, tuned for an **Intel Core i7-2670QM (Sandy Bridge)** CPU that supports **AVX only** (no AVX2, F16C or FMA), with **Vulkan disabled** and a **complete Arabic (RTL) interface**.
+
+> **Unofficial build.** Not affiliated with or supported by Anomaly Innovations. Hex is MIT-licensed; the upstream copyright stays with its authors.
+
+## Download
+
+Everything is on this repository's Releases page:
+
+**https://github.com/khalid7rbsa/hex-sandybridge-ar/releases**
+
+Current release: `v3.9.1-sandybridge-avx-ar`
+
+| File | Description |
+|---|---|
+| `hex.exe` | The app (GUI) |
+| `hex-console.exe` | The console entry point, installed as `hex.com` |
+| `sha_hex.txt` | SHA-256 of `hex.exe` |
+| `sha_con.txt` | SHA-256 of `hex-console.exe` |
+
+## Target hardware
+
+| | |
+|---|---|
+| CPU | Intel Core i7-2670QM — Sandy Bridge, 4 cores / 8 threads, 2.2 GHz |
+| ISA | SSE4.2 + AVX only — **no** AVX2 / F16C / FMA / BMI2 |
+| Graphics | Intel HD Graphics 3000 and NVIDIA GeForce GT 630M |
+| Vulkan | Unavailable (the GT 630M offers Vulkan 1.0; Hex needs 1.2) |
+| OS | Windows 10/11 x64 |
+
+## What changed
+
+### 1. CPU compatibility: AVX only
+
+A new `sandybridge` build baseline:
+
+```
+HEX_X86_BASELINE=sandybridge
+TRANSCRIBE_CMAKE_ARGS=-DGGML_NATIVE=OFF -DGGML_SSE42=ON -DGGML_AVX=ON
+  -DGGML_F16C=OFF -DGGML_AVX2=OFF -DGGML_BMI2=OFF -DGGML_FMA=OFF -DGGML_VULKAN=OFF
+```
+
+- `build.rs`: accepts the `sandybridge` baseline and checks every flag.
+- `src/transcription/cpu_floor.rs`: the startup floor asks for SSE4.2 + AVX instead of SSE4.2 + AVX + F16C.
+
+The resulting `CMakeCache.txt` confirms:
+
+```
+GGML_AVX=ON   GGML_AVX2=OFF   GGML_F16C=OFF   GGML_FMA=OFF
+GGML_BMI2=OFF GGML_SSE42=ON   GGML_NATIVE=OFF GGML_VULKAN=OFF
+```
+
+### 2. Vulkan skipped
+
+- The `vulkan` feature was removed from the Windows x64 `transcribe-cpp` dependency.
+- `-DGGML_VULKAN=OFF` was added.
+- `hex.exe` does **not** import `vulkan-1.dll` (verified against its import table), so no Vulkan SDK or modern GPU driver is needed. Speech runs on the CPU.
+
+### 3. Self-updater off
+
+A build with an old baseline is treated as a `SourceBuild`, so it never checks for, downloads, or installs updates and never replaces itself with an official binary that would not start here.
+
+### 4. Full Arabic localization
+
+- **2207 Arabic strings** covering settings, modes, history, meetings, shortcuts, Annotate, screenshots, onboarding, voice commands and messages.
+- Files: `src/desktop/i18n/arabic.rs` and `src/desktop/i18n/arabic_more.rs`.
+- Full RTL support; consistent terminology (dictation, shortcut, settings, vocabulary, meetings, annotation).
+- Product names (Hex, OpenCode, Qwen3-ASR, Whisper, Cohere) and language names stay in Latin script.
+
+## Performance
+
+Real numbers from `process.log` on the same machine:
+
+| Measurement | Whisper large-v3-turbo | Qwen3-ASR 0.6B |
+|---|---|---|
+| First model load | 243,636 ms | 2,024–4,845 ms |
+| Transcribe 2–3 s of audio | 203,000–360,000 ms | 2,264–3,440 ms |
+
+Transcription now costs about **1.0–1.5× the audio duration** instead of tens of times, roughly a **70–100× improvement**. The smaller model is the main reason, with AVX helping too.
+
+## Install
+
+1. Download `hex.exe` and `hex-console.exe` from Releases.
+2. Put them in one folder and rename `hex-console.exe` to `hex.com`.
+3. Run `hex.exe app`.
+
+Or use the Inno Setup installer if it is published (`HexSetup-arabic-sandybridge.exe`): a per-user install with no admin rights in `%APPDATA%\hex\versions\3.9.1`, a Start Menu shortcut and `hex` on PATH.
+
+The first run downloads the speech model (~850 MB). Settings, history and models live in `%APPDATA%\hex` and `%LOCALAPPDATA%\hex`.
+
+## Verify checksums
+
+```
+9DC7CBA01391BE7482C65C9E3E72D6F5F2B66253337C4C6A5BC64D128D0A4C88  hex.exe
+9C62DDF6310686FEA2705F442C8F7491EFAB7291BAE9818C0AC4DD80BCBAA99A  hex-console.exe
+```
+
+In PowerShell:
+
+```powershell
+Get-FileHash .\hex.exe -Algorithm SHA256
+Get-FileHash .\hex-console.exe -Algorithm SHA256
+```
+
+## Build from source
+
+```powershell
+# Requires Visual Studio Build Tools (C++), Rust MSVC and CMake.
+$env:HEX_X86_BASELINE = "sandybridge"
+$env:TRANSCRIBE_CMAKE_ARGS = "-DGGML_NATIVE=OFF -DGGML_SSE42=ON -DGGML_AVX=ON -DGGML_F16C=OFF -DGGML_AVX2=OFF -DGGML_BMI2=OFF -DGGML_FMA=OFF -DGGML_VULKAN=OFF"
+cargo build --release --locked
+cargo build --release --locked -p hex-console
+```
+
+## Known notes
+
+- The binaries are unsigned; SmartScreen may warn.
+- The GPU cannot be used for transcription on this hardware.
+- The self-updater is intentionally off.
+- Language names in menus stay in English.
+- Repeated microphone warnings come from the device/driver and can drop parts of the audio.
+
+## License
+
+MIT. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). No warranty.
