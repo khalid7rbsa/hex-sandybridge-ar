@@ -34,7 +34,7 @@ Get-FileHash .\hex-console.exe -Algorithm SHA256
 
 ## اختيار نموذج التعرف الصوتي
 
-> **ملاحظة مهمة:** على الأجهزة ذات العتاد القديم، يعتمد اختيار النموذج العربي المناسب للتعرف الصوتي على النماذج العربية الخفيفة أو الملائمة التي ناقشناها سابقاً، مثل Qwen3-ASR 0.6B أو Cohere Transcribe 2 Nano، مع تجنّب النماذج الكبيرة مثل Whisper large-v3-turbo لأنها شديدة البطء على المعالج. راجع قسم النماذج في الإعدادات داخل التطبيق (Settings ← Speech engine)، والتوثيق المحلي في المستودع (`docs/` و`src/transcription/models.rs`) لمقارنة الأحجام واللغات المدعومة.
+> **ملاحظة مهمة:** على الأجهزة ذات العتاد القديم، يعتمد اختيار النموذج العربي المناسب للتعرف الصوتي على النماذج العربية الخفيفة أو الملائمة التي ناقشناها سابقاً. **النموذج المختار لهذا الجهاز هو Qwen3-ASR 0.6B** (والبديل الأخف: Cohere Transcribe 2 Nano)، مع تجنّب النماذج الكبيرة مثل Whisper large-v3-turbo لأنها شديدة البطء على المعالج. راجع قسم النماذج في الإعدادات داخل التطبيق (Settings ← Speech engine)، والتوثيق المحلي في المستودع (`docs/` و`src/transcription/models.rs`) لمقارنة الأحجام واللغات المدعومة.
 
 ## صور الواجهة
 
@@ -54,7 +54,7 @@ What we did: restricted the build to AVX (Sandy Bridge) while disabling AVX2, F1
 
 ## Choosing a speech model
 
-> **Important:** on legacy-hardware systems, pick the Arabic speech-recognition model from the lightweight or suitable Arabic models discussed earlier, such as Qwen3-ASR 0.6B or Cohere Transcribe 2 Nano, and avoid large models such as Whisper large-v3-turbo, which is very slow on the CPU. See the app's model settings (Settings → Speech engine) and the local documentation in the repository (`docs/` and `src/transcription/models.rs`) to compare sizes and supported languages.
+> **Important:** on legacy-hardware systems, pick the Arabic speech-recognition model from the lightweight or suitable Arabic models discussed earlier. **The model chosen for this machine is Qwen3-ASR 0.6B** (a lighter alternative is Cohere Transcribe 2 Nano); avoid large models such as Whisper large-v3-turbo, which is very slow on the CPU. See the app's model settings (Settings → Speech engine) and the local documentation in the repository (`docs/` and `src/transcription/models.rs`) to compare sizes and supported languages.
 
 Screenshots: [settings](screenshots/01-settings.png) · [speech models](screenshots/02-models.png)
 
