@@ -12,9 +12,6 @@
 
 > ⚠️ **الملفات غير موقّعة رقمياً (Unsigned).** قد يعرض Windows SmartScreen تحذيراً. اختر **More info** ثم **Run anyway**، وتحقّق من بصمة SHA-256 أعلاه قبل التشغيل.
 
-```powershell
-Get-FileHash .\hex-setup-3.9.2-windows-x64.exe -Algorithm SHA256
-```
 
 ## المواصفات
 
