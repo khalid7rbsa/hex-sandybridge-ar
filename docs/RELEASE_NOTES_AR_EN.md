@@ -6,7 +6,6 @@
 - **التحميل:** [v3.9.1-sandybridge-avx-ar](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar)
 - **التوافق:** AVX فقط (Sandy Bridge)، بدون AVX2 أو F16C أو FMA أو BMI2 أو Vulkan
 - **الواجهة:** عربية كاملة (RTL)، هوية Khalid7rbsa
-- **التثبيت:** `%APPDATA%\hex\hex.exe` للمستخدم الحالي، مع إزالة التخطيط القديم (`versions`، `bin`، `updates`، `hex-console.exe`) والإبقاء على الإعدادات والنماذج
 - **التحديث التلقائي:** معطّل
 
 > ⚠️ **الملفات غير موقّعة رقمياً (Unsigned).** قد يعرض Windows SmartScreen تحذيراً؛ اختر **More info** ثم **Run anyway**، وتحقّق من بصمة SHA-256 أعلاه.

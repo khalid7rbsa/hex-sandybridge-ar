@@ -23,7 +23,6 @@ Get-FileHash .\hex-setup-3.9.2-windows-x64.exe -Algorithm SHA256
 - **الواجهة:** عربية كاملة (RTL).
 - **الهوية:** Khalid7rbsa.
 - **التثبيت:** يثبّت `%APPDATA%\hex\hex.exe` (تثبيت للمستخدم الحالي بلا صلاحيات مسؤول).
-- **الترقية:** يزيل التخطيط القديم (`versions`، `bin`، `updates`، `hex-console.exe`) والاختصار القديم.
 - **البيانات:** يبقي الإعدادات والسجل والنماذج في مكانها.
 - **التحديث التلقائي:** معطّل.
 
@@ -35,7 +34,6 @@ Get-FileHash .\hex-setup-3.9.2-windows-x64.exe -Algorithm SHA256
 - إزالة متطلبات Vulkan؛ التفريغ الصوتي على المعالج.
 - تعريب كامل للواجهة (2207 سلسلة نصية مع دعم RTL).
 - تعطيل التحديث التلقائي.
-- مثبّت جديد يثبّت `hex.exe` فقط ويزيل التخطيط القديم دون المساس ببيانات المستخدم.
 
 ## النموذج
 
@@ -59,7 +57,6 @@ An unofficial Windows x64 build of Hex for legacy-hardware systems: AVX only, wi
 
 > ⚠️ **Unsigned.** Windows SmartScreen may warn; choose **More info** then **Run anyway**, and verify the SHA-256 above.
 
-**Specs:** x64 (Sandy Bridge / AVX), full Arabic UI, Khalid7rbsa identity, installs `%APPDATA%\hex\hex.exe` per user, removes the old layout (`versions`, `bin`, `updates`, `hex-console.exe`) and keeps settings and models. Self-updater off.
 
 **Installed file checksum (not the installer's):** `hex.exe`, 126,983,680 bytes, `0B3DA003DE2772AF675A20F07F99A59BB65C297D7BA9307979A434BB2FE58228`.
 
