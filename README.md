@@ -24,10 +24,7 @@ Originally, **Hex** is a voice dictation / speech-to-text utility built to turn 
 
 | الملف | التحميل | SHA-256 |
 | :--- | :---: | :--- |
-| `hex.exe` | [تحميل مباشر](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex.exe) | `9DC7CBA01391BE7482C65C9E3E72D6F5F2B66253337C4C6A5BC64D128D0A4C88` |
-| `hex-console.exe` | [تحميل مباشر](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex-console.exe) | `9C62DDF6310686FEA2705F442C8F7491EFAB7291BAE9818C0AC4DD80BCBAA99A` |
-| `sha_hex.txt` | [تحميل مباشر](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/sha_hex.txt) | مرفقات الإصدار |
-| `sha_con.txt` | [تحميل مباشر](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/sha_con.txt) | مرفقات الإصدار |
+| `hex.exe` | [تحميل مباشر](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex.exe) | `0B3DA003DE2772AF675A20F07F99A59BB65C297D7BA9307979A434BB2FE58228` |
 
 ## لقطات الشاشة
 
@@ -62,10 +59,7 @@ Release: [`v3.9.1-sandybridge-avx-ar`](https://github.com/khalid7rbsa/hex-sandyb
 
 | File | Download | SHA-256 |
 | :--- | :---: | :--- |
-| `hex.exe` | [Download](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex.exe) | `9DC7CBA01391BE7482C65C9E3E72D6F5F2B66253337C4C6A5BC64D128D0A4C88` |
-| `hex-console.exe` | [Download](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex-console.exe) | `9C62DDF6310686FEA2705F442C8F7491EFAB7291BAE9818C0AC4DD80BCBAA99A` |
-| `sha_hex.txt` | [Download](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/sha_hex.txt) | Release asset |
-| `sha_con.txt` | [Download](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/sha_con.txt) | Release asset |
+| `hex.exe` | [Download](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex.exe) | `0B3DA003DE2772AF675A20F07F99A59BB65C297D7BA9307979A434BB2FE58228` |
 
 ## Screenshots
 
