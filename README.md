@@ -1,10 +1,10 @@
-# Hex v3.9.1 — نسخة عربية (AVX) للأجهزة ذات العتاد القديم
+# Hex v3.9.2 — نسخة عربية (AVX) للأجهزة ذات العتاد القديم
 
 نسخة من Hex مبنية من المصدر للأجهزة ذات العتاد القديم: AVX فقط، بدون AVX2 أو F16C أو FMA أو BMI2 أو Vulkan، مع تعريب كامل للواجهة و. الملفات غير موقّعة رقمياً (Unsigned).
 
 ## التحميل
 
-[صفحة الإصدار v3.9.1-sandybridge-avx-ar](https://github.com//hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar)
+[صفحة الإصدار v3.9.2](https://github.com//hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar)
 
 | الملف | التحميل المباشر | الحجم | SHA-256 |
 | :--- | :---: | :---: | :--- |
@@ -46,7 +46,7 @@
 
 An unofficial Windows x64 build of Hex for legacy-hardware systems: AVX only, with no AVX2, F16C, FMA, BMI2 or Vulkan, a complete Arabic (RTL) interface. The binaries are unsigned.
 
-**Download:** [Release v3.9.1-sandybridge-avx-ar](https://github.com//hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar)
+**Download:** [Release v3.9.2](https://github.com//hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar)
 
 | File | Download | Size | SHA-256 |
 | :--- | :---: | :---: | :--- |

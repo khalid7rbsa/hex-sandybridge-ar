@@ -1,9 +1,9 @@
-# Hex v3.9.1 — نسخة عربية (AVX) للأجهزة ذات العتاد القديم
+# Hex v3.9.2 — نسخة عربية (AVX) للأجهزة ذات العتاد القديم
 
 - **المثبّت:** `hex-setup-3.9.2-windows-x64.exe` (Windows x64، ضغط lzma2/max)
 - **الحجم:** 33,628,838 بايت
 - **SHA-256:** `16A0701B35FA3FB4B7D8AD7D8F879C379CD317F8B71A8F66274BCD4AAD21167D`
-- **التحميل:** [v3.9.1-sandybridge-avx-ar](https://github.com//hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar)
+- **التحميل:** [v3.9.2](https://github.com//hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar)
 - **التوافق:** AVX فقط (Sandy Bridge)، بدون AVX2 أو F16C أو FMA أو BMI2 أو Vulkan
 - **الواجهة:** عربية كاملة (RTL)، هوية 
 - **التحديث التلقائي:** معطّل
@@ -14,12 +14,12 @@
 
 ---
 
-# Hex v3.9.1 - Arabic (AVX) build for legacy-hardware systems
+# Hex v3.9.2 - Arabic (AVX) build for legacy-hardware systems
 
 - **Installer:** `hex-setup-3.9.2-windows-x64.exe` (Windows x64, lzma2/max)
 - **Size:** 33,628,838 bytes
 - **SHA-256:** `16A0701B35FA3FB4B7D8AD7D8F879C379CD317F8B71A8F66274BCD4AAD21167D`
-- **Download:** [v3.9.1-sandybridge-avx-ar](https://github.com//hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar)
+- **Download:** [v3.9.2](https://github.com//hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar)
 - **Compatibility:** AVX only (Sandy Bridge), with no AVX2, F16C, FMA, BMI2 or Vulkan
 - **Interface:** complete Arabic (RTL)
 - **Install:** `%APPDATA%\hex\hex.exe` for the current user, removing the old layout (`versions`, `bin`, `updates`, `hex-console.exe`) while keeping settings and models
