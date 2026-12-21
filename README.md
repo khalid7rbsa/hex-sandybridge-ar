@@ -1,14 +1,14 @@
-# Hex 3.9.2 — نسخة عربية (AVX) للأجهزة ذات العتاد القديم
+# Hex v3.9.1 — نسخة عربية (AVX) للأجهزة ذات العتاد القديم
 
 نسخة من Hex مبنية من المصدر للأجهزة ذات العتاد القديم: AVX فقط، بدون AVX2 أو F16C أو FMA أو BMI2 أو Vulkan، مع تعريب كامل للواجهة وهوية Khalid7rbsa. الملفات غير موقّعة رقمياً (Unsigned).
 
 ## التحميل
 
-[صفحة الإصدار v3.9.2-sandybridge-avx-ar](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/tag/v3.9.2-sandybridge-avx-ar)
+[صفحة الإصدار v3.9.1-sandybridge-avx-ar](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar)
 
 | الملف | التحميل المباشر | الحجم | SHA-256 |
 | :--- | :---: | :---: | :--- |
-| `hex-setup-3.9.2-windows-x64.exe` | [تحميل](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.2-sandybridge-avx-ar/hex-setup-3.9.2-windows-x64.exe) | 33,628,838 بايت | `16A0701B35FA3FB4B7D8AD7D8F879C379CD317F8B71A8F66274BCD4AAD21167D` |
+| `hex-setup-3.9.2-windows-x64.exe` | [تحميل](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex-setup-3.9.2-windows-x64.exe) | 33,628,838 بايت | `16A0701B35FA3FB4B7D8AD7D8F879C379CD317F8B71A8F66274BCD4AAD21167D` |
 
 > ⚠️ **الملفات غير موقّعة رقمياً (Unsigned).** قد يعرض Windows SmartScreen تحذيراً. اختر **More info** ثم **Run anyway**، وتحقّق من بصمة SHA-256 أعلاه قبل التشغيل.
 
@@ -51,11 +51,11 @@ Get-FileHash .\hex-setup-3.9.2-windows-x64.exe -Algorithm SHA256
 
 An unofficial Windows x64 build of Hex for legacy-hardware systems: AVX only, with no AVX2, F16C, FMA, BMI2 or Vulkan, a complete Arabic (RTL) interface, and Khalid7rbsa branding. The binaries are unsigned.
 
-**Download:** [Release v3.9.2-sandybridge-avx-ar](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/tag/v3.9.2-sandybridge-avx-ar)
+**Download:** [Release v3.9.1-sandybridge-avx-ar](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar)
 
 | File | Download | Size | SHA-256 |
 | :--- | :---: | :---: | :--- |
-| `hex-setup-3.9.2-windows-x64.exe` | [Download](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.2-sandybridge-avx-ar/hex-setup-3.9.2-windows-x64.exe) | 33,628,838 bytes | `16A0701B35FA3FB4B7D8AD7D8F879C379CD317F8B71A8F66274BCD4AAD21167D` |
+| `hex-setup-3.9.2-windows-x64.exe` | [Download](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex-setup-3.9.2-windows-x64.exe) | 33,628,838 bytes | `16A0701B35FA3FB4B7D8AD7D8F879C379CD317F8B71A8F66274BCD4AAD21167D` |
 
 > ⚠️ **Unsigned.** Windows SmartScreen may warn; choose **More info** then **Run anyway**, and verify the SHA-256 above.
 
