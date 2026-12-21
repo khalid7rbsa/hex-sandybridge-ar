@@ -1,78 +1,68 @@
-<div dir="rtl">
+# Hex 3.9.2 — نسخة عربية (AVX) للأجهزة ذات العتاد القديم
 
-# Hex v3.9.1 — نسخة عربية للأجهزة ذات العتاد القديم
+نسخة من Hex مبنية من المصدر للأجهزة ذات العتاد القديم: AVX فقط، بدون AVX2 أو F16C أو FMA أو BMI2 أو Vulkan، مع تعريب كامل للواجهة وهوية Khalid7rbsa. الملفات غير موقّعة رقمياً (Unsigned).
 
-## ما هو Hex وما غرضه الحقيقي
+## التحميل
 
-**Hex** هو في أصله أداة إملاء صوتي (Dictation / Speech-to-Text) تهدف إلى تحويل الكلام إلى نص بسرعة ليستخدم مباشرة في سياق العمل اليومي بدل تعطيل المستخدم بنوافذ تفريغ منفصلة أو نسخ ولصق متكرر. يركز الغرض الحقيقي للأداة على اختصار زمن الإدخال النصي ودعم مسارات متعددة للتفريغ الصوتي والنماذج بينما يقدم هذا المستودع بناءً مخصّصًا (**Hex v3.9.1 — AVX فقط**) لنظام Windows x64 بواجهة عربية لتشغيله على المعالجات الأقدم التي تفتقر إلى AVX2 وFMA وF16C وBMI2 (ودون دعم Vulkan 1.2 على GPU).
+[صفحة الإصدار v3.9.2-sandybridge-avx-ar](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/tag/v3.9.2-sandybridge-avx-ar)
 
-## What Hex Is and Its Core Purpose
+| الملف | التحميل المباشر | الحجم | SHA-256 |
+| :--- | :---: | :---: | :--- |
+| `hex-setup-3.9.2-windows-x64.exe` | [تحميل](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.2-sandybridge-avx-ar/hex-setup-3.9.2-windows-x64.exe) | 33,628,838 بايت | `16A0701B35FA3FB4B7D8AD7D8F879C379CD317F8B71A8F66274BCD4AAD21167D` |
 
-Originally, **Hex** is a voice dictation / speech-to-text utility built to turn spoken words into usable text in the flow of work, avoiding the friction of separate transcription apps or manual copy-paste loops. Its core purpose is fast text entry backed by modular transcription/model pipelines (`src/transcription/models.rs`), while this repository delivers a custom **Hex v3.9.1 (AVX-only)** Windows x64 build with an Arabic UI for legacy CPUs lacking AVX2, FMA, F16C, or BMI2 (and without GPU Vulkan 1.2).
+> ⚠️ **الملفات غير موقّعة رقمياً (Unsigned).** قد يعرض Windows SmartScreen تحذيراً. اختر **More info** ثم **Run anyway**، وتحقّق من بصمة SHA-256 أعلاه قبل التشغيل.
 
+```powershell
+Get-FileHash .\hex-setup-3.9.2-windows-x64.exe -Algorithm SHA256
+```
 
-بناء غير رسمي لنظام Windows x64 من Hex v3.9.1 موجّه للأجهزة ذات العتاد القديم (دعم AVX فقط؛ بدون AVX2 وF16C وFMA وBMI2 ودون دعم Vulkan 1.2 على GPU)، باللغة العربية فقط كلغة واجهة مع ملخص إنجليزي توضيحي.
+## المواصفات
 
-[صفحة الإصدار](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar) · [English](#english)
+- **الاسم:** `hex-setup-3.9.2-windows-x64.exe` (ضغط `lzma2/max`).
+- **المعمارية:** x64 — أساس Sandy Bridge / AVX.
+- **الواجهة:** عربية كاملة (RTL).
+- **الهوية:** Khalid7rbsa.
+- **التثبيت:** يثبّت `%APPDATA%\hex\hex.exe` (تثبيت للمستخدم الحالي بلا صلاحيات مسؤول).
+- **الترقية:** يزيل التخطيط القديم (`versions`، `bin`، `updates`، `hex-console.exe`) والاختصار القديم.
+- **البيانات:** يبقي الإعدادات والسجل والنماذج في مكانها.
+- **التحديث التلقائي:** معطّل.
 
-> **تنبيه:** الملفات التنفيذية غير موقّعة رقمياً، وقد يظهر تحذير Windows SmartScreen.
-> **ملاحظة النماذج:** Qwen3-ASR 0.6B (أو بديل أخف: Cohere Transcribe 2 Nano) — راجع `src/transcription/models.rs` و`docs/`.
+**بصمة الملف الداخلي بعد التثبيت (ليست بصمة المثبّت):** `hex.exe` بحجم 126,983,680 بايت وبصمة `0B3DA003DE2772AF675A20F07F99A59BB65C297D7BA9307979A434BB2FE58228`.
 
-## التحميل وبصمات SHA-256
+## ما تم إنجازه
 
-الإصدار: [`v3.9.1-sandybridge-avx-ar`](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar)
+- بناء يعمل على معالجات AVX فقط مع تعطيل AVX2 وF16C وFMA وBMI2.
+- إزالة متطلبات Vulkan؛ التفريغ الصوتي على المعالج.
+- تعريب كامل للواجهة (2207 سلسلة نصية مع دعم RTL).
+- تعطيل التحديث التلقائي.
+- مثبّت جديد يثبّت `hex.exe` فقط ويزيل التخطيط القديم دون المساس ببيانات المستخدم.
 
-| الملف | التحميل | SHA-256 |
-| :--- | :---: | :--- |
-| `hex.exe` | [تحميل مباشر](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex.exe) | `0B3DA003DE2772AF675A20F07F99A59BB65C297D7BA9307979A434BB2FE58228` |
+## النموذج
+
+النموذج المختار لهذا الجهاز: **Qwen3-ASR 0.6B** (بديل أخف: Cohere Transcribe 2 Nano). راجع قسم النماذج في الإعدادات (`Settings ← Speech engine`) والتوثيق المحلي في `docs/` و`src/transcription/models.rs`.
 
 ## لقطات الشاشة
 
-### الإعدادات
+![إعدادات Hex بالعربية](screenshots/01-settings.png)
 
-[![الإعدادات](https://raw.githubusercontent.com/khalid7rbsa/hex-sandybridge-ar/master/screenshots/01-settings.png)](https://github.com/khalid7rbsa/hex-sandybridge-ar/blob/master/screenshots/01-settings.png)
+![منتقي نماذج الكلام بالعربية](screenshots/02-models.png)
 
-[فتح الصورة بالحجم الكامل](https://github.com/khalid7rbsa/hex-sandybridge-ar/blob/master/screenshots/01-settings.png)
+## English summary
 
-### النماذج
+An unofficial Windows x64 build of Hex for legacy-hardware systems: AVX only, with no AVX2, F16C, FMA, BMI2 or Vulkan, a complete Arabic (RTL) interface, and Khalid7rbsa branding. The binaries are unsigned.
 
-[![النماذج](https://raw.githubusercontent.com/khalid7rbsa/hex-sandybridge-ar/master/screenshots/02-models.png)](https://github.com/khalid7rbsa/hex-sandybridge-ar/blob/master/screenshots/02-models.png)
+**Download:** [Release v3.9.2-sandybridge-avx-ar](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/tag/v3.9.2-sandybridge-avx-ar)
 
-[فتح الصورة بالحجم الكامل](https://github.com/khalid7rbsa/hex-sandybridge-ar/blob/master/screenshots/02-models.png)
+| File | Download | Size | SHA-256 |
+| :--- | :---: | :---: | :--- |
+| `hex-setup-3.9.2-windows-x64.exe` | [Download](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.2-sandybridge-avx-ar/hex-setup-3.9.2-windows-x64.exe) | 33,628,838 bytes | `16A0701B35FA3FB4B7D8AD7D8F879C379CD317F8B71A8F66274BCD4AAD21167D` |
 
-</div>
+> ⚠️ **Unsigned.** Windows SmartScreen may warn; choose **More info** then **Run anyway**, and verify the SHA-256 above.
 
----
+**Specs:** x64 (Sandy Bridge / AVX), full Arabic UI, Khalid7rbsa identity, installs `%APPDATA%\hex\hex.exe` per user, removes the old layout (`versions`, `bin`, `updates`, `hex-console.exe`) and keeps settings and models. Self-updater off.
 
-<div id="english" dir="ltr">
+**Installed file checksum (not the installer's):** `hex.exe`, 126,983,680 bytes, `0B3DA003DE2772AF675A20F07F99A59BB65C297D7BA9307979A434BB2FE58228`.
 
-# Hex v3.9.1 - Legacy-Hardware Build (Arabic UI)
+**Screenshots:** [settings](screenshots/01-settings.png) · [speech models](screenshots/02-models.png)
 
-Unofficial Windows x64 build of Hex v3.9.1 targeting legacy-hardware systems (AVX only; no AVX2, F16C, FMA, or BMI2 (and without GPU Vulkan 1.2)) with Arabic UI localization (English summary provided for reference).
-
-> **Warning:** Unsigned binaries (Windows SmartScreen may warn).
-> **Model note:** Qwen3-ASR 0.6B (or lighter alternative: Cohere Transcribe 2 Nano) - see `src/transcription/models.rs` and `docs/`.
-
-## Downloads & Checksums
-
-Release: [`v3.9.1-sandybridge-avx-ar`](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar)
-
-| File | Download | SHA-256 |
-| :--- | :---: | :--- |
-| `hex.exe` | [Download](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex.exe) | `0B3DA003DE2772AF675A20F07F99A59BB65C297D7BA9307979A434BB2FE58228` |
-
-## Screenshots
-
-### Settings
-
-[![Settings](https://raw.githubusercontent.com/khalid7rbsa/hex-sandybridge-ar/master/screenshots/01-settings.png)](https://github.com/khalid7rbsa/hex-sandybridge-ar/blob/master/screenshots/01-settings.png)
-
-[Open full image](https://github.com/khalid7rbsa/hex-sandybridge-ar/blob/master/screenshots/01-settings.png)
-
-### Models
-
-[![Models](https://raw.githubusercontent.com/khalid7rbsa/hex-sandybridge-ar/master/screenshots/02-models.png)](https://github.com/khalid7rbsa/hex-sandybridge-ar/blob/master/screenshots/02-models.png)
-
-[Open full image](https://github.com/khalid7rbsa/hex-sandybridge-ar/blob/master/screenshots/02-models.png)
-
-</div>
+MIT licensed. Not affiliated with Anomaly Innovations.

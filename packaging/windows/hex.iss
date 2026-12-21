@@ -1,32 +1,19 @@
-; Per-user Windows installer for Hex. It installs exactly the managed layout
-; that .github/release/install-windows.ps1 creates and src/windows_updater.rs updates:
+; Per-user Windows installer for Hex (Arabic AVX build by Khalid7rbsa).
 ;
-;   %APPDATA%\hex\versions\<version>\hex.exe
-;   %APPDATA%\hex\versions\<version>\hex.com  (the console entry point)
-;   %APPDATA%\hex\bin\hex.com  (on the user's PATH)
-;   %APPDATA%\hex\current-version
-;   %APPDATA%\hex\install.json  (the direct-install receipt)
-;   %APPDATA%\hex\THIRD_PARTY_NOTICES.md  (third-party model and component notices)
-;   Start Menu\Programs\Hex.lnk  (description "Hex managed install")
+; It installs one file, %APPDATA%\hex\hex.exe, plus a Start Menu shortcut and an
+; uninstall entry. It does not create the managed versions\ layout, so this Hex
+; does not self-update; the self-updater is disabled in this build anyway.
+; Settings, logs, history and speech models are left alone on install and
+; uninstall.
 ;
-; so the app keeps updating itself from the release service afterwards. The
-; uninstaller lives outside versions\ because the updater prunes old version
-; directories. Settings, logs, history, and models stay on uninstall, as with
-; install-windows.ps1 -Uninstall.
-;
-; Compile with scripts/build-windows-installer.ps1, which passes:
-;   /DAppVersion=2.3.0 /DArch=x64|arm64 /DExecutable=<hex.exe> /DConsole=<hex.com>
-;   /DOutputDir=<dir> [/DSignedEngineDir=<dir of the signed uninst-*.e32>]
-; Console is left out only to wrap a release published before hex.com.
+; Compile with ISCC directly:
+;   ISCC.exe /DAppVersion=3.9.2 /DArch=x64 /DOutputDir=dist packaging\windows\hex.iss
 
 #ifndef AppVersion
   #error Pass /DAppVersion=<version>
 #endif
 #ifndef Arch
   #error Pass /DArch=x64 or /DArch=arm64
-#endif
-#ifndef Executable
-  #error Pass /DExecutable=<path to hex.exe>
 #endif
 #ifndef OutputDir
   #define OutputDir "."
@@ -44,11 +31,11 @@
 ; Keep this AppId forever: it names the Apps & Features entry that
 ; src/windows_updater.rs keeps current after self-updates.
 AppId={{6ED48C92-5177-41F4-B8D6-37B7B02CFDF4}
-AppName=Hex
+AppName=Hex (Arabic AVX - Khalid7rbsa)
 AppVersion={#AppVersion}
 AppVerName=Hex {#AppVersion}
-AppPublisher=Anomaly Innovations, Inc.
-AppPublisherURL=https://anoma.ly/
+AppPublisher=Khalid7rbsa
+AppPublisherURL=https://github.com/khalid7rbsa/hex-sandybridge-ar
 AppSupportURL=https://github.com/khalid7rbsa/hex-sandybridge-ar/issues
 AppUpdatesURL=https://github.com/khalid7rbsa/hex-sandybridge-ar/releases
 PrivilegesRequired=lowest
@@ -61,8 +48,8 @@ DisableProgramGroupPage=yes
 DisableReadyPage=yes
 DisableWelcomePage=yes
 UninstallFilesDir={app}\uninstall
-UninstallDisplayName=Hex
-UninstallDisplayIcon={app}\uninstall\hex.ico
+UninstallDisplayName=Hex (Arabic AVX - Khalid7rbsa)
+UninstallDisplayIcon={app}\hex.exe
 SetupIconFile=..\..\resources\windows\hex.ico
 WizardStyle=modern
 Compression=lzma2/max
@@ -88,19 +75,23 @@ SignedUninstallerDir="{#SignedEngineDir}"
 #endif
 
 [Files]
-Source: "{#Executable}"; DestDir: "{app}\versions\{#AppVersion}"; DestName: "hex.exe"; Flags: ignoreversion
-#ifdef Console
-Source: "{#Console}"; DestDir: "{app}\versions\{#AppVersion}"; DestName: "hex.com"; Flags: ignoreversion
-Source: "{#Console}"; DestDir: "{app}\bin"; DestName: "hex.com"; Flags: ignoreversion
-#endif
-Source: "..\..\THIRD_PARTY_NOTICES.md"; DestDir: "{app}"; Flags: ignoreversion
-Source: "..\..\resources\windows\hex.ico"; DestDir: "{app}\uninstall"; Flags: ignoreversion
+Source: "C:\Users\khali\OneDrive\Desktop\hex.exe"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
-Name: "{userprograms}\Hex"; Filename: "{app}\versions\{#AppVersion}\hex.exe"; Parameters: "app"; WorkingDir: "{%USERPROFILE|{app}}"; Comment: "Hex managed install"
+Name: "{userprograms}\Hex"; Filename: "{app}\hex.exe"; Parameters: "app"; WorkingDir: "{%USERPROFILE|{app}}"; Comment: "Hex (Arabic AVX) by Khalid7rbsa"
 
 [Run]
-Filename: "{app}\versions\{#AppVersion}\hex.exe"; Parameters: "app"; Description: "Open Hex"; Flags: postinstall nowait skipifsilent
+Filename: "{app}\hex.exe"; Parameters: "app"; Description: "Open Hex"; Flags: postinstall nowait skipifsilent
+
+[InstallDelete]
+; The earlier managed layout (versions\ + bin\) and its shortcut are replaced.
+Type: filesandordirs; Name: "{app}\versions"
+Type: filesandordirs; Name: "{app}\updates"
+Type: filesandordirs; Name: "{app}\bin"
+Type: files; Name: "{app}\current-version"
+Type: files; Name: "{app}\current-version.partial"
+Type: files; Name: "{app}\install.json"
+Type: files; Name: "{userprograms}\Hex.lnk"
 
 [UninstallDelete]
 Type: filesandordirs; Name: "{app}\versions"
@@ -121,16 +112,13 @@ end;
 procedure StopManagedHex();
 var
   ResultCode: Integer;
-  Versions, Bin: String;
+  Root: String;
 begin
-  Versions := ExpandConstant('{app}\versions\');
-  StringChangeEx(Versions, '''', '''''', True);
-  Bin := ExpandConstant('{app}\bin\');
-  StringChangeEx(Bin, '''', '''''', True);
+  Root := ExpandConstant('{app}\');
+  StringChangeEx(Root, '''', '''''', True);
   Exec(ExpandConstant('{sys}\WindowsPowerShell\v1.0\powershell.exe'),
     '-NoProfile -NonInteractive -WindowStyle Hidden -Command "Get-Process hex -ErrorAction SilentlyContinue | ' +
-    'Where-Object { $_.Path -and ($_.Path.StartsWith(''' + Versions + ''', [StringComparison]::OrdinalIgnoreCase) -or ' +
-    '$_.Path.StartsWith(''' + Bin + ''', [StringComparison]::OrdinalIgnoreCase)) } | ' +
+    'Where-Object { $_.Path -and $_.Path.StartsWith(''' + Root + ''', [StringComparison]::OrdinalIgnoreCase) } | ' +
     'Stop-Process -Force -ErrorAction SilentlyContinue; Start-Sleep -Milliseconds 500"',
     '', SW_HIDE, ewWaitUntilTerminated, ResultCode);
 end;
@@ -279,43 +267,29 @@ begin
   RegWriteExpandStringValue(HKCU, 'Environment', 'Path', Kept);
 end;
 
-{ Launch at login names a version's hex.exe, as src/windows/login_item.rs
-  writes it. Point an enabled one at this version, as the app's updater does,
-  so signing in doesn't start the version this replaced. A value outside the
-  managed versions folder is the user's and stays; a disabled one stays off. }
+{ Launch at login, as src/windows/login_item.rs writes it. Point an enabled
+  entry that belongs to this install at this folder's hex.exe, so signing in
+  starts the version just installed. A value outside this folder is the user's
+  and stays; a disabled one stays off. }
 procedure FollowLaunchAtLogin();
 var
   Command: String;
 begin
   if RegQueryStringValue(HKCU, 'Software\Microsoft\Windows\CurrentVersion\Run', 'Hex', Command) and
-     (Pos(LowerCase(ExpandConstant('{app}\versions\')), LowerCase(Command)) > 0) then
+     (Pos(LowerCase(ExpandConstant('{app}\')), LowerCase(Command)) > 0) then
     RegWriteStringValue(HKCU, 'Software\Microsoft\Windows\CurrentVersion\Run', 'Hex',
-      '"' + ExpandConstant('{app}\versions\{#AppVersion}\hex.exe') + '" app --hidden');
+      '"' + ExpandConstant('{app}\hex.exe') + '" app --hidden');
 end;
 
-{ Point current-version at this version only once its files are in place,
-  then mark the install as direct so the app updates itself
-  (docs/plans/release-service.md). }
+{ Once hex.exe is in place, flush it, drop the old managed PATH entry, and
+  retarget an enabled launch-at-login entry. }
 procedure CurStepChanged(CurStep: TSetupStep);
-var
-  Root: String;
 begin
   if CurStep = ssPostInstall then
   begin
-    FlushBinary(ExpandConstant('{app}\versions\{#AppVersion}\hex.exe'));
-#ifdef Console
-    FlushBinary(ExpandConstant('{app}\versions\{#AppVersion}\hex.com'));
-    FlushBinary(ExpandConstant('{app}\bin\hex.com'));
-#endif
-    WriteAtomically(ExpandConstant('{app}\current-version'), '{#AppVersion}' + #10);
-    Root := ExpandConstant('{app}');
-    StringChangeEx(Root, '\', '\\', True);
-    WriteUtf8Atomically(ExpandConstant('{app}\install.json'),
-      '{"app":"hex","artifact":"desktop","channel":"stable","method":"direct","root":"' + Root + '"}');
+    FlushBinary(ExpandConstant('{app}\hex.exe'));
+    RemoveBinFromPath();
     FollowLaunchAtLogin();
-#ifdef Console
-    AddBinToPath();
-#endif
   end;
 end;
 
@@ -325,11 +299,10 @@ var
 begin
   if CurUninstallStep = usUninstall then
   begin
-    { Self-updates run from newer version directories this uninstaller did
-      not create, so stop any Hex running from the managed layout. }
+    { A Hex started from this install would hold the instance lock; stop it. }
     StopManagedHex();
     if RegQueryStringValue(HKCU, 'Software\Microsoft\Windows\CurrentVersion\Run', 'Hex', Command) and
-       (Pos(LowerCase(ExpandConstant('{app}\versions\')), LowerCase(Command)) > 0) then
+       (Pos(LowerCase(ExpandConstant('{app}\')), LowerCase(Command)) > 0) then
       RegDeleteValue(HKCU, 'Software\Microsoft\Windows\CurrentVersion\Run', 'Hex');
     RemoveBinFromPath();
   end;
