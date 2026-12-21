@@ -2,7 +2,7 @@
 
 # Hex v3.9.1 — نسخة عربية للأجهزة ذات العتاد القديم
 
-بناء غير رسمي لنظام Windows x64 من Hex v3.9.1 موجّه للأجهزة ذات العتاد القديم (دعم AVX فقط؛ بدون AVX2 أو F16C أو FMA أو BMI2 أو Vulkan)، باللغة العربية فقط كلغة رسمية.
+بناء غير رسمي لنظام Windows x64 من Hex v3.9.1 موجّه للأجهزة ذات العتاد القديم (دعم AVX فقط؛ بدون AVX2 أو F16C أو FMA أو BMI2 أو Vulkan)، باللغة العربية فقط كلغة واجهة مع ملحص إنجليزي توضيحي.
 
 [صفحة الإصدار](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar) · [English](#english)
 
@@ -15,8 +15,8 @@
 
 | الملف | التحميل | SHA-256 |
 | :--- | :---: | :--- |
-| `hex.exe` | [تحميل مباشر](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex.exe) | `9DC7CBA01391BE7482C65C9E3E72D6F5F2B66253337C4C6A5BC64D120D0A4C08` |
-| `hex-console.exe` | [تحميل مباشر](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex-console.exe) | `9C62DDF6318686FEA2705F442C0F7491EFAB7291BAE9818C0AC4DD0BBCBAA99A` |
+| `hex.exe` | [تحميل مباشر](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex.exe) | `9DC7CBA01391BE7482C65C9E3E72D6F5F2B66253337C4C6A5BC64D128D0A4C88` |
+| `hex-console.exe` | [تحميل مباشر](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex-console.exe) | `9C62DDF6310686FEA2705F442C8F7491EFAB7291BAE9818C0AC4DD80BCBAA99A` |
 | `sha_hex.txt` | [تحميل مباشر](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/sha_hex.txt) | مرفقات الإصدار |
 | `sha_con.txt` | [تحميل مباشر](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/sha_con.txt) | مرفقات الإصدار |
 
@@ -40,12 +40,12 @@
 
 <div id="english" dir="ltr">
 
-# Hex v3.9.1 - Legacy-Hardware Build (Arabic Only)
+# Hex v3.9.1 - Legacy-Hardware Build (Arabic UI)
 
-Unofficial Windows x64 build of Hex v3.9.1 targeting legacy-hardware systems (AVX only; no AVX2, F16C, FMA, BMI2, or Vulkan), with Arabic as the sole official language.
+Unofficial Windows x64 build of Hex v3.9.1 targeting legacy-hardware systems (AVX only; no AVX2, F16C, FMA, BMI2, or Vulkan) with Arabic UI localization (English summary provided for reference).
 
 > **Warning:** Unsigned binaries (Windows SmartScreen may warn).
-> **Model note:** Qwen3-ASR 0.6B (or lighter alternative: Cohere Transcribe 2 Nano) ? see `src/transcription/models.rs` and `docs/`.
+> **Model note:** Qwen3-ASR 0.6B (or lighter alternative: Cohere Transcribe 2 Nano) - see `src/transcription/models.rs` and `docs/`.
 
 ## Downloads & Checksums
 
@@ -53,8 +53,8 @@ Release: [`v3.9.1-sandybridge-avx-ar`](https://github.com/khalid7rbsa/hex-sandyb
 
 | File | Download | SHA-256 |
 | :--- | :---: | :--- |
-| `hex.exe` | [Download](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex.exe) | `9DC7CBA01391BE7482C65C9E3E72D6F5F2B66253337C4C6A5BC64D120D0A4C08` |
-| `hex-console.exe` | [Download](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex-console.exe) | `9C62DDF6318686FEA2705F442C0F7491EFAB7291BAE9818C0AC4DD0BBCBAA99A` |
+| `hex.exe` | [Download](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex.exe) | `9DC7CBA01391BE7482C65C9E3E72D6F5F2B66253337C4C6A5BC64D128D0A4C88` |
+| `hex-console.exe` | [Download](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/hex-console.exe) | `9C62DDF6310686FEA2705F442C8F7491EFAB7291BAE9818C0AC4DD80BCBAA99A` |
 | `sha_hex.txt` | [Download](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/sha_hex.txt) | Release asset |
 | `sha_con.txt` | [Download](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/download/v3.9.1-sandybridge-avx-ar/sha_con.txt) | Release asset |
 
