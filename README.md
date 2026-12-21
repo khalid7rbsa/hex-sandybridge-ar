@@ -11,7 +11,7 @@
 Originally, **Hex** is a voice dictation / speech-to-text utility built to turn spoken words into usable text in the flow of work, avoiding the friction of separate transcription apps or manual copy-paste loops. Its core purpose is fast text entry backed by modular transcription/model pipelines (`src/transcription/models.rs`), while this repository delivers a custom **Hex v3.9.1 (AVX-only)** Windows x64 build with an Arabic UI for legacy CPUs lacking AVX2, FMA, F16C, or BMI2 (and without GPU Vulkan 1.2).
 
 
-بناء غير رسمي لنظام Windows x64 من Hex v3.9.1 موجّه للأجهزة ذات العتاد القديم (دعم AVX فقط؛ بدون AVX2 أو F16C أو FMA أو BMI2 أو Vulkan)، باللغة العربية فقط كلغة واجهة مع ملخصًا إنجليزيًا توضيحي.
+بناء غير رسمي لنظام Windows x64 من Hex v3.9.1 موجّه للأجهزة ذات العتاد القديم (دعم AVX فقط؛ بدون AVX2 وF16C وFMA وBMI2 ودون دعم Vulkan 1.2 على GPU)، باللغة العربية فقط كلغة واجهة مع ملخص إنجليزي توضيحي.
 
 [صفحة الإصدار](https://github.com/khalid7rbsa/hex-sandybridge-ar/releases/tag/v3.9.1-sandybridge-avx-ar) · [English](#english)
 
@@ -51,7 +51,7 @@ Originally, **Hex** is a voice dictation / speech-to-text utility built to turn 
 
 # Hex v3.9.1 - Legacy-Hardware Build (Arabic UI)
 
-Unofficial Windows x64 build of Hex v3.9.1 targeting legacy-hardware systems (AVX only; no AVX2, F16C, FMA, BMI2, or Vulkan) with Arabic UI localization (English summary provided for reference).
+Unofficial Windows x64 build of Hex v3.9.1 targeting legacy-hardware systems (AVX only; no AVX2, F16C, FMA, or BMI2 (and without GPU Vulkan 1.2)) with Arabic UI localization (English summary provided for reference).
 
 > **Warning:** Unsigned binaries (Windows SmartScreen may warn).
 > **Model note:** Qwen3-ASR 0.6B (or lighter alternative: Cohere Transcribe 2 Nano) - see `src/transcription/models.rs` and `docs/`.
